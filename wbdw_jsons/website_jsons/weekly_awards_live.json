@@ -15,8 +15,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 346,
         "receiving_yards": 235,
-        "rushing_yards": 409,
-        "total_yards": 990,
+        "rushing_yards": 410,
+        "total_yards": 991,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -38,8 +38,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 315,
-        "rushing_yards": 198,
-        "total_yards": 771,
+        "rushing_yards": 207,
+        "total_yards": 780,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -117,9 +117,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 272,
-        "rushing_yards": 216,
-        "total_yards": 488,
+        "receiving_yards": 279,
+        "rushing_yards": 236,
+        "total_yards": 515,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
