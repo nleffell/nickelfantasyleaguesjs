@@ -3,8 +3,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 208,
         "receiving_yards": 621,
-        "rushing_yards": 148,
-        "total_yards": 977,
+        "rushing_yards": 152,
+        "total_yards": 981,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -20,9 +20,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 313,
-        "receiving_yards": 316,
-        "rushing_yards": 314,
-        "total_yards": 943,
+        "receiving_yards": 338,
+        "rushing_yards": 315,
+        "total_yards": 966,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -33,10 +33,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 244,
+        "passing_yards": 250,
         "receiving_yards": 235,
         "rushing_yards": 405,
-        "total_yards": 884,
+        "total_yards": 890,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -49,10 +49,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 217,
-        "receiving_yards": 251,
-        "rushing_yards": 198,
-        "total_yards": 666,
+        "passing_yards": 227,
+        "receiving_yards": 260,
+        "rushing_yards": 199,
+        "total_yards": 686,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -117,6 +117,23 @@
         ]
     },
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 141,
+        "receiving_yards": 329,
+        "rushing_yards": 36,
+        "total_yards": 506,
+        "yet_to_play": [
+            "Ashton Jeanty",
+            "Chuba Hubbard",
+            "Ladd McConkey"
+        ],
+        "in_play": [
+            "Joe Burrow",
+            "Tyler Warren",
+            "Chris Olave"
+        ]
+    },
+    {
         "owner": "Chad Hill",
         "passing_yards": 219,
         "receiving_yards": 253,
@@ -135,28 +152,11 @@
         ]
     },
     {
-        "owner": "Ryan Shannon",
-        "passing_yards": 141,
-        "receiving_yards": 308,
-        "rushing_yards": 36,
-        "total_yards": 485,
-        "yet_to_play": [
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Ladd McConkey"
-        ],
-        "in_play": [
-            "Joe Burrow",
-            "Tyler Warren",
-            "Chris Olave"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 251,
-        "rushing_yards": 180,
-        "total_yards": 431,
+        "receiving_yards": 261,
+        "rushing_yards": 183,
+        "total_yards": 444,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
@@ -173,8 +173,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 205,
-        "rushing_yards": 21,
-        "total_yards": 400,
+        "rushing_yards": 22,
+        "total_yards": 401,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
@@ -190,9 +190,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 43,
+        "receiving_yards": 49,
         "rushing_yards": 43,
-        "total_yards": 377,
+        "total_yards": 383,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
