@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 329,
-        "rushing_yards": 243,
-        "total_yards": 830,
+        "rushing_yards": 252,
+        "total_yards": 839,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -51,9 +51,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 175,
-        "receiving_yards": 342,
-        "rushing_yards": 282,
-        "total_yards": 799,
+        "receiving_yards": 345,
+        "rushing_yards": 293,
+        "total_yards": 813,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -103,6 +103,22 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 156,
+        "rushing_yards": 147,
+        "total_yards": 594,
+        "yet_to_play": [
+            "KC Concepcion"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "Trey McBride"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 141,
         "receiving_yards": 398,
@@ -114,22 +130,6 @@
         ],
         "in_play": [
             "Ladd McConkey"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 134,
-        "rushing_yards": 147,
-        "total_yards": 572,
-        "yet_to_play": [
-            "KC Concepcion"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "Trey McBride"
         ]
     },
     {
