@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 79,
+        "passing_yards": 82,
         "receiving_yards": 342,
         "rushing_yards": 279,
-        "total_yards": 700,
+        "total_yards": 703,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 68,
+        "passing_yards": 72,
         "receiving_yards": 283,
         "rushing_yards": 258,
-        "total_yards": 609,
+        "total_yards": 613,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -91,9 +91,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 345,
-        "receiving_yards": 101,
+        "receiving_yards": 104,
         "rushing_yards": 139,
-        "total_yards": 585,
+        "total_yards": 588,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -133,8 +133,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 130,
-        "rushing_yards": 91,
-        "total_yards": 512,
+        "rushing_yards": 102,
+        "total_yards": 523,
         "yet_to_play": [
             "KC Concepcion"
         ],
