@@ -1,5 +1,20 @@
 [
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 346,
+        "receiving_yards": 333,
+        "rushing_yards": 410,
+        "total_yards": 1089,
+        "yet_to_play": [
+            "Tetairoa McMillan",
+            "Jerry Jeudy",
+            "Chris Godwin"
+        ],
+        "in_play": [
+            "Jaxon Smith-Njigba"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 251,
         "receiving_yards": 660,
@@ -9,21 +24,6 @@
         "in_play": [
             "Jacoby Brissett",
             "George Kittle"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 346,
-        "receiving_yards": 277,
-        "rushing_yards": 410,
-        "total_yards": 1033,
-        "yet_to_play": [
-            "Tetairoa McMillan",
-            "Jerry Jeudy",
-            "Chris Godwin"
-        ],
-        "in_play": [
-            "Jaxon Smith-Njigba"
         ]
     },
     {
@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 329,
-        "rushing_yards": 246,
-        "total_yards": 833,
+        "rushing_yards": 245,
+        "total_yards": 832,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 82,
+        "passing_yards": 141,
         "receiving_yards": 342,
         "rushing_yards": 279,
-        "total_yards": 703,
+        "total_yards": 762,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -67,8 +67,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 72,
         "receiving_yards": 283,
-        "rushing_yards": 258,
-        "total_yards": 613,
+        "rushing_yards": 260,
+        "total_yards": 615,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -91,9 +91,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 345,
-        "receiving_yards": 104,
+        "receiving_yards": 107,
         "rushing_yards": 139,
-        "total_yards": 588,
+        "total_yards": 591,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -132,9 +132,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 130,
+        "receiving_yards": 134,
         "rushing_yards": 102,
-        "total_yards": 523,
+        "total_yards": 527,
         "yet_to_play": [
             "KC Concepcion"
         ],
