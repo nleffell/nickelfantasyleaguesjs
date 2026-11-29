@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 336,
-        "rushing_yards": 264,
-        "total_yards": 858,
+        "rushing_yards": 270,
+        "total_yards": 864,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 176,
+        "passing_yards": 182,
         "receiving_yards": 345,
         "rushing_yards": 296,
-        "total_yards": 817,
+        "total_yards": 823,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -94,9 +94,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 345,
-        "receiving_yards": 107,
-        "rushing_yards": 160,
-        "total_yards": 612,
+        "receiving_yards": 113,
+        "rushing_yards": 171,
+        "total_yards": 629,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -149,8 +149,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 264,
-        "rushing_yards": 81,
-        "total_yards": 519,
+        "rushing_yards": 83,
+        "total_yards": 521,
         "yet_to_play": [
             "Emeka Egbuka",
             "Michael Mayer"
