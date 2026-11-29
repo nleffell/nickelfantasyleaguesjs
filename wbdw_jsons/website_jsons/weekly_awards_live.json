@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 47,
-        "receiving_yards": 326,
-        "rushing_yards": 251,
-        "total_yards": 624,
+        "passing_yards": 54,
+        "receiving_yards": 342,
+        "rushing_yards": 253,
+        "total_yards": 649,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 42,
+        "passing_yards": 61,
         "receiving_yards": 279,
-        "rushing_yards": 257,
-        "total_yards": 578,
+        "rushing_yards": 256,
+        "total_yards": 596,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -78,9 +78,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 247,
+        "receiving_yards": 265,
         "rushing_yards": 249,
-        "total_yards": 577,
+        "total_yards": 595,
         "yet_to_play": [
             "Quinshon Judkins"
         ],
@@ -130,6 +130,21 @@
         ]
     },
     {
+        "owner": "Nick Leffell",
+        "passing_yards": 174,
+        "receiving_yards": 248,
+        "rushing_yards": 78,
+        "total_yards": 500,
+        "yet_to_play": [
+            "Emeka Egbuka",
+            "Michael Mayer"
+        ],
+        "in_play": [
+            "Jadarian Price",
+            "Antonio Williams"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 130,
@@ -143,21 +158,6 @@
             "Quentin Johnston",
             "Hunter Henry",
             "Trey McBride"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 174,
-        "receiving_yards": 247,
-        "rushing_yards": 63,
-        "total_yards": 484,
-        "yet_to_play": [
-            "Emeka Egbuka",
-            "Michael Mayer"
-        ],
-        "in_play": [
-            "Jadarian Price",
-            "Antonio Williams"
         ]
     }
 ]
