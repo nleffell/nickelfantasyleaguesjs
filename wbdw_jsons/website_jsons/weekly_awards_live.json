@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 313,
-        "rushing_yards": 309,
-        "total_yards": 935,
+        "rushing_yards": 304,
+        "total_yards": 930,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -16,9 +16,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 183,
-        "receiving_yards": 575,
-        "rushing_yards": 90,
-        "total_yards": 848,
+        "receiving_yards": 583,
+        "rushing_yards": 132,
+        "total_yards": 898,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -33,10 +33,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 160,
+        "passing_yards": 182,
         "receiving_yards": 235,
         "rushing_yards": 405,
-        "total_yards": 800,
+        "total_yards": 822,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -50,9 +50,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 186,
-        "receiving_yards": 209,
+        "receiving_yards": 227,
         "rushing_yards": 196,
-        "total_yards": 591,
+        "total_yards": 609,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -70,8 +70,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 95,
-        "rushing_yards": 91,
-        "total_yards": 531,
+        "rushing_yards": 98,
+        "total_yards": 538,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker",
@@ -155,8 +155,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 43,
-        "rushing_yards": 40,
-        "total_yards": 374,
+        "rushing_yards": 43,
+        "total_yards": 377,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
@@ -193,8 +193,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 216,
-        "rushing_yards": 129,
-        "total_yards": 345,
+        "rushing_yards": 133,
+        "total_yards": 349,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
