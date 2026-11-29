@@ -2,9 +2,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 346,
-        "receiving_yards": 333,
+        "receiving_yards": 345,
         "rushing_yards": 410,
-        "total_yards": 1089,
+        "total_yards": 1101,
         "yet_to_play": [
             "Tetairoa McMillan",
             "Jerry Jeudy",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 141,
+        "passing_yards": 175,
         "receiving_yards": 342,
         "rushing_yards": 279,
-        "total_yards": 762,
+        "total_yards": 796,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -67,8 +67,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 72,
         "receiving_yards": 283,
-        "rushing_yards": 259,
-        "total_yards": 614,
+        "rushing_yards": 260,
+        "total_yards": 615,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -79,8 +79,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 107,
-        "rushing_yards": 151,
-        "total_yards": 603,
+        "rushing_yards": 150,
+        "total_yards": 602,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -117,6 +117,22 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 134,
+        "rushing_yards": 132,
+        "total_yards": 557,
+        "yet_to_play": [
+            "KC Concepcion"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "Trey McBride"
+        ]
+    },
+    {
         "owner": "Chad Hill",
         "passing_yards": 243,
         "receiving_yards": 274,
@@ -127,22 +143,6 @@
         ],
         "in_play": [
             "DeMario Douglas"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 134,
-        "rushing_yards": 102,
-        "total_yards": 527,
-        "yet_to_play": [
-            "KC Concepcion"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "Trey McBride"
         ]
     },
     {
