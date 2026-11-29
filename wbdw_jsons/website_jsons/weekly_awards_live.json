@@ -3,8 +3,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 207,
         "receiving_yards": 620,
-        "rushing_yards": 153,
-        "total_yards": 980,
+        "rushing_yards": 157,
+        "total_yards": 984,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -21,8 +21,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 338,
-        "rushing_yards": 317,
-        "total_yards": 968,
+        "rushing_yards": 320,
+        "total_yards": 971,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -49,10 +49,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 241,
-        "receiving_yards": 260,
+        "passing_yards": 258,
+        "receiving_yards": 285,
         "rushing_yards": 199,
-        "total_yards": 700,
+        "total_yards": 742,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -70,8 +70,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 101,
-        "rushing_yards": 117,
-        "total_yards": 563,
+        "rushing_yards": 119,
+        "total_yards": 565,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker",
@@ -88,8 +88,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 220,
-        "rushing_yards": 240,
-        "total_yards": 541,
+        "rushing_yards": 245,
+        "total_yards": 546,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -97,6 +97,24 @@
         "in_play": [
             "David Montgomery",
             "Cam Skattebo"
+        ]
+    },
+    {
+        "owner": "Chad Hill",
+        "passing_yards": 244,
+        "receiving_yards": 266,
+        "rushing_yards": 16,
+        "total_yards": 526,
+        "yet_to_play": [
+            "Mike Washington",
+            "DeMario Douglas"
+        ],
+        "in_play": [
+            "Geno Smith",
+            "Jordyn Tyson",
+            "Adonai Mitchell",
+            "T.J. Hockenson",
+            "Alvin Kamara"
         ]
     },
     {
@@ -134,29 +152,11 @@
         ]
     },
     {
-        "owner": "Chad Hill",
-        "passing_yards": 219,
-        "receiving_yards": 253,
-        "rushing_yards": 14,
-        "total_yards": 486,
-        "yet_to_play": [
-            "Mike Washington",
-            "DeMario Douglas"
-        ],
-        "in_play": [
-            "Geno Smith",
-            "Jordyn Tyson",
-            "Adonai Mitchell",
-            "T.J. Hockenson",
-            "Alvin Kamara"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 263,
-        "rushing_yards": 183,
-        "total_yards": 446,
+        "rushing_yards": 212,
+        "total_yards": 475,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
@@ -172,9 +172,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 213,
-        "rushing_yards": 22,
-        "total_yards": 409,
+        "receiving_yards": 226,
+        "rushing_yards": 38,
+        "total_yards": 438,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
