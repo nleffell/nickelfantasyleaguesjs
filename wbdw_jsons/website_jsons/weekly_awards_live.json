@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 316,
-        "rushing_yards": 234,
-        "total_yards": 808,
+        "rushing_yards": 243,
+        "total_yards": 817,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -130,6 +130,22 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 116,
+        "rushing_yards": 77,
+        "total_yards": 484,
+        "yet_to_play": [
+            "KC Concepcion"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "Trey McBride"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 240,
@@ -142,22 +158,6 @@
         "in_play": [
             "Jadarian Price",
             "Antonio Williams"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 107,
-        "rushing_yards": 71,
-        "total_yards": 469,
-        "yet_to_play": [
-            "KC Concepcion"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "Trey McBride"
         ]
     }
 ]
