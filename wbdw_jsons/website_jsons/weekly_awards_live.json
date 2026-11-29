@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 329,
+        "receiving_yards": 335,
         "rushing_yards": 263,
-        "total_yards": 850,
+        "total_yards": 856,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -65,14 +65,30 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 72,
+        "passing_yards": 79,
         "receiving_yards": 283,
-        "rushing_yards": 261,
-        "total_yards": 616,
+        "rushing_yards": 262,
+        "total_yards": 624,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 177,
+        "rushing_yards": 147,
+        "total_yards": 615,
+        "yet_to_play": [
+            "KC Concepcion"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "Trey McBride"
         ]
     },
     {
@@ -90,27 +106,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 166,
-        "rushing_yards": 147,
-        "total_yards": 604,
-        "yet_to_play": [
-            "KC Concepcion"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "Trey McBride"
-        ]
-    },
-    {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 265,
+        "receiving_yards": 266,
         "rushing_yards": 249,
-        "total_yards": 595,
+        "total_yards": 596,
         "yet_to_play": [
             "Quinshon Judkins"
         ],
@@ -135,9 +135,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 243,
-        "receiving_yards": 274,
-        "rushing_yards": 12,
-        "total_yards": 529,
+        "receiving_yards": 286,
+        "rushing_yards": 14,
+        "total_yards": 543,
         "yet_to_play": [
             "Mike Washington"
         ],
