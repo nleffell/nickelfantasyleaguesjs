@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 209,
-        "rushing_yards": 208,
-        "total_yards": 730,
+        "rushing_yards": 215,
+        "total_yards": 737,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -15,10 +15,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 77,
+        "passing_yards": 87,
         "receiving_yards": 235,
         "rushing_yards": 385,
-        "total_yards": 697,
+        "total_yards": 707,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -51,8 +51,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 198,
-        "rushing_yards": 202,
-        "total_yards": 481,
+        "rushing_yards": 215,
+        "total_yards": 494,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -102,9 +102,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 158,
+        "receiving_yards": 206,
         "rushing_yards": 199,
-        "total_yards": 357,
+        "total_yards": 405,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -119,9 +119,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 173,
+        "receiving_yards": 175,
         "rushing_yards": 2,
-        "total_yards": 349,
+        "total_yards": 351,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
@@ -138,8 +138,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 25,
-        "rushing_yards": 26,
-        "total_yards": 342,
+        "rushing_yards": 34,
+        "total_yards": 350,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
