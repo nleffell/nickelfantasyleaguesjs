@@ -33,8 +33,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 57,
         "receiving_yards": 431,
-        "rushing_yards": 16,
-        "total_yards": 504,
+        "rushing_yards": 27,
+        "total_yards": 515,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -69,8 +69,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 198,
-        "rushing_yards": 176,
-        "total_yards": 455,
+        "rushing_yards": 179,
+        "total_yards": 458,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -137,10 +137,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 60,
-        "receiving_yards": 127,
-        "rushing_yards": 82,
-        "total_yards": 269,
+        "passing_yards": 71,
+        "receiving_yards": 165,
+        "rushing_yards": 86,
+        "total_yards": 322,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -172,29 +172,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 161,
-        "rushing_yards": 56,
-        "total_yards": 217,
-        "yet_to_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey"
-        ],
-        "in_play": [
-            "Derrick Henry",
-            "Jakobi Meyers",
-            "Isaiah Likely",
-            "Jordan Mason",
-            "Tony Pollard"
-        ]
-    },
-    {
         "owner": "Chad Hill",
-        "passing_yards": 48,
-        "receiving_yards": 118,
+        "passing_yards": 86,
+        "receiving_yards": 140,
         "rushing_yards": 14,
-        "total_yards": 180,
+        "total_yards": 240,
         "yet_to_play": [
             "Mike Washington",
             "DeMario Douglas"
@@ -205,6 +187,24 @@
             "Adonai Mitchell",
             "T.J. Hockenson",
             "Alvin Kamara"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 161,
+        "rushing_yards": 58,
+        "total_yards": 219,
+        "yet_to_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey"
+        ],
+        "in_play": [
+            "Derrick Henry",
+            "Jakobi Meyers",
+            "Isaiah Likely",
+            "Jordan Mason",
+            "Tony Pollard"
         ]
     }
 ]
