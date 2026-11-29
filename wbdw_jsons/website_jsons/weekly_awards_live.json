@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 335,
-        "rushing_yards": 263,
-        "total_yards": 856,
+        "receiving_yards": 336,
+        "rushing_yards": 264,
+        "total_yards": 858,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 174,
+        "passing_yards": 176,
         "receiving_yards": 345,
         "rushing_yards": 296,
-        "total_yards": 815,
+        "total_yards": 817,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -64,23 +64,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 79,
-        "receiving_yards": 283,
-        "rushing_yards": 262,
-        "total_yards": 624,
-        "yet_to_play": [],
-        "in_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey"
-        ]
-    },
-    {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 177,
-        "rushing_yards": 147,
-        "total_yards": 615,
+        "receiving_yards": 191,
+        "rushing_yards": 150,
+        "total_yards": 632,
         "yet_to_play": [
             "KC Concepcion"
         ],
@@ -89,6 +77,18 @@
             "Quentin Johnston",
             "Hunter Henry",
             "Trey McBride"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 80,
+        "receiving_yards": 283,
+        "rushing_yards": 262,
+        "total_yards": 625,
+        "yet_to_play": [],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey"
         ]
     },
     {
@@ -135,9 +135,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 243,
-        "receiving_yards": 286,
+        "receiving_yards": 284,
         "rushing_yards": 14,
-        "total_yards": 543,
+        "total_yards": 541,
         "yet_to_play": [
             "Mike Washington"
         ],
@@ -149,8 +149,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 255,
-        "rushing_yards": 78,
-        "total_yards": 507,
+        "rushing_yards": 81,
+        "total_yards": 510,
         "yet_to_play": [
             "Emeka Egbuka",
             "Michael Mayer"
