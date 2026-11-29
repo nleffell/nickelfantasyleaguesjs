@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 313,
-        "receiving_yards": 266,
+        "receiving_yards": 269,
         "rushing_yards": 275,
-        "total_yards": 854,
+        "total_yards": 857,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -156,8 +156,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 25,
-        "rushing_yards": 34,
-        "total_yards": 350,
+        "rushing_yards": 38,
+        "total_yards": 354,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
