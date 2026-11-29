@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 336,
+        "receiving_yards": 345,
         "rushing_yards": 270,
-        "total_yards": 864,
+        "total_yards": 873,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 100,
+        "passing_yards": 113,
         "receiving_yards": 283,
-        "rushing_yards": 268,
-        "total_yards": 651,
+        "rushing_yards": 270,
+        "total_yards": 666,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
