@@ -64,6 +64,19 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 81,
+        "receiving_yards": 247,
+        "rushing_yards": 249,
+        "total_yards": 577,
+        "yet_to_play": [
+            "Quinshon Judkins"
+        ],
+        "in_play": [
+            "Stefon Diggs"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 141,
         "receiving_yards": 398,
@@ -92,24 +105,11 @@
         ]
     },
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 81,
-        "receiving_yards": 240,
-        "rushing_yards": 249,
-        "total_yards": 570,
-        "yet_to_play": [
-            "Quinshon Judkins"
-        ],
-        "in_play": [
-            "Stefon Diggs"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
-        "passing_yards": 36,
+        "passing_yards": 43,
         "receiving_yards": 279,
-        "rushing_yards": 234,
-        "total_yards": 549,
+        "rushing_yards": 245,
+        "total_yards": 567,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -132,9 +132,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 116,
+        "receiving_yards": 123,
         "rushing_yards": 77,
-        "total_yards": 484,
+        "total_yards": 491,
         "yet_to_play": [
             "KC Concepcion"
         ],
