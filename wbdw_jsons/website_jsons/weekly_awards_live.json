@@ -2,9 +2,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 346,
-        "receiving_yards": 372,
+        "receiving_yards": 373,
         "rushing_yards": 410,
-        "total_yards": 1128,
+        "total_yards": 1129,
         "yet_to_play": [
             "Tetairoa McMillan",
             "Jerry Jeudy",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 210,
+        "passing_yards": 211,
         "receiving_yards": 345,
         "rushing_yards": 299,
-        "total_yards": 854,
+        "total_yards": 855,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 159,
+        "passing_yards": 160,
         "receiving_yards": 283,
         "rushing_yards": 280,
-        "total_yards": 722,
+        "total_yards": 723,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -79,8 +79,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 191,
-        "rushing_yards": 152,
-        "total_yards": 634,
+        "rushing_yards": 164,
+        "total_yards": 646,
         "yet_to_play": [
             "KC Concepcion"
         ],
@@ -108,9 +108,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 285,
+        "receiving_yards": 286,
         "rushing_yards": 249,
-        "total_yards": 615,
+        "total_yards": 616,
         "yet_to_play": [
             "Quinshon Judkins"
         ],
