@@ -33,8 +33,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 108,
         "receiving_yards": 497,
-        "rushing_yards": 73,
-        "total_yards": 678,
+        "rushing_yards": 86,
+        "total_yards": 691,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -45,6 +45,25 @@
             "Justin Jefferson",
             "Travis Etienne",
             "Zay Flowers"
+        ]
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 167,
+        "receiving_yards": 189,
+        "rushing_yards": 187,
+        "total_yards": 543,
+        "yet_to_play": [
+            "Chig Okonkwo",
+            "Mike Evans",
+            "Tyler Allgeier"
+        ],
+        "in_play": [
+            "Trevor Lawrence",
+            "Bijan Robinson",
+            "Garrett Wilson",
+            "Nico Collins",
+            "Ja'Marr Chase"
         ]
     },
     {
@@ -81,25 +100,6 @@
         ]
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 167,
-        "receiving_yards": 189,
-        "rushing_yards": 121,
-        "total_yards": 477,
-        "yet_to_play": [
-            "Chig Okonkwo",
-            "Mike Evans",
-            "Tyler Allgeier"
-        ],
-        "in_play": [
-            "Trevor Lawrence",
-            "Bijan Robinson",
-            "Garrett Wilson",
-            "Nico Collins",
-            "Ja'Marr Chase"
-        ]
-    },
-    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 229,
@@ -118,10 +118,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 150,
+        "passing_yards": 176,
         "receiving_yards": 211,
         "rushing_yards": 14,
-        "total_yards": 375,
+        "total_yards": 401,
         "yet_to_play": [
             "Mike Washington",
             "DeMario Douglas"
