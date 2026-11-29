@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 28,
+        "passing_yards": 47,
         "receiving_yards": 326,
         "rushing_yards": 251,
-        "total_yards": 605,
+        "total_yards": 624,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -61,6 +61,18 @@
         "in_play": [
             "Sam Darnold",
             "Omarion Hampton"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 42,
+        "receiving_yards": 279,
+        "rushing_yards": 257,
+        "total_yards": 578,
+        "yet_to_play": [],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey"
         ]
     },
     {
@@ -105,18 +117,6 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 43,
-        "receiving_yards": 279,
-        "rushing_yards": 245,
-        "total_yards": 567,
-        "yet_to_play": [],
-        "in_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey"
-        ]
-    },
-    {
         "owner": "Chad Hill",
         "passing_yards": 243,
         "receiving_yards": 266,
@@ -132,9 +132,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 123,
+        "receiving_yards": 130,
         "rushing_yards": 77,
-        "total_yards": 491,
+        "total_yards": 498,
         "yet_to_play": [
             "KC Concepcion"
         ],
@@ -148,9 +148,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 240,
-        "rushing_yards": 58,
-        "total_yards": 472,
+        "receiving_yards": 247,
+        "rushing_yards": 63,
+        "total_yards": 484,
         "yet_to_play": [
             "Emeka Egbuka",
             "Michael Mayer"
