@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 313,
-        "receiving_yards": 299,
+        "receiving_yards": 313,
         "rushing_yards": 309,
-        "total_yards": 921,
+        "total_yards": 935,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -17,8 +17,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 183,
         "receiving_yards": 575,
-        "rushing_yards": 87,
-        "total_yards": 845,
+        "rushing_yards": 90,
+        "total_yards": 848,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -33,10 +33,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 143,
+        "passing_yards": 160,
         "receiving_yards": 235,
         "rushing_yards": 405,
-        "total_yards": 783,
+        "total_yards": 800,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -51,8 +51,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 186,
         "receiving_yards": 209,
-        "rushing_yards": 193,
-        "total_yards": 588,
+        "rushing_yards": 196,
+        "total_yards": 591,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -87,9 +87,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 198,
-        "rushing_yards": 229,
-        "total_yards": 508,
+        "receiving_yards": 208,
+        "rushing_yards": 234,
+        "total_yards": 523,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -152,6 +152,26 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 43,
+        "rushing_yards": 40,
+        "total_yards": 374,
+        "yet_to_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "KC Concepcion",
+            "Trey McBride"
+        ],
+        "in_play": [
+            "Breece Hall",
+            "Malik Washington",
+            "Elic Ayomanor",
+            "Woody Marks"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 184,
@@ -167,26 +187,6 @@
             "Braelon Allen",
             "Malik Nabers",
             "Kyle Pitts"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 25,
-        "rushing_yards": 38,
-        "total_yards": 354,
-        "yet_to_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "KC Concepcion",
-            "Trey McBride"
-        ],
-        "in_play": [
-            "Breece Hall",
-            "Malik Washington",
-            "Elic Ayomanor",
-            "Woody Marks"
         ]
     },
     {
