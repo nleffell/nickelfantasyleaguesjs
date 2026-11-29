@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 315,
+        "receiving_yards": 316,
         "rushing_yards": 234,
-        "total_yards": 807,
+        "total_yards": 808,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -78,6 +78,20 @@
         ]
     },
     {
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 101,
+        "rushing_yards": 126,
+        "total_yards": 572,
+        "yet_to_play": [
+            "Bucky Irving",
+            "Jalen Coker"
+        ],
+        "in_play": [
+            "Zach Charbonnet"
+        ]
+    },
+    {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 240,
@@ -91,25 +105,11 @@
         ]
     },
     {
-        "owner": "Brad Lowe",
-        "passing_yards": 345,
-        "receiving_yards": 101,
-        "rushing_yards": 123,
-        "total_yards": 569,
-        "yet_to_play": [
-            "Bucky Irving",
-            "Jalen Coker"
-        ],
-        "in_play": [
-            "Zach Charbonnet"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
-        "passing_yards": 35,
+        "passing_yards": 36,
         "receiving_yards": 279,
         "rushing_yards": 234,
-        "total_yards": 548,
+        "total_yards": 549,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -148,8 +148,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 107,
-        "rushing_yards": 65,
-        "total_yards": 463,
+        "rushing_yards": 71,
+        "total_yards": 469,
         "yet_to_play": [
             "KC Concepcion"
         ],
