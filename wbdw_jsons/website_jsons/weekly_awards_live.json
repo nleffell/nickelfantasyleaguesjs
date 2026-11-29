@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 313,
-        "receiving_yards": 200,
+        "receiving_yards": 209,
         "rushing_yards": 196,
-        "total_yards": 709,
+        "total_yards": 718,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -15,10 +15,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 50,
+        "passing_yards": 77,
         "receiving_yards": 235,
         "rushing_yards": 383,
-        "total_yards": 668,
+        "total_yards": 695,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -33,8 +33,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 57,
         "receiving_yards": 431,
-        "rushing_yards": 7,
-        "total_yards": 495,
+        "rushing_yards": 16,
+        "total_yards": 504,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -51,8 +51,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 80,
-        "rushing_yards": 47,
-        "total_yards": 472,
+        "rushing_yards": 51,
+        "total_yards": 476,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker",
@@ -68,9 +68,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 196,
-        "rushing_yards": 170,
-        "total_yards": 447,
+        "receiving_yards": 198,
+        "rushing_yards": 176,
+        "total_yards": 455,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -98,11 +98,29 @@
         ]
     },
     {
+        "owner": "Nick Leffell",
+        "passing_yards": 174,
+        "receiving_yards": 173,
+        "rushing_yards": 2,
+        "total_yards": 349,
+        "yet_to_play": [
+            "Jadarian Price",
+            "Emeka Egbuka",
+            "Michael Mayer",
+            "Antonio Williams"
+        ],
+        "in_play": [
+            "Braelon Allen",
+            "Malik Nabers",
+            "Kyle Pitts"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 18,
+        "receiving_yards": 25,
         "rushing_yards": 23,
-        "total_yards": 332,
+        "total_yards": 339,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
@@ -118,21 +136,22 @@
         ]
     },
     {
-        "owner": "Nick Leffell",
-        "passing_yards": 174,
-        "receiving_yards": 117,
-        "rushing_yards": 2,
-        "total_yards": 293,
+        "owner": "Nick Janowicz",
+        "passing_yards": 60,
+        "receiving_yards": 127,
+        "rushing_yards": 82,
+        "total_yards": 269,
         "yet_to_play": [
-            "Jadarian Price",
-            "Emeka Egbuka",
-            "Michael Mayer",
-            "Antonio Williams"
+            "Chig Okonkwo",
+            "Mike Evans",
+            "Tyler Allgeier"
         ],
         "in_play": [
-            "Braelon Allen",
-            "Malik Nabers",
-            "Kyle Pitts"
+            "Trevor Lawrence",
+            "Bijan Robinson",
+            "Garrett Wilson",
+            "Nico Collins",
+            "Ja'Marr Chase"
         ]
     },
     {
@@ -153,30 +172,11 @@
         ]
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 60,
-        "receiving_yards": 86,
-        "rushing_yards": 82,
-        "total_yards": 228,
-        "yet_to_play": [
-            "Chig Okonkwo",
-            "Mike Evans",
-            "Tyler Allgeier"
-        ],
-        "in_play": [
-            "Trevor Lawrence",
-            "Bijan Robinson",
-            "Garrett Wilson",
-            "Nico Collins",
-            "Ja'Marr Chase"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 155,
-        "rushing_yards": 49,
-        "total_yards": 204,
+        "receiving_yards": 161,
+        "rushing_yards": 56,
+        "total_yards": 217,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
