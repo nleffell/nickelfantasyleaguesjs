@@ -5,11 +5,11 @@
         "receiving_yards": 660,
         "rushing_yards": 157,
         "total_yards": 1068,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Jacoby Brissett",
             "George Kittle"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Kyle Nester",
@@ -18,12 +18,13 @@
         "rushing_yards": 410,
         "total_yards": 991,
         "yet_to_play": [
-            "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
             "Jerry Jeudy",
             "Chris Godwin"
         ],
-        "in_play": []
+        "in_play": [
+            "Jaxon Smith-Njigba"
+        ]
     },
     {
         "owner": "Brian Fuquay",
@@ -40,32 +41,34 @@
         "receiving_yards": 315,
         "rushing_yards": 207,
         "total_yards": 780,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Chig Okonkwo",
             "Mike Evans",
             "Tyler Allgeier"
-        ],
-        "in_play": []
+        ]
     },
     {
-        "owner": "Brad Lowe",
-        "passing_yards": 345,
-        "receiving_yards": 101,
-        "rushing_yards": 119,
-        "total_yards": 565,
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 326,
+        "rushing_yards": 251,
+        "total_yards": 577,
         "yet_to_play": [
-            "Bucky Irving",
-            "Jalen Coker",
-            "Zach Charbonnet"
+            "Tre Tucker",
+            "Harold Fannin"
         ],
-        "in_play": []
+        "in_play": [
+            "Sam Darnold",
+            "Omarion Hampton"
+        ]
     },
     {
         "owner": "Ryan Shannon",
         "passing_yards": 141,
-        "receiving_yards": 382,
+        "receiving_yards": 398,
         "rushing_yards": 35,
-        "total_yards": 558,
+        "total_yards": 574,
         "yet_to_play": [
             "Ashton Jeanty",
             "Chuba Hubbard"
@@ -77,28 +80,40 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 220,
+        "receiving_yards": 240,
         "rushing_yards": 249,
-        "total_yards": 550,
+        "total_yards": 570,
         "yet_to_play": [
-            "Stefon Diggs",
             "Quinshon Judkins"
         ],
-        "in_play": []
+        "in_play": [
+            "Stefon Diggs"
+        ]
     },
     {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": 326,
-        "rushing_yards": 219,
-        "total_yards": 545,
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 101,
+        "rushing_yards": 119,
+        "total_yards": 565,
         "yet_to_play": [
-            "Sam Darnold",
-            "Tre Tucker",
-            "Harold Fannin"
+            "Bucky Irving",
+            "Jalen Coker"
         ],
         "in_play": [
-            "Omarion Hampton"
+            "Zach Charbonnet"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 20,
+        "receiving_yards": 279,
+        "rushing_yards": 234,
+        "total_yards": 533,
+        "yet_to_play": [],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey"
         ]
     },
     {
@@ -115,30 +130,19 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 279,
-        "rushing_yards": 236,
-        "total_yards": 515,
-        "yet_to_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 225,
         "rushing_yards": 56,
         "total_yards": 455,
         "yet_to_play": [
-            "Jadarian Price",
             "Emeka Egbuka",
-            "Michael Mayer",
-            "Antonio Williams"
+            "Michael Mayer"
         ],
-        "in_play": []
+        "in_play": [
+            "Jadarian Price",
+            "Antonio Williams"
+        ]
     },
     {
         "owner": "Jon Knicely",
@@ -147,13 +151,13 @@
         "rushing_yards": 65,
         "total_yards": 437,
         "yet_to_play": [
-            "KC Concepcion",
-            "Trey McBride"
+            "KC Concepcion"
         ],
         "in_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
-            "Hunter Henry"
+            "Hunter Henry",
+            "Trey McBride"
         ]
     }
 ]
