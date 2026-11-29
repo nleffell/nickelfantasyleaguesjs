@@ -14,9 +14,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 346,
-        "receiving_yards": 235,
+        "receiving_yards": 252,
         "rushing_yards": 410,
-        "total_yards": 991,
+        "total_yards": 1008,
         "yet_to_play": [
             "Tetairoa McMillan",
             "Jerry Jeudy",
@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 315,
-        "rushing_yards": 207,
-        "total_yards": 780,
+        "rushing_yards": 234,
+        "total_yards": 807,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 0,
+        "passing_yards": 28,
         "receiving_yards": 326,
         "rushing_yards": 251,
-        "total_yards": 577,
+        "total_yards": 605,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -94,8 +94,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 101,
-        "rushing_yards": 119,
-        "total_yards": 565,
+        "rushing_yards": 123,
+        "total_yards": 569,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -106,10 +106,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 20,
+        "passing_yards": 35,
         "receiving_yards": 279,
         "rushing_yards": 234,
-        "total_yards": 533,
+        "total_yards": 548,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -132,9 +132,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 225,
-        "rushing_yards": 56,
-        "total_yards": 455,
+        "receiving_yards": 240,
+        "rushing_yards": 58,
+        "total_yards": 472,
         "yet_to_play": [
             "Emeka Egbuka",
             "Michael Mayer"
@@ -147,9 +147,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 81,
+        "receiving_yards": 107,
         "rushing_yards": 65,
-        "total_yards": 437,
+        "total_yards": 463,
         "yet_to_play": [
             "KC Concepcion"
         ],
