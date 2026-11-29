@@ -1,10 +1,10 @@
 [
     {
         "owner": "Victor Dankens",
-        "passing_yards": 244,
-        "receiving_yards": 639,
+        "passing_yards": 251,
+        "receiving_yards": 660,
         "rushing_yards": 157,
-        "total_yards": 1040,
+        "total_yards": 1068,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -12,7 +12,6 @@
         "in_play": [
             "Justice Hill",
             "Ollie Gordon",
-            "Travis Etienne",
             "Zay Flowers"
         ]
     },
@@ -23,11 +22,7 @@
         "rushing_yards": 320,
         "total_yards": 971,
         "yet_to_play": [],
-        "in_play": [
-            "Josh Downs",
-            "Jonathan Taylor",
-            "Chase Brown"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
@@ -57,10 +52,8 @@
             "Tyler Allgeier"
         ],
         "in_play": [
-            "Trevor Lawrence",
             "Garrett Wilson",
-            "Nico Collins",
-            "Ja'Marr Chase"
+            "Nico Collins"
         ]
     },
     {
@@ -74,11 +67,7 @@
             "Jalen Coker",
             "Zach Charbonnet"
         ],
-        "in_play": [
-            "Andrei Iosivas",
-            "Mike Gesicki",
-            "Samaje Perine"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -88,13 +77,10 @@
         "total_yards": 558,
         "yet_to_play": [
             "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Ladd McConkey"
+            "Chuba Hubbard"
         ],
         "in_play": [
-            "Joe Burrow",
-            "Tyler Warren",
-            "Chris Olave"
+            "Ladd McConkey"
         ]
     },
     {
@@ -108,8 +94,7 @@
             "Quinshon Judkins"
         ],
         "in_play": [
-            "David Montgomery",
-            "Cam Skattebo"
+            "David Montgomery"
         ]
     },
     {
@@ -120,13 +105,12 @@
         "total_yards": 529,
         "yet_to_play": [
             "Sam Darnold",
-            "Omarion Hampton",
             "Tre Tucker",
             "Harold Fannin"
         ],
         "in_play": [
-            "Carnell Tate",
-            "Tank Dell"
+            "Tank Dell",
+            "Omarion Hampton"
         ]
     },
     {
@@ -136,14 +120,12 @@
         "rushing_yards": 14,
         "total_yards": 523,
         "yet_to_play": [
-            "Mike Washington",
-            "DeMario Douglas"
+            "Mike Washington"
         ],
         "in_play": [
             "Geno Smith",
-            "Jordyn Tyson",
             "Adonai Mitchell",
-            "Alvin Kamara"
+            "DeMario Douglas"
         ]
     },
     {
@@ -157,10 +139,7 @@
             "Christian McCaffrey"
         ],
         "in_play": [
-            "Derrick Henry",
-            "Jakobi Meyers",
-            "Isaiah Likely",
-            "Tony Pollard"
+            "Derrick Henry"
         ]
     },
     {
@@ -176,27 +155,25 @@
             "Antonio Williams"
         ],
         "in_play": [
-            "Braelon Allen",
-            "Malik Nabers"
+            "Braelon Allen"
         ]
     },
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 76,
-        "rushing_yards": 56,
-        "total_yards": 423,
+        "receiving_yards": 81,
+        "rushing_yards": 63,
+        "total_yards": 435,
         "yet_to_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
             "KC Concepcion",
             "Trey McBride"
         ],
         "in_play": [
+            "Rhamondre Stevenson",
             "Breece Hall",
             "Malik Washington",
-            "Elic Ayomanor",
+            "Quentin Johnston",
+            "Hunter Henry",
             "Woody Marks"
         ]
     }
