@@ -14,9 +14,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 346,
-        "receiving_yards": 273,
+        "receiving_yards": 278,
         "rushing_yards": 410,
-        "total_yards": 1029,
+        "total_yards": 1034,
         "yet_to_play": [
             "Tetairoa McMillan",
             "Jerry Jeudy",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 75,
+        "passing_yards": 80,
         "receiving_yards": 342,
         "rushing_yards": 270,
-        "total_yards": 687,
+        "total_yards": 692,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -92,8 +92,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 101,
-        "rushing_yards": 130,
-        "total_yards": 576,
+        "rushing_yards": 139,
+        "total_yards": 585,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -130,6 +130,22 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 130,
+        "rushing_yards": 91,
+        "total_yards": 512,
+        "yet_to_play": [
+            "KC Concepcion"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Quentin Johnston",
+            "Hunter Henry",
+            "Trey McBride"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 255,
@@ -142,22 +158,6 @@
         "in_play": [
             "Jadarian Price",
             "Antonio Williams"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 291,
-        "receiving_yards": 130,
-        "rushing_yards": 80,
-        "total_yards": 501,
-        "yet_to_play": [
-            "KC Concepcion"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
-            "Trey McBride"
         ]
     }
 ]
