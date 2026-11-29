@@ -1,5 +1,17 @@
 [
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 251,
+        "receiving_yards": 697,
+        "rushing_yards": 157,
+        "total_yards": 1105,
+        "yet_to_play": [],
+        "in_play": [
+            "Jacoby Brissett",
+            "George Kittle"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 346,
         "receiving_yards": 344,
@@ -12,18 +24,6 @@
         ],
         "in_play": [
             "Jaxon Smith-Njigba"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 251,
-        "receiving_yards": 660,
-        "rushing_yards": 157,
-        "total_yards": 1068,
-        "yet_to_play": [],
-        "in_play": [
-            "Jacoby Brissett",
-            "George Kittle"
         ]
     },
     {
@@ -64,11 +64,23 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 100,
+        "receiving_yards": 283,
+        "rushing_yards": 268,
+        "total_yards": 651,
+        "yet_to_play": [],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 191,
-        "rushing_yards": 150,
-        "total_yards": 632,
+        "rushing_yards": 152,
+        "total_yards": 634,
         "yet_to_play": [
             "KC Concepcion"
         ],
@@ -77,18 +89,6 @@
             "Quentin Johnston",
             "Hunter Henry",
             "Trey McBride"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 80,
-        "receiving_yards": 283,
-        "rushing_yards": 262,
-        "total_yards": 625,
-        "yet_to_play": [],
-        "in_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey"
         ]
     },
     {
@@ -148,9 +148,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 255,
+        "receiving_yards": 264,
         "rushing_yards": 81,
-        "total_yards": 510,
+        "total_yards": 519,
         "yet_to_play": [
             "Emeka Egbuka",
             "Michael Mayer"
