@@ -16,20 +16,11 @@
         ]
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 313,
-        "receiving_yards": 338,
-        "rushing_yards": 320,
-        "total_yards": 971,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 304,
+        "passing_yards": 346,
         "receiving_yards": 235,
-        "rushing_yards": 410,
-        "total_yards": 949,
+        "rushing_yards": 409,
+        "total_yards": 990,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -41,11 +32,20 @@
         ]
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 313,
+        "receiving_yards": 338,
+        "rushing_yards": 320,
+        "total_yards": 971,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 284,
+        "receiving_yards": 315,
         "rushing_yards": 198,
-        "total_yards": 740,
+        "total_yards": 771,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -87,8 +87,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 220,
-        "rushing_yards": 245,
-        "total_yards": 546,
+        "rushing_yards": 249,
+        "total_yards": 550,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -101,8 +101,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 326,
-        "rushing_yards": 203,
-        "total_yards": 529,
+        "rushing_yards": 219,
+        "total_yards": 545,
         "yet_to_play": [
             "Sam Darnold",
             "Tre Tucker",
@@ -146,8 +146,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 225,
-        "rushing_yards": 48,
-        "total_yards": 447,
+        "rushing_yards": 49,
+        "total_yards": 448,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
