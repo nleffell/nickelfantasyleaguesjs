@@ -1,5 +1,20 @@
 [
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 346,
+        "receiving_yards": 372,
+        "rushing_yards": 410,
+        "total_yards": 1128,
+        "yet_to_play": [
+            "Tetairoa McMillan",
+            "Jerry Jeudy",
+            "Chris Godwin"
+        ],
+        "in_play": [
+            "Jaxon Smith-Njigba"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 251,
         "receiving_yards": 715,
@@ -9,21 +24,6 @@
         "in_play": [
             "Jacoby Brissett",
             "George Kittle"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 346,
-        "receiving_yards": 344,
-        "rushing_yards": 410,
-        "total_yards": 1100,
-        "yet_to_play": [
-            "Tetairoa McMillan",
-            "Jerry Jeudy",
-            "Chris Godwin"
-        ],
-        "in_play": [
-            "Jaxon Smith-Njigba"
         ]
     },
     {
@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 345,
+        "receiving_yards": 356,
         "rushing_yards": 270,
-        "total_yards": 873,
+        "total_yards": 884,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 182,
+        "passing_yards": 210,
         "receiving_yards": 345,
-        "rushing_yards": 296,
-        "total_yards": 823,
+        "rushing_yards": 299,
+        "total_yards": 854,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 135,
+        "passing_yards": 159,
         "receiving_yards": 283,
         "rushing_yards": 280,
-        "total_yards": 698,
+        "total_yards": 722,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -108,9 +108,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
-        "receiving_yards": 272,
+        "receiving_yards": 285,
         "rushing_yards": 249,
-        "total_yards": 602,
+        "total_yards": 615,
         "yet_to_play": [
             "Quinshon Judkins"
         ],
