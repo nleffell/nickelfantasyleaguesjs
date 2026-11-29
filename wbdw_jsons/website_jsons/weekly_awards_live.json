@@ -30,6 +30,24 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 57,
+        "receiving_yards": 431,
+        "rushing_yards": 7,
+        "total_yards": 495,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "George Kittle"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Ollie Gordon",
+            "Justin Jefferson",
+            "Travis Etienne",
+            "Zay Flowers"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 80,
@@ -63,24 +81,6 @@
         ]
     },
     {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 418,
-        "rushing_yards": 3,
-        "total_yards": 421,
-        "yet_to_play": [
-            "Jacoby Brissett",
-            "George Kittle"
-        ],
-        "in_play": [
-            "Justice Hill",
-            "Ollie Gordon",
-            "Justin Jefferson",
-            "Travis Etienne",
-            "Zay Flowers"
-        ]
-    },
-    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 158,
@@ -100,9 +100,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 10,
+        "receiving_yards": 18,
         "rushing_yards": 23,
-        "total_yards": 324,
+        "total_yards": 332,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
@@ -120,9 +120,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 109,
+        "receiving_yards": 117,
         "rushing_yards": 2,
-        "total_yards": 285,
+        "total_yards": 293,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
@@ -154,10 +154,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 49,
+        "passing_yards": 60,
         "receiving_yards": 86,
-        "rushing_yards": 73,
-        "total_yards": 208,
+        "rushing_yards": 82,
+        "total_yards": 228,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -192,9 +192,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 48,
-        "receiving_yards": 89,
-        "rushing_yards": 33,
-        "total_yards": 170,
+        "receiving_yards": 118,
+        "rushing_yards": 14,
+        "total_yards": 180,
         "yet_to_play": [
             "Mike Washington",
             "DeMario Douglas"
