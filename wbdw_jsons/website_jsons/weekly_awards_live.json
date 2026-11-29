@@ -38,9 +38,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
-        "receiving_yards": 316,
-        "rushing_yards": 243,
-        "total_yards": 817,
+        "receiving_yards": 329,
+        "rushing_yards": 246,
+        "total_yards": 833,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -52,8 +52,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 54,
         "receiving_yards": 342,
-        "rushing_yards": 253,
-        "total_yards": 649,
+        "rushing_yards": 270,
+        "total_yards": 666,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -66,9 +66,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 61,
-        "receiving_yards": 279,
+        "receiving_yards": 285,
         "rushing_yards": 258,
-        "total_yards": 598,
+        "total_yards": 604,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -119,9 +119,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 243,
-        "receiving_yards": 273,
+        "receiving_yards": 274,
         "rushing_yards": 12,
-        "total_yards": 528,
+        "total_yards": 529,
         "yet_to_play": [
             "Mike Washington"
         ],
