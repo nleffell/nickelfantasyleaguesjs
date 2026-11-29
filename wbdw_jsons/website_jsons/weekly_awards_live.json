@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 209,
-        "rushing_yards": 196,
-        "total_yards": 718,
+        "rushing_yards": 208,
+        "total_yards": 730,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -33,8 +33,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 62,
         "receiving_yards": 442,
-        "rushing_yards": 31,
-        "total_yards": 535,
+        "rushing_yards": 35,
+        "total_yards": 539,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -78,6 +78,25 @@
         "in_play": [
             "David Montgomery",
             "Cam Skattebo"
+        ]
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 68,
+        "receiving_yards": 180,
+        "rushing_yards": 113,
+        "total_yards": 361,
+        "yet_to_play": [
+            "Chig Okonkwo",
+            "Mike Evans",
+            "Tyler Allgeier"
+        ],
+        "in_play": [
+            "Trevor Lawrence",
+            "Bijan Robinson",
+            "Garrett Wilson",
+            "Nico Collins",
+            "Ja'Marr Chase"
         ]
     },
     {
@@ -136,30 +155,11 @@
         ]
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 68,
-        "receiving_yards": 165,
-        "rushing_yards": 86,
-        "total_yards": 319,
-        "yet_to_play": [
-            "Chig Okonkwo",
-            "Mike Evans",
-            "Tyler Allgeier"
-        ],
-        "in_play": [
-            "Trevor Lawrence",
-            "Bijan Robinson",
-            "Garrett Wilson",
-            "Nico Collins",
-            "Ja'Marr Chase"
-        ]
-    },
-    {
         "owner": "Ryan Shannon",
-        "passing_yards": 53,
+        "passing_yards": 110,
         "receiving_yards": 199,
-        "rushing_yards": 5,
-        "total_yards": 257,
+        "rushing_yards": 16,
+        "total_yards": 325,
         "yet_to_play": [
             "Ashton Jeanty",
             "Chuba Hubbard",
@@ -173,10 +173,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 86,
-        "receiving_yards": 140,
+        "passing_yards": 92,
+        "receiving_yards": 147,
         "rushing_yards": 14,
-        "total_yards": 240,
+        "total_yards": 253,
         "yet_to_play": [
             "Mike Washington",
             "DeMario Douglas"
@@ -193,8 +193,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 158,
-        "rushing_yards": 58,
-        "total_yards": 216,
+        "rushing_yards": 63,
+        "total_yards": 221,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
