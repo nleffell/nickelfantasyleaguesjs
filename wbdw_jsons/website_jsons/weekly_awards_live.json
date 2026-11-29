@@ -1,5 +1,23 @@
 [
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 205,
+        "receiving_yards": 605,
+        "rushing_yards": 146,
+        "total_yards": 956,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "George Kittle"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Ollie Gordon",
+            "Justin Jefferson",
+            "Travis Etienne",
+            "Zay Flowers"
+        ]
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 313,
@@ -11,24 +29,6 @@
             "Josh Downs",
             "Jonathan Taylor",
             "Chase Brown"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 187,
-        "receiving_yards": 587,
-        "rushing_yards": 145,
-        "total_yards": 919,
-        "yet_to_play": [
-            "Jacoby Brissett",
-            "George Kittle"
-        ],
-        "in_play": [
-            "Justice Hill",
-            "Ollie Gordon",
-            "Justin Jefferson",
-            "Travis Etienne",
-            "Zay Flowers"
         ]
     },
     {
@@ -51,8 +51,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 195,
         "receiving_yards": 227,
-        "rushing_yards": 196,
-        "total_yards": 618,
+        "rushing_yards": 197,
+        "total_yards": 619,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -102,9 +102,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 307,
+        "receiving_yards": 308,
         "rushing_yards": 199,
-        "total_yards": 506,
+        "total_yards": 507,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -114,6 +114,24 @@
         "in_play": [
             "Carnell Tate",
             "Tank Dell"
+        ]
+    },
+    {
+        "owner": "Chad Hill",
+        "passing_yards": 201,
+        "receiving_yards": 211,
+        "rushing_yards": 14,
+        "total_yards": 426,
+        "yet_to_play": [
+            "Mike Washington",
+            "DeMario Douglas"
+        ],
+        "in_play": [
+            "Geno Smith",
+            "Jordyn Tyson",
+            "Adonai Mitchell",
+            "T.J. Hockenson",
+            "Alvin Kamara"
         ]
     },
     {
@@ -134,29 +152,11 @@
         ]
     },
     {
-        "owner": "Chad Hill",
-        "passing_yards": 181,
-        "receiving_yards": 211,
-        "rushing_yards": 14,
-        "total_yards": 406,
-        "yet_to_play": [
-            "Mike Washington",
-            "DeMario Douglas"
-        ],
-        "in_play": [
-            "Geno Smith",
-            "Jordyn Tyson",
-            "Adonai Mitchell",
-            "T.J. Hockenson",
-            "Alvin Kamara"
-        ]
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 216,
-        "rushing_yards": 163,
-        "total_yards": 379,
+        "rushing_yards": 164,
+        "total_yards": 380,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
@@ -167,6 +167,24 @@
             "Isaiah Likely",
             "Jordan Mason",
             "Tony Pollard"
+        ]
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 174,
+        "receiving_yards": 205,
+        "rushing_yards": 0,
+        "total_yards": 379,
+        "yet_to_play": [
+            "Jadarian Price",
+            "Emeka Egbuka",
+            "Michael Mayer",
+            "Antonio Williams"
+        ],
+        "in_play": [
+            "Braelon Allen",
+            "Malik Nabers",
+            "Kyle Pitts"
         ]
     },
     {
@@ -187,24 +205,6 @@
             "Malik Washington",
             "Elic Ayomanor",
             "Woody Marks"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 174,
-        "receiving_yards": 184,
-        "rushing_yards": 4,
-        "total_yards": 362,
-        "yet_to_play": [
-            "Jadarian Price",
-            "Emeka Egbuka",
-            "Michael Mayer",
-            "Antonio Williams"
-        ],
-        "in_play": [
-            "Braelon Allen",
-            "Malik Nabers",
-            "Kyle Pitts"
         ]
     }
 ]
