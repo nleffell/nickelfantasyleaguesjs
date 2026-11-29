@@ -67,8 +67,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 61,
         "receiving_yards": 279,
-        "rushing_yards": 256,
-        "total_yards": 596,
+        "rushing_yards": 258,
+        "total_yards": 598,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -119,9 +119,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 243,
-        "receiving_yards": 266,
-        "rushing_yards": 13,
-        "total_yards": 522,
+        "receiving_yards": 273,
+        "rushing_yards": 12,
+        "total_yards": 528,
         "yet_to_play": [
             "Mike Washington"
         ],
