@@ -1,10 +1,10 @@
 [
     {
         "owner": "Victor Dankens",
-        "passing_yards": 234,
+        "passing_yards": 244,
         "receiving_yards": 639,
         "rushing_yards": 157,
-        "total_yards": 1030,
+        "total_yards": 1040,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -49,8 +49,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 284,
-        "rushing_yards": 199,
-        "total_yards": 741,
+        "rushing_yards": 198,
+        "total_yards": 740,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -113,28 +113,11 @@
         ]
     },
     {
-        "owner": "Chad Hill",
-        "passing_yards": 243,
-        "receiving_yards": 266,
-        "rushing_yards": 16,
-        "total_yards": 525,
-        "yet_to_play": [
-            "Mike Washington",
-            "DeMario Douglas"
-        ],
-        "in_play": [
-            "Geno Smith",
-            "Jordyn Tyson",
-            "Adonai Mitchell",
-            "Alvin Kamara"
-        ]
-    },
-    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 326,
-        "rushing_yards": 199,
-        "total_yards": 525,
+        "rushing_yards": 203,
+        "total_yards": 529,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -147,11 +130,28 @@
         ]
     },
     {
+        "owner": "Chad Hill",
+        "passing_yards": 243,
+        "receiving_yards": 266,
+        "rushing_yards": 14,
+        "total_yards": 523,
+        "yet_to_play": [
+            "Mike Washington",
+            "DeMario Douglas"
+        ],
+        "in_play": [
+            "Geno Smith",
+            "Jordyn Tyson",
+            "Adonai Mitchell",
+            "Alvin Kamara"
+        ]
+    },
+    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 272,
-        "rushing_yards": 219,
-        "total_yards": 491,
+        "rushing_yards": 216,
+        "total_yards": 488,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
@@ -167,8 +167,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 174,
         "receiving_yards": 225,
-        "rushing_yards": 43,
-        "total_yards": 442,
+        "rushing_yards": 48,
+        "total_yards": 447,
         "yet_to_play": [
             "Jadarian Price",
             "Emeka Egbuka",
@@ -184,8 +184,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 76,
-        "rushing_yards": 55,
-        "total_yards": 422,
+        "rushing_yards": 56,
+        "total_yards": 423,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
