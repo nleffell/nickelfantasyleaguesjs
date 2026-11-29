@@ -17,8 +17,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 77,
         "receiving_yards": 235,
-        "rushing_yards": 383,
-        "total_yards": 695,
+        "rushing_yards": 384,
+        "total_yards": 696,
         "yet_to_play": [
             "Jaxon Smith-Njigba",
             "Tetairoa McMillan",
@@ -31,10 +31,10 @@
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 57,
-        "receiving_yards": 431,
-        "rushing_yards": 27,
-        "total_yards": 515,
+        "passing_yards": 62,
+        "receiving_yards": 442,
+        "rushing_yards": 31,
+        "total_yards": 535,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -69,8 +69,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 198,
-        "rushing_yards": 179,
-        "total_yards": 458,
+        "rushing_yards": 184,
+        "total_yards": 463,
         "yet_to_play": [
             "Stefon Diggs",
             "Quinshon Judkins"
@@ -119,8 +119,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 291,
         "receiving_yards": 25,
-        "rushing_yards": 23,
-        "total_yards": 339,
+        "rushing_yards": 27,
+        "total_yards": 343,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Quentin Johnston",
@@ -137,10 +137,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 71,
+        "passing_yards": 68,
         "receiving_yards": 165,
         "rushing_yards": 86,
-        "total_yards": 322,
+        "total_yards": 319,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -192,9 +192,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 161,
+        "receiving_yards": 158,
         "rushing_yards": 58,
-        "total_yards": 219,
+        "total_yards": 216,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
