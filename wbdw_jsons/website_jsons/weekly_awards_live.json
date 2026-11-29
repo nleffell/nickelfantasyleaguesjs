@@ -39,8 +39,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 329,
-        "rushing_yards": 245,
-        "total_yards": 832,
+        "rushing_yards": 243,
+        "total_yards": 830,
         "yet_to_play": [],
         "in_play": [
             "Chig Okonkwo",
@@ -67,12 +67,26 @@
         "owner": "Tyler Smith",
         "passing_yards": 72,
         "receiving_yards": 283,
-        "rushing_yards": 260,
-        "total_yards": 615,
+        "rushing_yards": 259,
+        "total_yards": 614,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 107,
+        "rushing_yards": 151,
+        "total_yards": 603,
+        "yet_to_play": [
+            "Bucky Irving",
+            "Jalen Coker"
+        ],
+        "in_play": [
+            "Zach Charbonnet"
         ]
     },
     {
@@ -86,20 +100,6 @@
         ],
         "in_play": [
             "Stefon Diggs"
-        ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 345,
-        "receiving_yards": 107,
-        "rushing_yards": 139,
-        "total_yards": 591,
-        "yet_to_play": [
-            "Bucky Irving",
-            "Jalen Coker"
-        ],
-        "in_play": [
-            "Zach Charbonnet"
         ]
     },
     {
