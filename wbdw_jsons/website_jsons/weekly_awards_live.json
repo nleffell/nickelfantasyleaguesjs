@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 313,
         "receiving_yards": 209,
-        "rushing_yards": 218,
-        "total_yards": 740,
+        "rushing_yards": 217,
+        "total_yards": 739,
         "yet_to_play": [],
         "in_play": [
             "Drake London",
@@ -33,8 +33,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 62,
         "receiving_yards": 478,
-        "rushing_yards": 45,
-        "total_yards": 585,
+        "rushing_yards": 51,
+        "total_yards": 591,
         "yet_to_play": [
             "Jacoby Brissett",
             "George Kittle"
@@ -66,8 +66,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 80,
-        "rushing_yards": 55,
-        "total_yards": 480,
+        "rushing_yards": 73,
+        "total_yards": 498,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker",
@@ -82,10 +82,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 118,
+        "passing_yards": 133,
         "receiving_yards": 189,
         "rushing_yards": 112,
-        "total_yards": 419,
+        "total_yards": 434,
         "yet_to_play": [
             "Chig Okonkwo",
             "Mike Evans",
@@ -175,8 +175,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 197,
-        "rushing_yards": 79,
-        "total_yards": 276,
+        "rushing_yards": 93,
+        "total_yards": 290,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey"
