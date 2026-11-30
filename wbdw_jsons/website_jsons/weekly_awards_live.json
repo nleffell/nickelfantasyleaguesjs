@@ -10,9 +10,7 @@
             "Jerry Jeudy",
             "Chris Godwin"
         ],
-        "in_play": [
-            "Jaxon Smith-Njigba"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -21,9 +19,7 @@
         "rushing_yards": 157,
         "total_yards": 1123,
         "yet_to_play": [],
-        "in_play": [
-            "George Kittle"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brian Fuquay",
@@ -41,9 +37,7 @@
         "rushing_yards": 281,
         "total_yards": 934,
         "yet_to_play": [],
-        "in_play": [
-            "Mike Evans"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -55,9 +49,7 @@
             "Tre Tucker",
             "Harold Fannin"
         ],
-        "in_play": [
-            "Sam Darnold"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -66,9 +58,7 @@
         "rushing_yards": 298,
         "total_yards": 756,
         "yet_to_play": [],
-        "in_play": [
-            "Christian McCaffrey"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -91,9 +81,7 @@
             "Bucky Irving",
             "Jalen Coker"
         ],
-        "in_play": [
-            "Zach Charbonnet"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -139,8 +127,6 @@
             "Emeka Egbuka",
             "Michael Mayer"
         ],
-        "in_play": [
-            "Jadarian Price"
-        ]
+        "in_play": []
     }
 ]
