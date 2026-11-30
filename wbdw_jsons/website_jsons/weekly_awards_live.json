@@ -32,6 +32,18 @@
         "in_play": []
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 211,
+        "receiving_yards": 421,
+        "rushing_yards": 322,
+        "total_yards": 954,
+        "yet_to_play": [],
+        "in_play": [
+            "Tre Tucker",
+            "Harold Fannin"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 258,
         "receiving_yards": 395,
@@ -39,18 +51,6 @@
         "total_yards": 934,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 211,
-        "receiving_yards": 401,
-        "rushing_yards": 322,
-        "total_yards": 934,
-        "yet_to_play": [],
-        "in_play": [
-            "Tre Tucker",
-            "Harold Fannin"
-        ]
     },
     {
         "owner": "Tyler Smith",
