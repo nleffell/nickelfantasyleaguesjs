@@ -59,16 +59,15 @@
             "Harold Fannin"
         ],
         "in_play": [
-            "Sam Darnold",
-            "Omarion Hampton"
+            "Sam Darnold"
         ]
     },
     {
         "owner": "Tyler Smith",
         "passing_yards": 160,
-        "receiving_yards": 292,
-        "rushing_yards": 294,
-        "total_yards": 746,
+        "receiving_yards": 298,
+        "rushing_yards": 295,
+        "total_yards": 753,
         "yet_to_play": [],
         "in_play": [
             "Jayden Daniels",
@@ -78,16 +77,13 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 191,
+        "receiving_yards": 234,
         "rushing_yards": 164,
-        "total_yards": 646,
+        "total_yards": 689,
         "yet_to_play": [
             "KC Concepcion"
         ],
         "in_play": [
-            "Rhamondre Stevenson",
-            "Quentin Johnston",
-            "Hunter Henry",
             "Trey McBride"
         ]
     },
@@ -128,9 +124,7 @@
             "Ashton Jeanty",
             "Chuba Hubbard"
         ],
-        "in_play": [
-            "Ladd McConkey"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -141,9 +135,7 @@
         "yet_to_play": [
             "Mike Washington"
         ],
-        "in_play": [
-            "DeMario Douglas"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
