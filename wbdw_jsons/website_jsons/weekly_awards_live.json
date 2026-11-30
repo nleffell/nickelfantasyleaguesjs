@@ -7,10 +7,11 @@
         "total_yards": 1129,
         "yet_to_play": [
             "Tetairoa McMillan",
-            "Jerry Jeudy",
             "Chris Godwin"
         ],
-        "in_play": []
+        "in_play": [
+            "Jerry Jeudy"
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -45,11 +46,11 @@
         "receiving_yards": 345,
         "rushing_yards": 325,
         "total_yards": 881,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Tre Tucker",
             "Harold Fannin"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Tyler Smith",
@@ -66,10 +67,10 @@
         "receiving_yards": 234,
         "rushing_yards": 164,
         "total_yards": 689,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "KC Concepcion"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brad Lowe",
@@ -89,10 +90,10 @@
         "receiving_yards": 286,
         "rushing_yards": 249,
         "total_yards": 616,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Quinshon Judkins"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Ryan Shannon",
@@ -101,10 +102,11 @@
         "rushing_yards": 35,
         "total_yards": 596,
         "yet_to_play": [
-            "Ashton Jeanty",
             "Chuba Hubbard"
         ],
-        "in_play": []
+        "in_play": [
+            "Ashton Jeanty"
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -112,10 +114,10 @@
         "receiving_yards": 284,
         "rushing_yards": 14,
         "total_yards": 541,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Mike Washington"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -124,9 +126,10 @@
         "rushing_yards": 83,
         "total_yards": 521,
         "yet_to_play": [
-            "Emeka Egbuka",
-            "Michael Mayer"
+            "Emeka Egbuka"
         ],
-        "in_play": []
+        "in_play": [
+            "Michael Mayer"
+        ]
     }
 ]
