@@ -43,9 +43,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 211,
-        "receiving_yards": 366,
-        "rushing_yards": 325,
-        "total_yards": 902,
+        "receiving_yards": 377,
+        "rushing_yards": 322,
+        "total_yards": 910,
         "yet_to_play": [],
         "in_play": [
             "Tre Tucker",
@@ -76,8 +76,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 310,
-        "rushing_yards": 288,
-        "total_yards": 679,
+        "rushing_yards": 291,
+        "total_yards": 682,
         "yet_to_play": [],
         "in_play": [
             "Quinshon Judkins"
