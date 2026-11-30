@@ -22,7 +22,6 @@
         "total_yards": 1123,
         "yet_to_play": [],
         "in_play": [
-            "Jacoby Brissett",
             "George Kittle"
         ]
     },
@@ -43,17 +42,15 @@
         "total_yards": 934,
         "yet_to_play": [],
         "in_play": [
-            "Chig Okonkwo",
-            "Mike Evans",
-            "Tyler Allgeier"
+            "Mike Evans"
         ]
     },
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 211,
         "receiving_yards": 345,
-        "rushing_yards": 300,
-        "total_yards": 856,
+        "rushing_yards": 299,
+        "total_yards": 855,
         "yet_to_play": [
             "Tre Tucker",
             "Harold Fannin"
@@ -70,7 +67,6 @@
         "total_yards": 753,
         "yet_to_play": [],
         "in_play": [
-            "Jayden Daniels",
             "Christian McCaffrey"
         ]
     },
@@ -83,16 +79,14 @@
         "yet_to_play": [
             "KC Concepcion"
         ],
-        "in_play": [
-            "Trey McBride"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 113,
-        "rushing_yards": 181,
-        "total_yards": 639,
+        "rushing_yards": 177,
+        "total_yards": 635,
         "yet_to_play": [
             "Bucky Irving",
             "Jalen Coker"
@@ -110,9 +104,7 @@
         "yet_to_play": [
             "Quinshon Judkins"
         ],
-        "in_play": [
-            "Stefon Diggs"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -148,8 +140,7 @@
             "Michael Mayer"
         ],
         "in_play": [
-            "Jadarian Price",
-            "Antonio Williams"
+            "Jadarian Price"
         ]
     }
 ]
