@@ -9,9 +9,7 @@
             "Tetairoa McMillan",
             "Chris Godwin"
         ],
-        "in_play": [
-            "Jerry Jeudy"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -38,10 +36,7 @@
         "rushing_yards": 322,
         "total_yards": 954,
         "yet_to_play": [],
-        "in_play": [
-            "Tre Tucker",
-            "Harold Fannin"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -68,9 +63,7 @@
         "rushing_yards": 165,
         "total_yards": 752,
         "yet_to_play": [],
-        "in_play": [
-            "KC Concepcion"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -81,9 +74,7 @@
         "yet_to_play": [
             "Chuba Hubbard"
         ],
-        "in_play": [
-            "Ashton Jeanty"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -92,9 +83,7 @@
         "rushing_yards": 291,
         "total_yards": 682,
         "yet_to_play": [],
-        "in_play": [
-            "Quinshon Judkins"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -117,9 +106,7 @@
         "yet_to_play": [
             "Emeka Egbuka"
         ],
-        "in_play": [
-            "Michael Mayer"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -128,8 +115,6 @@
         "rushing_yards": 33,
         "total_yards": 560,
         "yet_to_play": [],
-        "in_play": [
-            "Mike Washington"
-        ]
+        "in_play": []
     }
 ]
