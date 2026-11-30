@@ -84,6 +84,11 @@
         },
         {
             "year": 2028,
+            "round": 2,
+            "pick": "TBD (Tyler Smith)"
+        },
+        {
+            "year": 2028,
             "round": 3,
             "pick": "TBD"
         },
@@ -99,8 +104,8 @@
         },
         {
             "year": 2029,
-            "round": 4,
-            "pick": "TBD"
+            "round": 3,
+            "pick": "TBD (TJ Pickeral)"
         }
     ],
     "Nick Leffell": [
@@ -262,6 +267,11 @@
             "year": 2027,
             "round": 2,
             "pick": "TBD (Chad Hill)"
+        },
+        {
+            "year": 2027,
+            "round": 2,
+            "pick": "TBD"
         },
         {
             "year": 2028,
@@ -607,11 +617,6 @@
         },
         {
             "year": 2028,
-            "round": 2,
-            "pick": "TBD (Tyler Smith)"
-        },
-        {
-            "year": 2028,
             "round": 3,
             "pick": "TBD"
         },
@@ -633,17 +638,17 @@
         {
             "year": 2029,
             "round": 3,
-            "pick": "TBD"
-        },
-        {
-            "year": 2029,
-            "round": 3,
             "pick": "TBD (Brian Fuquay)"
         },
         {
             "year": 2029,
             "round": 4,
             "pick": "TBD"
+        },
+        {
+            "year": 2029,
+            "round": 4,
+            "pick": "TBD (Jon Knicely)"
         }
     ],
     "Victor Dankens": [
@@ -656,11 +661,6 @@
             "year": 2027,
             "round": 2,
             "pick": "TBD"
-        },
-        {
-            "year": 2027,
-            "round": 2,
-            "pick": "TBD (Brian Fuquay)"
         },
         {
             "year": 2027,
