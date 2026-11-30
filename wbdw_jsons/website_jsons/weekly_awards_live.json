@@ -64,12 +64,23 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 291,
-        "receiving_yards": 239,
+        "receiving_yards": 274,
         "rushing_yards": 165,
-        "total_yards": 695,
+        "total_yards": 730,
         "yet_to_play": [],
         "in_play": [
             "KC Concepcion"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 81,
+        "receiving_yards": 299,
+        "rushing_yards": 273,
+        "total_yards": 653,
+        "yet_to_play": [],
+        "in_play": [
+            "Quinshon Judkins"
         ]
     },
     {
@@ -83,17 +94,6 @@
             "Jalen Coker"
         ],
         "in_play": []
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 81,
-        "receiving_yards": 286,
-        "rushing_yards": 265,
-        "total_yards": 632,
-        "yet_to_play": [],
-        "in_play": [
-            "Quinshon Judkins"
-        ]
     },
     {
         "owner": "Ryan Shannon",
