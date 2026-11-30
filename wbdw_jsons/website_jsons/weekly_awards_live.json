@@ -85,6 +85,17 @@
         "in_play": []
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 81,
+        "receiving_yards": 286,
+        "rushing_yards": 265,
+        "total_yards": 632,
+        "yet_to_play": [],
+        "in_play": [
+            "Quinshon Judkins"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 141,
         "receiving_yards": 420,
@@ -95,17 +106,6 @@
         ],
         "in_play": [
             "Ashton Jeanty"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 81,
-        "receiving_yards": 286,
-        "rushing_yards": 250,
-        "total_yards": 617,
-        "yet_to_play": [],
-        "in_play": [
-            "Quinshon Judkins"
         ]
     },
     {
