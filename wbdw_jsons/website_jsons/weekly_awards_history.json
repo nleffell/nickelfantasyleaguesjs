@@ -246,6 +246,13 @@
                 "value": 1033.0,
                 "amount": 50
             }
+        },
+        "12": {
+            "most combined yards": {
+                "owner": "Kyle Nester",
+                "value": 1315.0,
+                "amount": 50
+            }
         }
     }
 }
