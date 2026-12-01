@@ -6,10 +6,7 @@
         "rushing_yards": 410,
         "total_yards": 1315,
         "yet_to_play": [],
-        "in_play": [
-            "Tetairoa McMillan",
-            "Chris Godwin"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -45,10 +42,7 @@
         "rushing_yards": 321,
         "total_yards": 954,
         "yet_to_play": [],
-        "in_play": [
-            "Bucky Irving",
-            "Jalen Coker"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -66,9 +60,7 @@
         "rushing_yards": 275,
         "total_yards": 924,
         "yet_to_play": [],
-        "in_play": [
-            "Chuba Hubbard"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -100,13 +92,11 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 404,
+        "receiving_yards": 410,
         "rushing_yards": 83,
-        "total_yards": 661,
+        "total_yards": 667,
         "yet_to_play": [],
-        "in_play": [
-            "Emeka Egbuka"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
