@@ -59,6 +59,18 @@
         ]
     },
     {
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 215,
+        "rushing_yards": 221,
+        "total_yards": 781,
+        "yet_to_play": [],
+        "in_play": [
+            "Bucky Irving",
+            "Jalen Coker"
+        ]
+    },
+    {
         "owner": "Tyler Smith",
         "passing_yards": 160,
         "receiving_yards": 298,
@@ -75,18 +87,6 @@
         "total_yards": 752,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 345,
-        "receiving_yards": 122,
-        "rushing_yards": 221,
-        "total_yards": 688,
-        "yet_to_play": [],
-        "in_play": [
-            "Bucky Irving",
-            "Jalen Coker"
-        ]
     },
     {
         "owner": "TJ Pickeral",
