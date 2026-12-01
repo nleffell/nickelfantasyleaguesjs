@@ -48,6 +48,17 @@
         "in_play": []
     },
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 141,
+        "receiving_yards": 501,
+        "rushing_yards": 145,
+        "total_yards": 787,
+        "yet_to_play": [],
+        "in_play": [
+            "Chuba Hubbard"
+        ]
+    },
+    {
         "owner": "Tyler Smith",
         "passing_yards": 160,
         "receiving_yards": 298,
@@ -64,17 +75,6 @@
         "total_yards": 752,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 141,
-        "receiving_yards": 501,
-        "rushing_yards": 85,
-        "total_yards": 727,
-        "yet_to_play": [],
-        "in_play": [
-            "Chuba Hubbard"
-        ]
     },
     {
         "owner": "TJ Pickeral",
