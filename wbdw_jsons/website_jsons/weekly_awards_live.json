@@ -1,109 +1,109 @@
 [
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 304,
-        "receiving_yards": 406,
-        "rushing_yards": 323,
-        "total_yards": 1033,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 289,
-        "receiving_yards": 314,
-        "rushing_yards": 346,
-        "total_yards": 949,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 300,
-        "receiving_yards": 435,
-        "rushing_yards": 204,
-        "total_yards": 939,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 279,
-        "receiving_yards": 205,
-        "rushing_yards": 314,
-        "total_yards": 798,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 301,
-        "receiving_yards": 421,
-        "rushing_yards": 46,
-        "total_yards": 768,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 194,
-        "receiving_yards": 310,
-        "rushing_yards": 244,
-        "total_yards": 748,
+        "passing_yards": 346,
+        "receiving_yards": 559,
+        "rushing_yards": 410,
+        "total_yards": 1315,
         "yet_to_play": [],
         "in_play": []
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 276,
-        "receiving_yards": 315,
-        "rushing_yards": 97,
-        "total_yards": 688,
+        "passing_yards": 251,
+        "receiving_yards": 715,
+        "rushing_yards": 157,
+        "total_yards": 1123,
         "yet_to_play": [],
         "in_play": []
     },
     {
-        "owner": "Brad Lowe",
-        "passing_yards": 181,
-        "receiving_yards": 365,
-        "rushing_yards": 135,
-        "total_yards": 681,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 325,
-        "receiving_yards": 196,
-        "rushing_yards": 145,
-        "total_yards": 666,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 324,
-        "receiving_yards": 258,
-        "rushing_yards": 75,
-        "total_yards": 657,
+        "owner": "Brian Fuquay",
+        "passing_yards": 313,
+        "receiving_yards": 338,
+        "rushing_yards": 320,
+        "total_yards": 971,
         "yet_to_play": [],
         "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 102,
-        "receiving_yards": 364,
-        "rushing_yards": 116,
-        "total_yards": 582,
+        "passing_yards": 211,
+        "receiving_yards": 421,
+        "rushing_yards": 322,
+        "total_yards": 954,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 288,
+        "rushing_yards": 321,
+        "total_yards": 954,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 258,
+        "receiving_yards": 395,
+        "rushing_yards": 281,
+        "total_yards": 934,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 141,
+        "receiving_yards": 508,
+        "rushing_yards": 275,
+        "total_yards": 924,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 160,
+        "receiving_yards": 298,
+        "rushing_yards": 298,
+        "total_yards": 756,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 291,
+        "receiving_yards": 296,
+        "rushing_yards": 165,
+        "total_yards": 752,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 81,
+        "receiving_yards": 310,
+        "rushing_yards": 291,
+        "total_yards": 682,
+        "yet_to_play": [],
+        "in_play": []
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 174,
+        "receiving_yards": 411,
+        "rushing_yards": 83,
+        "total_yards": 668,
         "yet_to_play": [],
         "in_play": []
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 254,
-        "receiving_yards": 184,
-        "rushing_yards": 85,
-        "total_yards": 523,
+        "passing_yards": 243,
+        "receiving_yards": 284,
+        "rushing_yards": 33,
+        "total_yards": 560,
         "yet_to_play": [],
         "in_play": []
     }
