@@ -77,6 +77,18 @@
         "in_play": []
     },
     {
+        "owner": "Brad Lowe",
+        "passing_yards": 345,
+        "receiving_yards": 118,
+        "rushing_yards": 220,
+        "total_yards": 683,
+        "yet_to_play": [],
+        "in_play": [
+            "Bucky Irving",
+            "Jalen Coker"
+        ]
+    },
+    {
         "owner": "TJ Pickeral",
         "passing_yards": 81,
         "receiving_yards": 310,
@@ -84,18 +96,6 @@
         "total_yards": 682,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 345,
-        "receiving_yards": 118,
-        "rushing_yards": 218,
-        "total_yards": 681,
-        "yet_to_play": [],
-        "in_play": [
-            "Bucky Irving",
-            "Jalen Coker"
-        ]
     },
     {
         "owner": "Nick Leffell",
