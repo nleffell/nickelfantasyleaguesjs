@@ -2,9 +2,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 346,
-        "receiving_yards": 478,
+        "receiving_yards": 496,
         "rushing_yards": 410,
-        "total_yards": 1234,
+        "total_yards": 1252,
         "yet_to_play": [],
         "in_play": [
             "Tetairoa McMillan",
@@ -51,8 +51,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 141,
         "receiving_yards": 501,
-        "rushing_yards": 150,
-        "total_yards": 792,
+        "rushing_yards": 174,
+        "total_yards": 816,
         "yet_to_play": [],
         "in_play": [
             "Chuba Hubbard"
@@ -79,9 +79,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 345,
-        "receiving_yards": 118,
+        "receiving_yards": 155,
         "rushing_yards": 220,
-        "total_yards": 683,
+        "total_yards": 720,
         "yet_to_play": [],
         "in_play": [
             "Bucky Irving",
