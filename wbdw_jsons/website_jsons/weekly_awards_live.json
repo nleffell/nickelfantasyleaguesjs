@@ -5,11 +5,11 @@
         "receiving_yards": 443,
         "rushing_yards": 410,
         "total_yards": 1199,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Tetairoa McMillan",
             "Chris Godwin"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -68,13 +68,13 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 141,
-        "receiving_yards": 486,
-        "rushing_yards": 77,
-        "total_yards": 704,
-        "yet_to_play": [
+        "receiving_yards": 490,
+        "rushing_yards": 80,
+        "total_yards": 711,
+        "yet_to_play": [],
+        "in_play": [
             "Chuba Hubbard"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "TJ Pickeral",
@@ -91,11 +91,11 @@
         "receiving_yards": 113,
         "rushing_yards": 177,
         "total_yards": 635,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Bucky Irving",
             "Jalen Coker"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -103,10 +103,10 @@
         "receiving_yards": 337,
         "rushing_yards": 83,
         "total_yards": 594,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Emeka Egbuka"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
