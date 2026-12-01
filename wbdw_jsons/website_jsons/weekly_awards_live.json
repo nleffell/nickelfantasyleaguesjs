@@ -89,8 +89,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 345,
         "receiving_yards": 113,
-        "rushing_yards": 177,
-        "total_yards": 635,
+        "rushing_yards": 180,
+        "total_yards": 638,
         "yet_to_play": [],
         "in_play": [
             "Bucky Irving",
@@ -100,9 +100,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 174,
-        "receiving_yards": 337,
+        "receiving_yards": 356,
         "rushing_yards": 83,
-        "total_yards": 594,
+        "total_yards": 613,
         "yet_to_play": [],
         "in_play": [
             "Emeka Egbuka"
