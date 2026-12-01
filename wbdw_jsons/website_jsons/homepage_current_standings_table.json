@@ -3,108 +3,108 @@
         "place": "1st",
         "owner": "Kyle Nester",
         "team_name": "Ron Mexico ",
-        "record": "20-2",
-        "points": "1694",
+        "record": "22-2",
+        "points": "1912",
         "agg_record": "101-20-0",
-        "max_points_for": 1981.62
+        "max_points_for": 2203.86
     },
     {
         "place": "2nd",
         "owner": "TJ Pickeral",
         "team_name": "I\u2019m All En",
-        "record": "19-3",
-        "points": "1596",
+        "record": "19-5",
+        "points": "1691",
         "agg_record": "91-30-0",
-        "max_points_for": 1786.98
+        "max_points_for": 1919.24
     },
     {
         "place": "3rd",
         "owner": "Victor Dankens",
         "team_name": "Good Morning Ladies",
-        "record": "15-7",
-        "points": "1517",
+        "record": "17-7",
+        "points": "1704",
         "agg_record": "79-41-1",
-        "max_points_for": 1741.26
+        "max_points_for": 1931.76
     },
     {
         "place": "4th",
         "owner": "Brian Fuquay",
         "team_name": "Anyone Want Bijan?",
-        "record": "15-7",
-        "points": "1478",
+        "record": "16-8",
+        "points": "1617",
         "agg_record": "73-48-0",
-        "max_points_for": 1675.0
+        "max_points_for": 1835.52
     },
     {
         "place": "5th",
-        "owner": "Tyler Smith",
-        "team_name": "Grandpa and the Gang",
-        "record": "13-9",
-        "points": "1483",
-        "agg_record": "71-50-0",
-        "max_points_for": 1746.9
+        "owner": "Ryan Shannon",
+        "team_name": "no team name",
+        "record": "14-10",
+        "points": "1649",
+        "agg_record": "77-44-0",
+        "max_points_for": 2019.7
     },
     {
         "place": "6th",
-        "owner": "Ryan Shannon",
-        "team_name": "no team name",
-        "record": "12-10",
-        "points": "1497",
-        "agg_record": "77-44-0",
-        "max_points_for": 1843.56
+        "owner": "Tyler Smith",
+        "team_name": "Grandpa and the Gang",
+        "record": "13-11",
+        "points": "1589",
+        "agg_record": "71-50-0",
+        "max_points_for": 1863.02
     },
     {
         "place": "7th",
         "owner": "Nick Janowicz",
         "team_name": "Dan Patrick and the Gang",
-        "record": "11-11",
-        "points": "1498",
+        "record": "11-13",
+        "points": "1628",
         "agg_record": "70-51-0",
-        "max_points_for": 1812.04
+        "max_points_for": 1957.66
     },
     {
         "place": "8th",
         "owner": "Nick Leffell",
         "team_name": "Team Name Redacted",
-        "record": "7-15",
-        "points": "1161",
+        "record": "8-16",
+        "points": "1267",
         "agg_record": "40-81-0",
-        "max_points_for": 1401.58
+        "max_points_for": 1542.72
     },
     {
         "place": "9th",
-        "owner": "Brad Lowe",
-        "team_name": "Damn She Purdy",
-        "record": "6-16",
-        "points": "1181",
-        "agg_record": "34-86-1",
-        "max_points_for": 1433.64
+        "owner": "Jon Knicely",
+        "team_name": "Teamy McTeamface",
+        "record": "7-17",
+        "points": "1365",
+        "agg_record": "38-83-0",
+        "max_points_for": 1689.78
     },
     {
         "place": "10th",
-        "owner": "Jon Knicely",
-        "team_name": "Teamy McTeamface",
-        "record": "5-17",
-        "points": "1229",
-        "agg_record": "38-83-0",
-        "max_points_for": 1546.24
+        "owner": "Patrick Neafsey",
+        "team_name": "Darts Inside",
+        "record": "7-17",
+        "points": "1344",
+        "agg_record": "32-89-0",
+        "max_points_for": 1549.52
     },
     {
         "place": "11th",
-        "owner": "Patrick Neafsey",
-        "team_name": "Darts Inside",
-        "record": "5-17",
-        "points": "1193",
-        "agg_record": "32-89-0",
-        "max_points_for": 1386.98
+        "owner": "Brad Lowe",
+        "team_name": "Damn She Purdy",
+        "record": "6-18",
+        "points": "1311",
+        "agg_record": "34-86-1",
+        "max_points_for": 1595.34
     },
     {
         "place": "12th",
         "owner": "Chad Hill",
         "team_name": "Russini\u2019s Receipts",
-        "record": "4-18",
-        "points": "997",
+        "record": "4-20",
+        "points": "1073",
         "agg_record": "19-102-0",
-        "max_points_for": 1227.3
+        "max_points_for": 1326.26
     }
 ]
