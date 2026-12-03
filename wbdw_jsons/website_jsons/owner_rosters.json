@@ -148,7 +148,7 @@
             "name": "Dallas Goedert",
             "position": "TE",
             "team": "PHI",
-            "starter": "yes",
+            "starter": "no",
             "age": 31,
             "sleeper_rank": 94,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3121023",
@@ -185,7 +185,7 @@
             "position": "RB",
             "team": "MIN",
             "starter": "no",
-            "age": 31,
+            "age": 32,
             "sleeper_rank": 85,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3042519",
             "roto_link": "https://www.rotowire.com/football/player/aaron-jonessr-11763/",
@@ -651,18 +651,6 @@
             "fp_pos_rank": 47
         },
         {
-            "name": "DJ Giddens",
-            "position": "RB",
-            "team": "IND",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 503,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/dj-giddens-18443/",
-            "fp_rank": 360,
-            "fp_pos_rank": 76
-        },
-        {
             "name": "Marlin Klein",
             "position": "TE",
             "team": "HOU",
@@ -673,6 +661,18 @@
             "roto_link": "https://www.rotowire.com/football/player/marlin-klein-19352/",
             "fp_rank": 371,
             "fp_pos_rank": 50
+        },
+        {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "team": "NE",
+            "starter": "yes",
+            "age": 28,
+            "sleeper_rank": 656,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/tommy-devito-16797/",
+            "fp_rank": 471,
+            "fp_pos_rank": 64
         }
     ],
     "Chad Hill": [
@@ -879,18 +879,6 @@
             "roto_link": "https://www.rotowire.com/football/player/tez-johnson-18484/",
             "fp_rank": 303,
             "fp_pos_rank": 108
-        },
-        {
-            "name": "Xavier Legette",
-            "position": "WR",
-            "team": "CAR",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 527,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/xavier-legette-17734/",
-            "fp_rank": 311,
-            "fp_pos_rank": 111
         },
         {
             "name": "Brenen Thompson",
@@ -1327,16 +1315,16 @@
             "fp_pos_rank": 103
         },
         {
-            "name": "Brevyn Spann-Ford",
+            "name": "Nate Boerkircher",
             "position": "TE",
-            "team": "DAL",
+            "team": "JAX",
             "starter": "no",
-            "age": 26,
-            "sleeper_rank": 634,
+            "age": 25,
+            "sleeper_rank": 674,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/brevyn-spannford-17908/",
-            "fp_rank": 679,
-            "fp_pos_rank": 117
+            "roto_link": "https://www.rotowire.com/football/player/nate-boerkircher-19448/",
+            "fp_rank": 477,
+            "fp_pos_rank": 63
         },
         {
             "name": "Myles Price",
@@ -1617,6 +1605,18 @@
             "fp_pos_rank": 41
         },
         {
+            "name": "Colby Parkinson",
+            "position": "TE",
+            "team": "LAR",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 136,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4242557",
+            "roto_link": "https://www.rotowire.com/football/player/colby-parkinson-14463/",
+            "fp_rank": 318,
+            "fp_pos_rank": 43
+        },
+        {
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
@@ -1675,18 +1675,6 @@
             "roto_link": "https://www.rotowire.com/football/player/israel-abanikanda-16735/",
             "fp_rank": 535,
             "fp_pos_rank": 132
-        },
-        {
-            "name": "Xavier Restrepo",
-            "position": "WR",
-            "team": "TEN",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 633,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/xavier-restrepo-18466/",
-            "fp_rank": 666,
-            "fp_pos_rank": 191
         }
     ],
     "Nick Janowicz": [
@@ -2141,7 +2129,7 @@
             "position": "WR",
             "team": "PIT",
             "starter": "no",
-            "age": 22,
+            "age": 23,
             "sleeper_rank": 194,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/germie-bernard-19263/",
@@ -2370,7 +2358,7 @@
             "name": "Parker Washington",
             "position": "WR",
             "team": "JAX",
-            "starter": "yes",
+            "starter": "no",
             "age": 24,
             "sleeper_rank": 68,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -2697,7 +2685,7 @@
             "position": "RB",
             "team": "LV",
             "starter": "yes",
-            "age": 22,
+            "age": 23,
             "sleeper_rank": 12,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ashton-jeanty-18487/",
@@ -2744,7 +2732,7 @@
             "name": "Matthew Golden",
             "position": "WR",
             "team": "GB",
-            "starter": "no",
+            "starter": "yes",
             "age": 23,
             "sleeper_rank": 118,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -2768,7 +2756,7 @@
             "name": "Christian Watson",
             "position": "WR",
             "team": "GB",
-            "starter": "yes",
+            "starter": "no",
             "age": 27,
             "sleeper_rank": 64,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -3321,7 +3309,7 @@
         {
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": "PHI",
+            "team": "FA",
             "starter": "no",
             "age": 22,
             "sleeper_rank": 189,
@@ -3444,7 +3432,7 @@
             "name": "Jakobi Meyers",
             "position": "WR",
             "team": "JAX",
-            "starter": "no",
+            "starter": "yes",
             "age": 30,
             "sleeper_rank": 77,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3916433",
@@ -4007,18 +3995,6 @@
             "fp_pos_rank": 118
         },
         {
-            "name": "Jalon Daniels",
-            "position": "QB",
-            "team": "TB",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 647,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jalon-daniels-19292/",
-            "fp_rank": 340,
-            "fp_pos_rank": 49
-        },
-        {
             "name": "Justice Hill",
             "position": "RB",
             "team": "BAL",
@@ -4029,6 +4005,18 @@
             "roto_link": "https://www.rotowire.com/football/player/justice-hill-13427/",
             "fp_rank": 385,
             "fp_pos_rank": 81
+        },
+        {
+            "name": "Spencer Rattler",
+            "position": "QB",
+            "team": "NO",
+            "starter": "yes",
+            "age": 26,
+            "sleeper_rank": 686,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/spencer-rattler-17782/",
+            "fp_rank": 428,
+            "fp_pos_rank": 59
         }
     ]
 }
