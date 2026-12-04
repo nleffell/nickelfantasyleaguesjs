@@ -1,10 +1,10 @@
 [
     {
         "owner": "Nick Leffell",
-        "passing_yards": 187,
+        "passing_yards": 200,
         "receiving_yards": 0,
         "rushing_yards": 8,
-        "total_yards": 195,
+        "total_yards": 208,
         "yet_to_play": [
             "Josh Jacobs",
             "Jadarian Price",
@@ -23,9 +23,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
-        "receiving_yards": 82,
+        "receiving_yards": 93,
         "rushing_yards": 15,
-        "total_yards": 97,
+        "total_yards": 108,
         "yet_to_play": [
             "Jared Goff",
             "James Cook",
