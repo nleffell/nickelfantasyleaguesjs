@@ -1,10 +1,10 @@
 [
     {
         "owner": "Nick Leffell",
-        "passing_yards": 100,
+        "passing_yards": 156,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 100,
+        "total_yards": 156,
         "yet_to_play": [
             "Josh Jacobs",
             "Jadarian Price",
@@ -23,9 +23,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
-        "receiving_yards": 41,
+        "receiving_yards": 82,
         "rushing_yards": 11,
-        "total_yards": 52,
+        "total_yards": 93,
         "yet_to_play": [
             "Jared Goff",
             "James Cook",
@@ -41,32 +41,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 35,
-        "rushing_yards": 0,
-        "total_yards": 35,
-        "yet_to_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey",
-            "Tony Pollard",
-            "Jakobi Meyers",
-            "DJ Moore",
-            "Jordan Mason",
-            "Isaiah Likely",
-            "Dalton Schultz"
-        ],
-        "in_play": [
-            "Konata Mumpfield",
-            "Travis Kelce"
-        ]
-    },
-    {
         "owner": "Ryan Shannon",
         "passing_yards": 0,
-        "receiving_yards": 29,
+        "receiving_yards": 45,
         "rushing_yards": 0,
-        "total_yards": 29,
+        "total_yards": 45,
         "yet_to_play": [
             "Joe Burrow",
             "Dylan Sampson",
@@ -80,6 +59,27 @@
         ],
         "in_play": [
             "Rashee Rice"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 34,
+        "rushing_yards": 0,
+        "total_yards": 34,
+        "yet_to_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey",
+            "Tony Pollard",
+            "Jakobi Meyers",
+            "DJ Moore",
+            "Jordan Mason",
+            "Isaiah Likely",
+            "Dalton Schultz"
+        ],
+        "in_play": [
+            "Konata Mumpfield",
+            "Travis Kelce"
         ]
     },
     {
