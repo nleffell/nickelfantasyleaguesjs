@@ -1030,7 +1030,7 @@
             "name": "KC Concepcion Jr.",
             "position": "WR",
             "team": "CLE",
-            "starter": "no",
+            "starter": "yes",
             "age": 22,
             "sleeper_rank": 111,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -1042,7 +1042,7 @@
             "name": "Denzel Boston",
             "position": "WR",
             "team": "CLE",
-            "starter": "yes",
+            "starter": "no",
             "age": 22,
             "sleeper_rank": 153,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -1919,6 +1919,18 @@
             "fp_pos_rank": 116
         },
         {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 155,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/sean-tucker-16728/",
+            "fp_rank": 344,
+            "fp_pos_rank": 73
+        },
+        {
             "name": "Xavier Hutchinson",
             "position": "WR",
             "team": "HOU",
@@ -1941,18 +1953,6 @@
             "roto_link": "https://www.rotowire.com/football/player/sione-vaki-17760/",
             "fp_rank": 393,
             "fp_pos_rank": 84
-        },
-        {
-            "name": "CJ Daniels",
-            "position": "WR",
-            "team": "LAR",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 550,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/cj-daniels-19316/",
-            "fp_rank": 398,
-            "fp_pos_rank": 133
         },
         {
             "name": "Dohnte Meyers",
@@ -3309,7 +3309,7 @@
         {
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": "FA",
+            "team": "PHI",
             "starter": "no",
             "age": 22,
             "sleeper_rank": 189,
@@ -3528,7 +3528,7 @@
             "name": "Carson Beck",
             "position": "QB",
             "team": "ARI",
-            "starter": "yes",
+            "starter": "no",
             "age": 24,
             "sleeper_rank": 287,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -3901,7 +3901,7 @@
         {
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": "DEN",
+            "team": "FA",
             "starter": "no",
             "age": 27,
             "sleeper_rank": 68,
