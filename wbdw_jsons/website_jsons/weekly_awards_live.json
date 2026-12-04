@@ -1,10 +1,10 @@
 [
     {
         "owner": "Nick Leffell",
-        "passing_yards": 0,
+        "passing_yards": 17,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 0,
+        "total_yards": 17,
         "yet_to_play": [
             "Patrick Mahomes",
             "Josh Jacobs",
@@ -16,6 +16,25 @@
             "Josh Cameron",
             "Germie Bernard",
             "Will Shipley"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Brian Fuquay",
+        "passing_yards": 0,
+        "receiving_yards": 17,
+        "rushing_yards": 0,
+        "total_yards": 17,
+        "yet_to_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "James Cook",
+            "Drake London",
+            "Rome Odunze",
+            "Tucker Kraft",
+            "Saquon Barkley",
+            "Chase Brown",
+            "Jonah Coleman"
         ],
         "in_play": []
     },
@@ -96,25 +115,6 @@
             "David Montgomery",
             "Jacory Croskey-Merritt",
             "Cam Skattebo"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "James Cook",
-            "Drake London",
-            "Rome Odunze",
-            "Tucker Kraft",
-            "Saquon Barkley",
-            "Chase Brown",
-            "Jonah Coleman"
         ],
         "in_play": []
     },
