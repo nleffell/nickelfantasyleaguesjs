@@ -24,8 +24,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 33,
-        "rushing_yards": 2,
-        "total_yards": 35,
+        "rushing_yards": 6,
+        "total_yards": 39,
         "yet_to_play": [
             "Jared Goff",
             "James Cook",
@@ -44,8 +44,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 0,
-        "rushing_yards": 20,
-        "total_yards": 20,
+        "rushing_yards": 22,
+        "total_yards": 22,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -64,9 +64,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 0,
-        "receiving_yards": 11,
+        "receiving_yards": 12,
         "rushing_yards": 0,
-        "total_yards": 11,
+        "total_yards": 12,
         "yet_to_play": [
             "Joe Burrow",
             "Dylan Sampson",
@@ -85,9 +85,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 4,
+        "receiving_yards": 3,
         "rushing_yards": 0,
-        "total_yards": 4,
+        "total_yards": 3,
         "yet_to_play": [
             "Jayden Daniels",
             "Christian McCaffrey",
