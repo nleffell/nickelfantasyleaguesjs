@@ -1,10 +1,10 @@
 [
     {
         "owner": "Nick Leffell",
-        "passing_yards": 23,
+        "passing_yards": 53,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 23,
+        "total_yards": 53,
         "yet_to_play": [
             "Josh Jacobs",
             "Jadarian Price",
@@ -23,9 +23,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
-        "receiving_yards": 18,
-        "rushing_yards": 3,
-        "total_yards": 21,
+        "receiving_yards": 33,
+        "rushing_yards": 2,
+        "total_yards": 35,
         "yet_to_play": [
             "Jared Goff",
             "James Cook",
@@ -62,6 +62,48 @@
         ]
     },
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 0,
+        "receiving_yards": 11,
+        "rushing_yards": 0,
+        "total_yards": 11,
+        "yet_to_play": [
+            "Joe Burrow",
+            "Dylan Sampson",
+            "Chuba Hubbard",
+            "Christian Watson",
+            "Matthew Golden",
+            "Dalton Kincaid",
+            "Chris Olave",
+            "George Pickens",
+            "Ladd McConkey"
+        ],
+        "in_play": [
+            "Rashee Rice"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 4,
+        "rushing_yards": 0,
+        "total_yards": 4,
+        "yet_to_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey",
+            "Tony Pollard",
+            "Jakobi Meyers",
+            "DJ Moore",
+            "Jordan Mason",
+            "Isaiah Likely",
+            "Dalton Schultz"
+        ],
+        "in_play": [
+            "Konata Mumpfield",
+            "Travis Kelce"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -80,27 +122,6 @@
             "Chimere Dike"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Joe Burrow",
-            "Dylan Sampson",
-            "Chuba Hubbard",
-            "Christian Watson",
-            "Matthew Golden",
-            "Dalton Kincaid",
-            "Chris Olave",
-            "George Pickens",
-            "Ladd McConkey"
-        ],
-        "in_play": [
-            "Rashee Rice"
-        ]
     },
     {
         "owner": "Chad Hill",
@@ -222,26 +243,5 @@
             "Jordan Addison"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey",
-            "Tony Pollard",
-            "Jakobi Meyers",
-            "DJ Moore",
-            "Jordan Mason",
-            "Isaiah Likely",
-            "Dalton Schultz"
-        ],
-        "in_play": [
-            "Konata Mumpfield",
-            "Travis Kelce"
-        ]
     }
 ]
