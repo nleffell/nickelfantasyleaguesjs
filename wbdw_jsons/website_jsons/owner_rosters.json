@@ -9,20 +9,8 @@
             "sleeper_rank": 32,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/bucky-irving-17784/",
-            "fp_rank": 43,
-            "fp_pos_rank": 12
-        },
-        {
-            "name": "Caleb Williams",
-            "position": "QB",
-            "team": "CHI",
-            "starter": "yes",
-            "age": 25,
-            "sleeper_rank": 22,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/caleb-williams-17695/",
-            "fp_rank": 44,
-            "fp_pos_rank": 6
+            "fp_rank": 40,
+            "fp_pos_rank": 11
         },
         {
             "name": "Tee Higgins",
@@ -34,7 +22,19 @@
             "espn_link": "https://www.espn.com/nfl/player/_/id/4239993",
             "roto_link": "https://www.rotowire.com/football/player/tee-higgins-14506/",
             "fp_rank": 45,
-            "fp_pos_rank": 20
+            "fp_pos_rank": 21
+        },
+        {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "team": "CHI",
+            "starter": "yes",
+            "age": 25,
+            "sleeper_rank": 22,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/caleb-williams-17695/",
+            "fp_rank": 46,
+            "fp_pos_rank": 6
         },
         {
             "name": "Brock Purdy",
@@ -45,68 +45,8 @@
             "sleeper_rank": 56,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/brock-purdy-15834/",
-            "fp_rank": 63,
+            "fp_rank": 59,
             "fp_pos_rank": 9
-        },
-        {
-            "name": "TreVeyon Henderson",
-            "position": "RB",
-            "team": "NE",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 39,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/treveyon-henderson-18517/",
-            "fp_rank": 89,
-            "fp_pos_rank": 22
-        },
-        {
-            "name": "Marvin Harrison Jr.",
-            "position": "WR",
-            "team": "HOU",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 73,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/marvin-harrisonjr-17674/",
-            "fp_rank": 94,
-            "fp_pos_rank": 35
-        },
-        {
-            "name": "Michael Pittman Jr.",
-            "position": "WR",
-            "team": "PIT",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 107,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4035687",
-            "roto_link": "https://www.rotowire.com/football/player/michael-pittmanjr-14378/",
-            "fp_rank": 95,
-            "fp_pos_rank": 36
-        },
-        {
-            "name": "Kenyon Sadiq",
-            "position": "TE",
-            "team": "NYJ",
-            "starter": "no",
-            "age": 21,
-            "sleeper_rank": 109,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kenyon-sadiq-19279/",
-            "fp_rank": 96,
-            "fp_pos_rank": 11
-        },
-        {
-            "name": "Bo Nix",
-            "position": "QB",
-            "team": "DEN",
-            "starter": "yes",
-            "age": 26,
-            "sleeper_rank": 45,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/bo-nix-16995/",
-            "fp_rank": 101,
-            "fp_pos_rank": 15
         },
         {
             "name": "Jalen Coker",
@@ -117,8 +57,44 @@
             "sleeper_rank": 132,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jalen-coker-17976/",
-            "fp_rank": 102,
-            "fp_pos_rank": 38
+            "fp_rank": 96,
+            "fp_pos_rank": 36
+        },
+        {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "team": "HOU",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 73,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/marvin-harrisonjr-17674/",
+            "fp_rank": 98,
+            "fp_pos_rank": 37
+        },
+        {
+            "name": "Kenyon Sadiq",
+            "position": "TE",
+            "team": "NYJ",
+            "starter": "no",
+            "age": 21,
+            "sleeper_rank": 109,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kenyon-sadiq-19279/",
+            "fp_rank": 101,
+            "fp_pos_rank": 12
+        },
+        {
+            "name": "TreVeyon Henderson",
+            "position": "RB",
+            "team": "NE",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 39,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/treveyon-henderson-18517/",
+            "fp_rank": 106,
+            "fp_pos_rank": 27
         },
         {
             "name": "Jordan Addison",
@@ -129,8 +105,32 @@
             "sleeper_rank": 99,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jordan-addison-16895/",
-            "fp_rank": 105,
-            "fp_pos_rank": 40
+            "fp_rank": 111,
+            "fp_pos_rank": 42
+        },
+        {
+            "name": "Michael Pittman Jr.",
+            "position": "WR",
+            "team": "PIT",
+            "starter": "no",
+            "age": 29,
+            "sleeper_rank": 107,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4035687",
+            "roto_link": "https://www.rotowire.com/football/player/michael-pittmanjr-14378/",
+            "fp_rank": 114,
+            "fp_pos_rank": 44
+        },
+        {
+            "name": "Bo Nix",
+            "position": "QB",
+            "team": "DEN",
+            "starter": "yes",
+            "age": 26,
+            "sleeper_rank": 45,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/bo-nix-16995/",
+            "fp_rank": 120,
+            "fp_pos_rank": 18
         },
         {
             "name": "De'Zhaun Stribling",
@@ -141,20 +141,8 @@
             "sleeper_rank": 112,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/dezhaun-stribling-19330/",
-            "fp_rank": 131,
-            "fp_pos_rank": 50
-        },
-        {
-            "name": "Dallas Goedert",
-            "position": "TE",
-            "team": "PHI",
-            "starter": "no",
-            "age": 31,
-            "sleeper_rank": 94,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3121023",
-            "roto_link": "https://www.rotowire.com/football/player/dallas-goedert-12860/",
-            "fp_rank": 138,
-            "fp_pos_rank": 14
+            "fp_rank": 121,
+            "fp_pos_rank": 47
         },
         {
             "name": "Zach Charbonnet",
@@ -165,8 +153,20 @@
             "sleeper_rank": 101,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/zach-charbonnet-16897/",
-            "fp_rank": 157,
-            "fp_pos_rank": 35
+            "fp_rank": 139,
+            "fp_pos_rank": 33
+        },
+        {
+            "name": "Dallas Goedert",
+            "position": "TE",
+            "team": "PHI",
+            "starter": "no",
+            "age": 31,
+            "sleeper_rank": 94,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3121023",
+            "roto_link": "https://www.rotowire.com/football/player/dallas-goedert-12860/",
+            "fp_rank": 163,
+            "fp_pos_rank": 18
         },
         {
             "name": "Chris Rodriguez Jr.",
@@ -177,68 +177,20 @@
             "sleeper_rank": 125,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/chris-rodriguezjr-16933/",
-            "fp_rank": 220,
+            "fp_rank": 212,
             "fp_pos_rank": 48
         },
         {
             "name": "Aaron Jones Sr.",
             "position": "RB",
             "team": "MIN",
-            "starter": "no",
+            "starter": "yes",
             "age": 32,
             "sleeper_rank": 85,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3042519",
             "roto_link": "https://www.rotowire.com/football/player/aaron-jonessr-11763/",
-            "fp_rank": 226,
-            "fp_pos_rank": 51
-        },
-        {
-            "name": "Tory Horton",
-            "position": "WR",
-            "team": "SEA",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 199,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/tory-horton-17772/",
-            "fp_rank": 248,
-            "fp_pos_rank": 91
-        },
-        {
-            "name": "Aaron Rodgers",
-            "position": "QB",
-            "team": "FA",
-            "starter": "no",
-            "age": 42,
-            "sleeper_rank": 186,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/8439",
-            "roto_link": "https://www.rotowire.com/football/player/aaron-rodgers-4307/",
-            "fp_rank": 251,
-            "fp_pos_rank": 32
-        },
-        {
-            "name": "Mike Gesicki",
-            "position": "TE",
-            "team": "CIN",
-            "starter": "yes",
-            "age": 31,
-            "sleeper_rank": 396,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3116164",
-            "roto_link": "https://www.rotowire.com/football/player/mike-gesicki-12764/",
-            "fp_rank": 261,
-            "fp_pos_rank": 36
-        },
-        {
-            "name": "Kaytron Allen",
-            "position": "RB",
-            "team": "MIA",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 157,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kaytron-allen-18533/",
-            "fp_rank": 265,
-            "fp_pos_rank": 58
+            "fp_rank": 224,
+            "fp_pos_rank": 50
         },
         {
             "name": "Darnell Washington",
@@ -249,8 +201,44 @@
             "sleeper_rank": 471,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/darnell-washington-16889/",
+            "fp_rank": 263,
+            "fp_pos_rank": 36
+        },
+        {
+            "name": "Mike Gesicki",
+            "position": "TE",
+            "team": "CIN",
+            "starter": "yes",
+            "age": 31,
+            "sleeper_rank": 396,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3116164",
+            "roto_link": "https://www.rotowire.com/football/player/mike-gesicki-12764/",
+            "fp_rank": 268,
+            "fp_pos_rank": 37
+        },
+        {
+            "name": "Aaron Rodgers",
+            "position": "QB",
+            "team": "FA",
+            "starter": "no",
+            "age": 42,
+            "sleeper_rank": 186,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/8439",
+            "roto_link": "https://www.rotowire.com/football/player/aaron-rodgers-4307/",
+            "fp_rank": 273,
+            "fp_pos_rank": 36
+        },
+        {
+            "name": "Tory Horton",
+            "position": "WR",
+            "team": "SEA",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 199,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/tory-horton-17772/",
             "fp_rank": 279,
-            "fp_pos_rank": 38
+            "fp_pos_rank": 101
         },
         {
             "name": "Kevin Coleman Jr.",
@@ -261,44 +249,8 @@
             "sleeper_rank": 523,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kevin-colemanjr-19322/",
-            "fp_rank": 304,
-            "fp_pos_rank": 109
-        },
-        {
-            "name": "Savion Williams",
-            "position": "WR",
-            "team": "GB",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 679,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/savion-williams-18554/",
-            "fp_rank": 343,
-            "fp_pos_rank": 121
-        },
-        {
-            "name": "Andrei Iosivas",
-            "position": "WR",
-            "team": "CIN",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 503,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/andrei-iosivas-16965/",
-            "fp_rank": 359,
-            "fp_pos_rank": 122
-        },
-        {
-            "name": "Will Howard",
-            "position": "QB",
-            "team": "PIT",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 497,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/will-howard-18512/",
-            "fp_rank": 397,
-            "fp_pos_rank": 57
+            "fp_rank": 281,
+            "fp_pos_rank": 103
         },
         {
             "name": "Samaje Perine",
@@ -309,20 +261,32 @@
             "sleeper_rank": 456,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3116389",
             "roto_link": "https://www.rotowire.com/football/player/samaje-perine-11698/",
-            "fp_rank": 415,
-            "fp_pos_rank": 92
+            "fp_rank": 285,
+            "fp_pos_rank": 61
         },
         {
-            "name": "Kalif Raymond",
+            "name": "Savion Williams",
             "position": "WR",
-            "team": "CHI",
+            "team": "GB",
             "starter": "no",
-            "age": 32,
-            "sleeper_rank": 645,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/2973405",
-            "roto_link": "https://www.rotowire.com/football/player/kalif-raymond-11429/",
-            "fp_rank": 454,
-            "fp_pos_rank": 142
+            "age": 25,
+            "sleeper_rank": 679,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/savion-williams-18554/",
+            "fp_rank": 313,
+            "fp_pos_rank": 111
+        },
+        {
+            "name": "Kaytron Allen",
+            "position": "RB",
+            "team": "MIA",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 157,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kaytron-allen-18533/",
+            "fp_rank": 319,
+            "fp_pos_rank": 67
         },
         {
             "name": "Kendrick Bourne",
@@ -333,8 +297,44 @@
             "sleeper_rank": 673,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3045523",
             "roto_link": "https://www.rotowire.com/football/player/kendrick-bourne-11847/",
-            "fp_rank": 483,
-            "fp_pos_rank": 148
+            "fp_rank": 320,
+            "fp_pos_rank": 115
+        },
+        {
+            "name": "Andrei Iosivas",
+            "position": "WR",
+            "team": "CIN",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 503,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/andrei-iosivas-16965/",
+            "fp_rank": 363,
+            "fp_pos_rank": 126
+        },
+        {
+            "name": "Will Howard",
+            "position": "QB",
+            "team": "PIT",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 497,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/will-howard-18512/",
+            "fp_rank": 415,
+            "fp_pos_rank": 59
+        },
+        {
+            "name": "Kalif Raymond",
+            "position": "WR",
+            "team": "CHI",
+            "starter": "no",
+            "age": 32,
+            "sleeper_rank": 645,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/2973405",
+            "roto_link": "https://www.rotowire.com/football/player/kalif-raymond-11429/",
+            "fp_rank": 445,
+            "fp_pos_rank": 144
         }
     ],
     "Brian Fuquay": [
@@ -347,8 +347,8 @@
             "sleeper_rank": 19,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kenneth-walkeriii-15909/",
-            "fp_rank": 12,
-            "fp_pos_rank": 5
+            "fp_rank": 10,
+            "fp_pos_rank": 3
         },
         {
             "name": "James Cook III",
@@ -359,8 +359,8 @@
             "sleeper_rank": 5,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/james-cookiii-15876/",
-            "fp_rank": 13,
-            "fp_pos_rank": 6
+            "fp_rank": 12,
+            "fp_pos_rank": 5
         },
         {
             "name": "Drake London",
@@ -383,20 +383,8 @@
             "sleeper_rank": 4,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4242335",
             "roto_link": "https://www.rotowire.com/football/player/jonathan-taylor-14455/",
-            "fp_rank": 18,
-            "fp_pos_rank": 7
-        },
-        {
-            "name": "Chase Brown",
-            "position": "RB",
-            "team": "CIN",
-            "starter": "yes",
-            "age": 26,
-            "sleeper_rank": 14,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/chase-brown-16934/",
-            "fp_rank": 42,
-            "fp_pos_rank": 11
+            "fp_rank": 22,
+            "fp_pos_rank": 8
         },
         {
             "name": "Rome Odunze",
@@ -411,6 +399,18 @@
             "fp_pos_rank": 22
         },
         {
+            "name": "Chase Brown",
+            "position": "RB",
+            "team": "CIN",
+            "starter": "yes",
+            "age": 26,
+            "sleeper_rank": 14,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/chase-brown-16934/",
+            "fp_rank": 54,
+            "fp_pos_rank": 13
+        },
+        {
             "name": "A.J. Brown",
             "position": "WR",
             "team": "NE",
@@ -419,8 +419,8 @@
             "sleeper_rank": 17,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4047646",
             "roto_link": "https://www.rotowire.com/football/player/aj-brown-13432/",
-            "fp_rank": 50,
-            "fp_pos_rank": 25
+            "fp_rank": 55,
+            "fp_pos_rank": 26
         },
         {
             "name": "Tucker Kraft",
@@ -431,8 +431,8 @@
             "sleeper_rank": 65,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tucker-kraft-16649/",
-            "fp_rank": 64,
-            "fp_pos_rank": 6
+            "fp_rank": 67,
+            "fp_pos_rank": 7
         },
         {
             "name": "Saquon Barkley",
@@ -443,8 +443,8 @@
             "sleeper_rank": 10,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3929630",
             "roto_link": "https://www.rotowire.com/football/player/saquon-barkley-12507/",
-            "fp_rank": 70,
-            "fp_pos_rank": 17
+            "fp_rank": 69,
+            "fp_pos_rank": 16
         },
         {
             "name": "Jalen Hurts",
@@ -455,8 +455,8 @@
             "sleeper_rank": 27,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4040715",
             "roto_link": "https://www.rotowire.com/football/player/jalen-hurts-14416/",
-            "fp_rank": 71,
-            "fp_pos_rank": 10
+            "fp_rank": 70,
+            "fp_pos_rank": 11
         },
         {
             "name": "Jonah Coleman",
@@ -467,32 +467,8 @@
             "sleeper_rank": 118,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jonah-coleman-19241/",
-            "fp_rank": 98,
-            "fp_pos_rank": 24
-        },
-        {
-            "name": "Brian Thomas Jr.",
-            "position": "WR",
-            "team": "JAX",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 75,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/brian-thomasjr-17716/",
-            "fp_rank": 100,
-            "fp_pos_rank": 37
-        },
-        {
-            "name": "Jared Goff",
-            "position": "QB",
-            "team": "DET",
-            "starter": "yes",
-            "age": 32,
-            "sleeper_rank": 62,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3046779",
-            "roto_link": "https://www.rotowire.com/football/player/jared-goff-10729/",
-            "fp_rank": 108,
-            "fp_pos_rank": 17
+            "fp_rank": 87,
+            "fp_pos_rank": 21
         },
         {
             "name": "Josh Downs",
@@ -503,32 +479,32 @@
             "sleeper_rank": 111,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/josh-downs-16689/",
-            "fp_rank": 110,
-            "fp_pos_rank": 42
+            "fp_rank": 103,
+            "fp_pos_rank": 39
         },
         {
-            "name": "Jayden Reed",
-            "position": "WR",
-            "team": "GB",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 99,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jayden-reed-16977/",
-            "fp_rank": 142,
-            "fp_pos_rank": 57
-        },
-        {
-            "name": "Oronde Gadsden",
-            "position": "TE",
-            "team": "LAC",
+            "name": "Jared Goff",
+            "position": "QB",
+            "team": "DET",
             "starter": "yes",
-            "age": 23,
-            "sleeper_rank": 83,
+            "age": 32,
+            "sleeper_rank": 62,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3046779",
+            "roto_link": "https://www.rotowire.com/football/player/jared-goff-10729/",
+            "fp_rank": 104,
+            "fp_pos_rank": 15
+        },
+        {
+            "name": "Brian Thomas Jr.",
+            "position": "WR",
+            "team": "JAX",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 75,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/oronde-gadsden-18481/",
-            "fp_rank": 148,
-            "fp_pos_rank": 16
+            "roto_link": "https://www.rotowire.com/football/player/brian-thomasjr-17716/",
+            "fp_rank": 109,
+            "fp_pos_rank": 40
         },
         {
             "name": "Cam Ward",
@@ -539,20 +515,8 @@
             "sleeper_rank": 116,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/cam-ward-16997/",
-            "fp_rank": 154,
+            "fp_rank": 145,
             "fp_pos_rank": 22
-        },
-        {
-            "name": "Travis Hunter",
-            "position": "DB",
-            "team": "JAX",
-            "starter": "yes",
-            "age": 23,
-            "sleeper_rank": 104,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/travis-hunter-18578/",
-            "fp_rank": 166,
-            "fp_pos_rank": 63
         },
         {
             "name": "Anthony Richardson Sr.",
@@ -563,8 +527,32 @@
             "sleeper_rank": 473,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/anthony-richardsonsr-16653/",
-            "fp_rank": 178,
-            "fp_pos_rank": 26
+            "fp_rank": 164,
+            "fp_pos_rank": 24
+        },
+        {
+            "name": "Jayden Reed",
+            "position": "WR",
+            "team": "GB",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 99,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jayden-reed-16977/",
+            "fp_rank": 166,
+            "fp_pos_rank": 64
+        },
+        {
+            "name": "Oronde Gadsden",
+            "position": "TE",
+            "team": "LAC",
+            "starter": "yes",
+            "age": 23,
+            "sleeper_rank": 83,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/oronde-gadsden-18481/",
+            "fp_rank": 169,
+            "fp_pos_rank": 20
         },
         {
             "name": "J.J. McCarthy",
@@ -575,8 +563,20 @@
             "sleeper_rank": 224,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jj-mccarthy-17689/",
-            "fp_rank": 192,
-            "fp_pos_rank": 30
+            "fp_rank": 177,
+            "fp_pos_rank": 26
+        },
+        {
+            "name": "Travis Hunter",
+            "position": "DB",
+            "team": "JAX",
+            "starter": "yes",
+            "age": 23,
+            "sleeper_rank": 104,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/travis-hunter-18578/",
+            "fp_rank": 179,
+            "fp_pos_rank": 69
         },
         {
             "name": "Gunnar Helm",
@@ -587,8 +587,8 @@
             "sleeper_rank": 153,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/gunnar-helm-18503/",
-            "fp_rank": 215,
-            "fp_pos_rank": 29
+            "fp_rank": 216,
+            "fp_pos_rank": 28
         },
         {
             "name": "Mason Taylor",
@@ -599,44 +599,8 @@
             "sleeper_rank": 138,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/mason-taylor-18535/",
-            "fp_rank": 233,
+            "fp_rank": 228,
             "fp_pos_rank": 32
-        },
-        {
-            "name": "Chris Brazzell II",
-            "position": "WR",
-            "team": "CAR",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 400,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/chris-brazzellii-19239/",
-            "fp_rank": 292,
-            "fp_pos_rank": 105
-        },
-        {
-            "name": "Ben Sinnott",
-            "position": "TE",
-            "team": "WAS",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 672,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/ben-sinnott-17833/",
-            "fp_rank": 316,
-            "fp_pos_rank": 42
-        },
-        {
-            "name": "Treylon Burks",
-            "position": "WR",
-            "team": "WAS",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 679,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/treylon-burks-15896/",
-            "fp_rank": 339,
-            "fp_pos_rank": 119
         },
         {
             "name": "Matt Hibner",
@@ -647,8 +611,32 @@
             "sleeper_rank": 504,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/matt-hibner-19364/",
-            "fp_rank": 350,
-            "fp_pos_rank": 47
+            "fp_rank": 252,
+            "fp_pos_rank": 35
+        },
+        {
+            "name": "Treylon Burks",
+            "position": "WR",
+            "team": "WAS",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 679,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/treylon-burks-15896/",
+            "fp_rank": 289,
+            "fp_pos_rank": 105
+        },
+        {
+            "name": "Chris Brazzell II",
+            "position": "WR",
+            "team": "CAR",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 400,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/chris-brazzellii-19239/",
+            "fp_rank": 296,
+            "fp_pos_rank": 108
         },
         {
             "name": "Marlin Klein",
@@ -659,8 +647,20 @@
             "sleeper_rank": 663,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/marlin-klein-19352/",
-            "fp_rank": 371,
-            "fp_pos_rank": 50
+            "fp_rank": 302,
+            "fp_pos_rank": 40
+        },
+        {
+            "name": "Ben Sinnott",
+            "position": "TE",
+            "team": "WAS",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 672,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/ben-sinnott-17833/",
+            "fp_rank": 340,
+            "fp_pos_rank": 44
         },
         {
             "name": "Tommy DeVito",
@@ -671,8 +671,8 @@
             "sleeper_rank": 656,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tommy-devito-16797/",
-            "fp_rank": 471,
-            "fp_pos_rank": 64
+            "fp_rank": 481,
+            "fp_pos_rank": 67
         }
     ],
     "Chad Hill": [
@@ -685,8 +685,8 @@
             "sleeper_rank": 15,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jeremiyah-love-19235/",
-            "fp_rank": 11,
-            "fp_pos_rank": 4
+            "fp_rank": 13,
+            "fp_pos_rank": 6
         },
         {
             "name": "Luther Burden III",
@@ -697,7 +697,7 @@
             "sleeper_rank": 40,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/luther-burdeniii-18548/",
-            "fp_rank": 28,
+            "fp_rank": 27,
             "fp_pos_rank": 14
         },
         {
@@ -709,8 +709,8 @@
             "sleeper_rank": 62,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jordyn-tyson-19233/",
-            "fp_rank": 46,
-            "fp_pos_rank": 21
+            "fp_rank": 48,
+            "fp_pos_rank": 23
         },
         {
             "name": "Bryce Young",
@@ -733,20 +733,8 @@
             "sleeper_rank": 162,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/adonai-mitchell-17668/",
-            "fp_rank": 143,
-            "fp_pos_rank": 58
-        },
-        {
-            "name": "Ricky Pearsall",
-            "position": "WR",
-            "team": "SF",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 244,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/ricky-pearsall-17761/",
-            "fp_rank": 173,
-            "fp_pos_rank": 68
+            "fp_rank": 138,
+            "fp_pos_rank": 53
         },
         {
             "name": "T.J. Hockenson",
@@ -757,8 +745,20 @@
             "sleeper_rank": 128,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4036133",
             "roto_link": "https://www.rotowire.com/football/player/tj-hockenson-13610/",
-            "fp_rank": 176,
-            "fp_pos_rank": 21
+            "fp_rank": 144,
+            "fp_pos_rank": 15
+        },
+        {
+            "name": "Ricky Pearsall",
+            "position": "WR",
+            "team": "SF",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 244,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/ricky-pearsall-17761/",
+            "fp_rank": 186,
+            "fp_pos_rank": 72
         },
         {
             "name": "Mike Washington Jr.",
@@ -769,7 +769,7 @@
             "sleeper_rank": 124,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/mike-washingtonjr-19300/",
-            "fp_rank": 194,
+            "fp_rank": 188,
             "fp_pos_rank": 41
         },
         {
@@ -781,7 +781,7 @@
             "sleeper_rank": 145,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3116406",
             "roto_link": "https://www.rotowire.com/football/player/tyreek-hill-11222/",
-            "fp_rank": 212,
+            "fp_rank": 214,
             "fp_pos_rank": 78
         },
         {
@@ -793,32 +793,8 @@
             "sleeper_rank": 203,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/dontayvion-wicks-16658/",
-            "fp_rank": 232,
-            "fp_pos_rank": 83
-        },
-        {
-            "name": "Geno Smith",
-            "position": "QB",
-            "team": "NYJ",
-            "starter": "yes",
-            "age": 36,
-            "sleeper_rank": 210,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/15864",
-            "roto_link": "https://www.rotowire.com/football/player/geno-smith-8743/",
-            "fp_rank": 258,
-            "fp_pos_rank": 34
-        },
-        {
-            "name": "Calvin Ridley",
-            "position": "WR",
-            "team": "TEN",
-            "starter": "no",
-            "age": 31,
-            "sleeper_rank": 180,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3925357",
-            "roto_link": "https://www.rotowire.com/football/player/calvin-ridley-12616/",
-            "fp_rank": 269,
-            "fp_pos_rank": 98
+            "fp_rank": 235,
+            "fp_pos_rank": 84
         },
         {
             "name": "DeMario Douglas",
@@ -829,20 +805,20 @@
             "sleeper_rank": 484,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/demario-douglas-16751/",
-            "fp_rank": 275,
-            "fp_pos_rank": 101
+            "fp_rank": 255,
+            "fp_pos_rank": 93
         },
         {
-            "name": "Alvin Kamara",
-            "position": "RB",
-            "team": "NO",
-            "starter": "no",
-            "age": 31,
-            "sleeper_rank": 119,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3054850",
-            "roto_link": "https://www.rotowire.com/football/player/alvin-kamara-11732/",
-            "fp_rank": 283,
-            "fp_pos_rank": 62
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "starter": "yes",
+            "age": 36,
+            "sleeper_rank": 210,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/15864",
+            "roto_link": "https://www.rotowire.com/football/player/geno-smith-8743/",
+            "fp_rank": 261,
+            "fp_pos_rank": 34
         },
         {
             "name": "Kaleb Johnson",
@@ -853,20 +829,20 @@
             "sleeper_rank": 173,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kaleb-johnson-18515/",
-            "fp_rank": 286,
-            "fp_pos_rank": 63
+            "fp_rank": 265,
+            "fp_pos_rank": 59
         },
         {
-            "name": "Cooper Kupp",
-            "position": "WR",
-            "team": "SEA",
+            "name": "Alvin Kamara",
+            "position": "RB",
+            "team": "NO",
             "starter": "no",
-            "age": 33,
-            "sleeper_rank": 196,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/2977187",
-            "roto_link": "https://www.rotowire.com/football/player/cooper-kupp-11863/",
-            "fp_rank": 299,
-            "fp_pos_rank": 107
+            "age": 31,
+            "sleeper_rank": 119,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3054850",
+            "roto_link": "https://www.rotowire.com/football/player/alvin-kamara-11732/",
+            "fp_rank": 305,
+            "fp_pos_rank": 64
         },
         {
             "name": "Tez Johnson",
@@ -877,32 +853,20 @@
             "sleeper_rank": 674,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tez-johnson-18484/",
-            "fp_rank": 303,
-            "fp_pos_rank": 108
-        },
-        {
-            "name": "Brenen Thompson",
-            "position": "WR",
-            "team": "LAC",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 508,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/brenen-thompson-19318/",
             "fp_rank": 314,
             "fp_pos_rank": 112
         },
         {
-            "name": "Jalen Royals",
+            "name": "Calvin Ridley",
             "position": "WR",
-            "team": "KC",
+            "team": "TEN",
             "starter": "no",
-            "age": 23,
-            "sleeper_rank": 686,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jalen-royals-18550/",
-            "fp_rank": 320,
-            "fp_pos_rank": 114
+            "age": 31,
+            "sleeper_rank": 180,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3925357",
+            "roto_link": "https://www.rotowire.com/football/player/calvin-ridley-12616/",
+            "fp_rank": 315,
+            "fp_pos_rank": 113
         },
         {
             "name": "Jalen Milroe",
@@ -913,8 +877,8 @@
             "sleeper_rank": 497,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jalen-milroe-18477/",
-            "fp_rank": 327,
-            "fp_pos_rank": 47
+            "fp_rank": 329,
+            "fp_pos_rank": 46
         },
         {
             "name": "Cade Klubnik",
@@ -925,8 +889,20 @@
             "sleeper_rank": 398,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/cade-klubnik-19284/",
-            "fp_rank": 362,
-            "fp_pos_rank": 52
+            "fp_rank": 332,
+            "fp_pos_rank": 48
+        },
+        {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "team": "SEA",
+            "starter": "no",
+            "age": 33,
+            "sleeper_rank": 196,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/2977187",
+            "roto_link": "https://www.rotowire.com/football/player/cooper-kupp-11863/",
+            "fp_rank": 339,
+            "fp_pos_rank": 118
         },
         {
             "name": "Tyler Higbee",
@@ -937,20 +913,8 @@
             "sleeper_rank": 652,
             "espn_link": "https://www.espn.com/nfl/player/_/id/2573401",
             "roto_link": "https://www.rotowire.com/football/player/tyler-higbee-10854/",
-            "fp_rank": 373,
-            "fp_pos_rank": 51
-        },
-        {
-            "name": "Jahan Dotson",
-            "position": "WR",
-            "team": "ATL",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 508,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jahan-dotson-15850/",
-            "fp_rank": 384,
-            "fp_pos_rank": 129
+            "fp_rank": 372,
+            "fp_pos_rank": 47
         },
         {
             "name": "Trevor Etienne",
@@ -961,8 +925,44 @@
             "sleeper_rank": 690,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/trevor-etienne-18506/",
-            "fp_rank": 426,
-            "fp_pos_rank": 97
+            "fp_rank": 375,
+            "fp_pos_rank": 79
+        },
+        {
+            "name": "Jalen Royals",
+            "position": "WR",
+            "team": "KC",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 686,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jalen-royals-18550/",
+            "fp_rank": 380,
+            "fp_pos_rank": 129
+        },
+        {
+            "name": "Jahan Dotson",
+            "position": "WR",
+            "team": "ATL",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 508,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jahan-dotson-15850/",
+            "fp_rank": 420,
+            "fp_pos_rank": 138
+        },
+        {
+            "name": "Brenen Thompson",
+            "position": "WR",
+            "team": "LAC",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 508,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/brenen-thompson-19318/",
+            "fp_rank": 423,
+            "fp_pos_rank": 139
         },
         {
             "name": "Tommy Tremble",
@@ -985,8 +985,8 @@
             "sleeper_rank": 534,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3915411",
             "roto_link": "https://www.rotowire.com/football/player/ty-johnson-13587/",
-            "fp_rank": 444,
-            "fp_pos_rank": 102
+            "fp_rank": 462,
+            "fp_pos_rank": 103
         },
         {
             "name": "Zonovan Knight",
@@ -1011,8 +1011,8 @@
             "sleeper_rank": 27,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/breece-hall-15810/",
-            "fp_rank": 19,
-            "fp_pos_rank": 8
+            "fp_rank": 21,
+            "fp_pos_rank": 7
         },
         {
             "name": "Trey McBride",
@@ -1023,7 +1023,7 @@
             "sleeper_rank": 22,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/trey-mcbride-15902/",
-            "fp_rank": 24,
+            "fp_rank": 23,
             "fp_pos_rank": 2
         },
         {
@@ -1035,8 +1035,8 @@
             "sleeper_rank": 111,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kc-concepcionjr-19242/",
-            "fp_rank": 68,
-            "fp_pos_rank": 31
+            "fp_rank": 65,
+            "fp_pos_rank": 30
         },
         {
             "name": "Denzel Boston",
@@ -1047,7 +1047,7 @@
             "sleeper_rank": 153,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/denzel-boston-19298/",
-            "fp_rank": 75,
+            "fp_rank": 74,
             "fp_pos_rank": 32
         },
         {
@@ -1059,7 +1059,7 @@
             "sleeper_rank": 37,
             "espn_link": "https://www.espn.com/nfl/player/_/id/2577417",
             "roto_link": "https://www.rotowire.com/football/player/dak-prescott-11008/",
-            "fp_rank": 84,
+            "fp_rank": 89,
             "fp_pos_rank": 13
         },
         {
@@ -1071,8 +1071,8 @@
             "sleeper_rank": 94,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/alec-pierce-16022/",
-            "fp_rank": 115,
-            "fp_pos_rank": 45
+            "fp_rank": 118,
+            "fp_pos_rank": 46
         },
         {
             "name": "Tyler Shough",
@@ -1083,20 +1083,8 @@
             "sleeper_rank": 88,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tyler-shough-17037/",
-            "fp_rank": 124,
-            "fp_pos_rank": 18
-        },
-        {
-            "name": "Quentin Johnston",
-            "position": "WR",
-            "team": "LAC",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 104,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/quentin-johnston-16899/",
-            "fp_rank": 136,
-            "fp_pos_rank": 54
+            "fp_rank": 125,
+            "fp_pos_rank": 19
         },
         {
             "name": "Rhamondre Stevenson",
@@ -1107,8 +1095,20 @@
             "sleeper_rank": 58,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/rhamondre-stevenson-15372/",
-            "fp_rank": 147,
-            "fp_pos_rank": 32
+            "fp_rank": 143,
+            "fp_pos_rank": 34
+        },
+        {
+            "name": "Quentin Johnston",
+            "position": "WR",
+            "team": "LAC",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 104,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/quentin-johnston-16899/",
+            "fp_rank": 165,
+            "fp_pos_rank": 63
         },
         {
             "name": "Jake Ferguson",
@@ -1119,32 +1119,8 @@
             "sleeper_rank": 97,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jake-ferguson-15947/",
-            "fp_rank": 155,
-            "fp_pos_rank": 18
-        },
-        {
-            "name": "Kyler Murray",
-            "position": "QB",
-            "team": "MIN",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 89,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3917315",
-            "roto_link": "https://www.rotowire.com/football/player/kyler-murray-13613/",
-            "fp_rank": 179,
-            "fp_pos_rank": 27
-        },
-        {
-            "name": "Michael Penix Jr.",
-            "position": "QB",
-            "team": "ATL",
-            "starter": "yes",
-            "age": 26,
-            "sleeper_rank": 228,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/michael-penixjr-17700/",
-            "fp_rank": 184,
-            "fp_pos_rank": 28
+            "fp_rank": 191,
+            "fp_pos_rank": 23
         },
         {
             "name": "Ty Simpson",
@@ -1155,8 +1131,8 @@
             "sleeper_rank": 242,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ty-simpson-19275/",
-            "fp_rank": 186,
-            "fp_pos_rank": 29
+            "fp_rank": 192,
+            "fp_pos_rank": 28
         },
         {
             "name": "Rashid Shaheed",
@@ -1167,20 +1143,20 @@
             "sleeper_rank": 150,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/rashid-shaheed-16560/",
-            "fp_rank": 187,
-            "fp_pos_rank": 70
+            "fp_rank": 193,
+            "fp_pos_rank": 73
         },
         {
-            "name": "Jaylin Noel",
-            "position": "WR",
-            "team": "HOU",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 190,
+            "name": "Michael Penix Jr.",
+            "position": "QB",
+            "team": "ATL",
+            "starter": "yes",
+            "age": 26,
+            "sleeper_rank": 228,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jaylin-noel-18555/",
-            "fp_rank": 198,
-            "fp_pos_rank": 73
+            "roto_link": "https://www.rotowire.com/football/player/michael-penixjr-17700/",
+            "fp_rank": 196,
+            "fp_pos_rank": 29
         },
         {
             "name": "Woody Marks",
@@ -1191,8 +1167,20 @@
             "sleeper_rank": 105,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/woody-marks-18449/",
+            "fp_rank": 199,
+            "fp_pos_rank": 44
+        },
+        {
+            "name": "Jaylin Noel",
+            "position": "WR",
+            "team": "HOU",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 190,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jaylin-noel-18555/",
             "fp_rank": 200,
-            "fp_pos_rank": 43
+            "fp_pos_rank": 74
         },
         {
             "name": "Hunter Henry",
@@ -1215,8 +1203,20 @@
             "sleeper_rank": 177,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/malik-washington-17863/",
-            "fp_rank": 216,
-            "fp_pos_rank": 80
+            "fp_rank": 211,
+            "fp_pos_rank": 77
+        },
+        {
+            "name": "Kyler Murray",
+            "position": "QB",
+            "team": "MIN",
+            "starter": "no",
+            "age": 29,
+            "sleeper_rank": 89,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3917315",
+            "roto_link": "https://www.rotowire.com/football/player/kyler-murray-13613/",
+            "fp_rank": 220,
+            "fp_pos_rank": 31
         },
         {
             "name": "Keon Coleman",
@@ -1227,8 +1227,8 @@
             "sleeper_rank": 206,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/keon-coleman-17732/",
-            "fp_rank": 239,
-            "fp_pos_rank": 86
+            "fp_rank": 222,
+            "fp_pos_rank": 79
         },
         {
             "name": "Elic Ayomanor",
@@ -1239,8 +1239,8 @@
             "sleeper_rank": 185,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/elic-ayomanor-18552/",
-            "fp_rank": 242,
-            "fp_pos_rank": 88
+            "fp_rank": 246,
+            "fp_pos_rank": 89
         },
         {
             "name": "Kyle Williams",
@@ -1251,20 +1251,8 @@
             "sleeper_rank": 195,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kyle-williams-19126/",
-            "fp_rank": 249,
-            "fp_pos_rank": 92
-        },
-        {
-            "name": "Trey Benson",
-            "position": "RB",
-            "team": "ARI",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 114,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/trey-benson-17767/",
-            "fp_rank": 328,
-            "fp_pos_rank": 69
+            "fp_rank": 257,
+            "fp_pos_rank": 95
         },
         {
             "name": "Roman Wilson",
@@ -1275,8 +1263,8 @@
             "sleeper_rank": 688,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/roman-wilson-17043/",
-            "fp_rank": 341,
-            "fp_pos_rank": 120
+            "fp_rank": 294,
+            "fp_pos_rank": 107
         },
         {
             "name": "Taylen Green",
@@ -1287,20 +1275,8 @@
             "sleeper_rank": 523,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/taylen-green-19289/",
-            "fp_rank": 351,
-            "fp_pos_rank": 51
-        },
-        {
-            "name": "Kendre Miller",
-            "position": "RB",
-            "team": "DAL",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 180,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kendre-miller-16898/",
-            "fp_rank": 355,
-            "fp_pos_rank": 75
+            "fp_rank": 361,
+            "fp_pos_rank": 55
         },
         {
             "name": "Austin Ekeler",
@@ -1311,8 +1287,20 @@
             "sleeper_rank": 632,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3068267",
             "roto_link": "https://www.rotowire.com/football/player/austin-ekeler-12401/",
-            "fp_rank": 447,
-            "fp_pos_rank": 103
+            "fp_rank": 373,
+            "fp_pos_rank": 78
+        },
+        {
+            "name": "Trey Benson",
+            "position": "RB",
+            "team": "ARI",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 114,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/trey-benson-17767/",
+            "fp_rank": 378,
+            "fp_pos_rank": 81
         },
         {
             "name": "Nate Boerkircher",
@@ -1323,8 +1311,20 @@
             "sleeper_rank": 674,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/nate-boerkircher-19448/",
-            "fp_rank": 477,
-            "fp_pos_rank": 63
+            "fp_rank": 385,
+            "fp_pos_rank": 49
+        },
+        {
+            "name": "Kendre Miller",
+            "position": "RB",
+            "team": "DAL",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 180,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kendre-miller-16898/",
+            "fp_rank": 398,
+            "fp_pos_rank": 86
         },
         {
             "name": "Myles Price",
@@ -1349,8 +1349,8 @@
             "sleeper_rank": 6,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jaxon-smithnjigba-16654/",
-            "fp_rank": 2,
-            "fp_pos_rank": 2
+            "fp_rank": 1,
+            "fp_pos_rank": 1
         },
         {
             "name": "Jahmyr Gibbs",
@@ -1385,7 +1385,7 @@
             "sleeper_rank": 19,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/brock-bowers-17693/",
-            "fp_rank": 21,
+            "fp_rank": 19,
             "fp_pos_rank": 1
         },
         {
@@ -1397,8 +1397,8 @@
             "sleeper_rank": 53,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jameson-williams-15849/",
-            "fp_rank": 67,
-            "fp_pos_rank": 30
+            "fp_rank": 61,
+            "fp_pos_rank": 27
         },
         {
             "name": "C.J. Stroud",
@@ -1409,8 +1409,8 @@
             "sleeper_rank": 102,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/cj-stroud-16886/",
-            "fp_rank": 77,
-            "fp_pos_rank": 12
+            "fp_rank": 68,
+            "fp_pos_rank": 10
         },
         {
             "name": "Javonte Williams",
@@ -1421,8 +1421,8 @@
             "sleeper_rank": 30,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/javonte-williams-15306/",
-            "fp_rank": 79,
-            "fp_pos_rank": 18
+            "fp_rank": 73,
+            "fp_pos_rank": 17
         },
         {
             "name": "D'Andre Swift",
@@ -1433,20 +1433,8 @@
             "sleeper_rank": 46,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4259545",
             "roto_link": "https://www.rotowire.com/football/player/dandre-swift-14394/",
-            "fp_rank": 88,
-            "fp_pos_rank": 21
-        },
-        {
-            "name": "Chris Godwin Jr.",
-            "position": "WR",
-            "team": "TB",
-            "starter": "no",
-            "age": 30,
-            "sleeper_rank": 88,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3116165",
-            "roto_link": "https://www.rotowire.com/football/player/chris-godwinjr-11718/",
-            "fp_rank": 149,
-            "fp_pos_rank": 59
+            "fp_rank": 84,
+            "fp_pos_rank": 19
         },
         {
             "name": "Matthew Stafford",
@@ -1457,8 +1445,20 @@
             "sleeper_rank": 65,
             "espn_link": "https://www.espn.com/nfl/player/_/id/12483",
             "roto_link": "https://www.rotowire.com/football/player/matthew-stafford-5971/",
-            "fp_rank": 163,
-            "fp_pos_rank": 24
+            "fp_rank": 170,
+            "fp_pos_rank": 25
+        },
+        {
+            "name": "Chris Godwin Jr.",
+            "position": "WR",
+            "team": "TB",
+            "starter": "no",
+            "age": 30,
+            "sleeper_rank": 88,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3116165",
+            "roto_link": "https://www.rotowire.com/football/player/chris-godwinjr-11718/",
+            "fp_rank": 180,
+            "fp_pos_rank": 70
         },
         {
             "name": "AJ Barner",
@@ -1469,8 +1469,8 @@
             "sleeper_rank": 126,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/aj-barner-17811/",
-            "fp_rank": 205,
-            "fp_pos_rank": 26
+            "fp_rank": 208,
+            "fp_pos_rank": 27
         },
         {
             "name": "Kayshon Boutte",
@@ -1481,20 +1481,8 @@
             "sleeper_rank": 164,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kayshon-boutte-16795/",
-            "fp_rank": 214,
-            "fp_pos_rank": 79
-        },
-        {
-            "name": "Jerry Jeudy",
-            "position": "WR",
-            "team": "CLE",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 160,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4241463",
-            "roto_link": "https://www.rotowire.com/football/player/jerry-jeudy-14458/",
-            "fp_rank": 225,
-            "fp_pos_rank": 82
+            "fp_rank": 223,
+            "fp_pos_rank": 80
         },
         {
             "name": "Tyrone Tracy Jr.",
@@ -1505,32 +1493,8 @@
             "sleeper_rank": 110,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tyrone-tracyjr-17967/",
-            "fp_rank": 229,
+            "fp_rank": 233,
             "fp_pos_rank": 52
-        },
-        {
-            "name": "Daniel Jones",
-            "position": "QB",
-            "team": "ATL",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 132,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3917792",
-            "roto_link": "https://www.rotowire.com/football/player/daniel-jones-13491/",
-            "fp_rank": 230,
-            "fp_pos_rank": 31
-        },
-        {
-            "name": "Tyjae Spears",
-            "position": "RB",
-            "team": "TEN",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 122,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/tyjae-spears-16941/",
-            "fp_rank": 234,
-            "fp_pos_rank": 54
         },
         {
             "name": "Pat Freiermuth",
@@ -1541,44 +1505,8 @@
             "sleeper_rank": 230,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/pat-freiermuth-15267/",
-            "fp_rank": 244,
-            "fp_pos_rank": 34
-        },
-        {
-            "name": "Skyler Bell",
-            "position": "WR",
-            "team": "BUF",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 392,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/skyler-bell-19251/",
-            "fp_rank": 263,
-            "fp_pos_rank": 97
-        },
-        {
-            "name": "Seth McGowan",
-            "position": "RB",
-            "team": "IND",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 375,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/seth-mcgowan-19303/",
-            "fp_rank": 268,
-            "fp_pos_rank": 59
-        },
-        {
-            "name": "Isaiah Bond",
-            "position": "WR",
-            "team": "CLE",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 683,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/isaiah-bond-18502/",
-            "fp_rank": 291,
-            "fp_pos_rank": 104
+            "fp_rank": 234,
+            "fp_pos_rank": 33
         },
         {
             "name": "Mac Jones",
@@ -1589,32 +1517,68 @@
             "sleeper_rank": 403,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/mac-jones-15402/",
-            "fp_rank": 297,
-            "fp_pos_rank": 40
+            "fp_rank": 237,
+            "fp_pos_rank": 32
         },
         {
-            "name": "Elijah Arroyo",
-            "position": "TE",
-            "team": "SEA",
+            "name": "Daniel Jones",
+            "position": "QB",
+            "team": "ATL",
             "starter": "no",
-            "age": 23,
-            "sleeper_rank": 460,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/elijah-arroyo-18540/",
-            "fp_rank": 313,
-            "fp_pos_rank": 41
+            "age": 29,
+            "sleeper_rank": 132,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3917792",
+            "roto_link": "https://www.rotowire.com/football/player/daniel-jones-13491/",
+            "fp_rank": 238,
+            "fp_pos_rank": 33
         },
         {
-            "name": "Colby Parkinson",
-            "position": "TE",
-            "team": "LAR",
+            "name": "Seth McGowan",
+            "position": "RB",
+            "team": "IND",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 375,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/seth-mcgowan-19303/",
+            "fp_rank": 244,
+            "fp_pos_rank": 54
+        },
+        {
+            "name": "Jerry Jeudy",
+            "position": "WR",
+            "team": "CLE",
             "starter": "no",
             "age": 27,
-            "sleeper_rank": 136,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4242557",
-            "roto_link": "https://www.rotowire.com/football/player/colby-parkinson-14463/",
-            "fp_rank": 318,
-            "fp_pos_rank": 43
+            "sleeper_rank": 160,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4241463",
+            "roto_link": "https://www.rotowire.com/football/player/jerry-jeudy-14458/",
+            "fp_rank": 245,
+            "fp_pos_rank": 88
+        },
+        {
+            "name": "Tyjae Spears",
+            "position": "RB",
+            "team": "TEN",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 122,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/tyjae-spears-16941/",
+            "fp_rank": 264,
+            "fp_pos_rank": 58
+        },
+        {
+            "name": "Skyler Bell",
+            "position": "WR",
+            "team": "BUF",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 392,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/skyler-bell-19251/",
+            "fp_rank": 274,
+            "fp_pos_rank": 100
         },
         {
             "name": "Drew Lock",
@@ -1625,7 +1589,55 @@
             "sleeper_rank": 691,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3924327",
             "roto_link": "https://www.rotowire.com/football/player/drew-lock-13736/",
-            "fp_rank": 322,
+            "fp_rank": 303,
+            "fp_pos_rank": 42
+        },
+        {
+            "name": "Colby Parkinson",
+            "position": "TE",
+            "team": "LAR",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 136,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4242557",
+            "roto_link": "https://www.rotowire.com/football/player/colby-parkinson-14463/",
+            "fp_rank": 306,
+            "fp_pos_rank": 41
+        },
+        {
+            "name": "Isaiah Bond",
+            "position": "WR",
+            "team": "CLE",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 683,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/isaiah-bond-18502/",
+            "fp_rank": 307,
+            "fp_pos_rank": 109
+        },
+        {
+            "name": "Jordan Watkins",
+            "position": "WR",
+            "team": "SF",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 999,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jordan-watkins-18647/",
+            "fp_rank": 355,
+            "fp_pos_rank": 123
+        },
+        {
+            "name": "Elijah Arroyo",
+            "position": "TE",
+            "team": "SEA",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 460,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/elijah-arroyo-18540/",
+            "fp_rank": 359,
             "fp_pos_rank": 45
         },
         {
@@ -1637,20 +1649,8 @@
             "sleeper_rank": 355,
             "espn_link": "https://www.espn.com/nfl/player/_/id/2576925",
             "roto_link": "https://www.rotowire.com/football/player/darren-waller-10215/",
-            "fp_rank": 358,
-            "fp_pos_rank": 49
-        },
-        {
-            "name": "Jordan Watkins",
-            "position": "WR",
-            "team": "SF",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 999,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jordan-watkins-18647/",
-            "fp_rank": 387,
-            "fp_pos_rank": 131
+            "fp_rank": 391,
+            "fp_pos_rank": 51
         },
         {
             "name": "J'Mari Taylor",
@@ -1661,8 +1661,8 @@
             "sleeper_rank": 498,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jmari-taylor-19245/",
-            "fp_rank": 429,
-            "fp_pos_rank": 98
+            "fp_rank": 451,
+            "fp_pos_rank": 101
         },
         {
             "name": "Israel Abanikanda",
@@ -1673,8 +1673,8 @@
             "sleeper_rank": 679,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/israel-abanikanda-16735/",
-            "fp_rank": 535,
-            "fp_pos_rank": 132
+            "fp_rank": 584,
+            "fp_pos_rank": 139
         }
     ],
     "Nick Janowicz": [
@@ -1687,8 +1687,8 @@
             "sleeper_rank": 4,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jamarr-chase-15183/",
-            "fp_rank": 1,
-            "fp_pos_rank": 1
+            "fp_rank": 2,
+            "fp_pos_rank": 2
         },
         {
             "name": "Bijan Robinson",
@@ -1703,18 +1703,6 @@
             "fp_pos_rank": 1
         },
         {
-            "name": "Nico Collins",
-            "position": "WR",
-            "team": "HOU",
-            "starter": "yes",
-            "age": 27,
-            "sleeper_rank": 23,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/nico-collins-15200/",
-            "fp_rank": 22,
-            "fp_pos_rank": 11
-        },
-        {
             "name": "Garrett Wilson",
             "position": "WR",
             "team": "NYJ",
@@ -1723,7 +1711,19 @@
             "sleeper_rank": 38,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/garrett-wilson-15829/",
-            "fp_rank": 23,
+            "fp_rank": 20,
+            "fp_pos_rank": 11
+        },
+        {
+            "name": "Nico Collins",
+            "position": "WR",
+            "team": "HOU",
+            "starter": "yes",
+            "age": 27,
+            "sleeper_rank": 23,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/nico-collins-15200/",
+            "fp_rank": 24,
             "fp_pos_rank": 12
         },
         {
@@ -1735,8 +1735,8 @@
             "sleeper_rank": 42,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jaylen-waddle-15404/",
-            "fp_rank": 56,
-            "fp_pos_rank": 27
+            "fp_rank": 53,
+            "fp_pos_rank": 25
         },
         {
             "name": "Trevor Lawrence",
@@ -1747,7 +1747,7 @@
             "sleeper_rank": 42,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/trevor-lawrence-15357/",
-            "fp_rank": 60,
+            "fp_rank": 57,
             "fp_pos_rank": 8
         },
         {
@@ -1759,8 +1759,8 @@
             "sleeper_rank": 13,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kyren-williams-15807/",
-            "fp_rank": 62,
-            "fp_pos_rank": 16
+            "fp_rank": 60,
+            "fp_pos_rank": 15
         },
         {
             "name": "Justin Herbert",
@@ -1771,20 +1771,8 @@
             "sleeper_rank": 33,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4038941",
             "roto_link": "https://www.rotowire.com/football/player/justin-herbert-14446/",
-            "fp_rank": 91,
+            "fp_rank": 102,
             "fp_pos_rank": 14
-        },
-        {
-            "name": "Terry McLaurin",
-            "position": "WR",
-            "team": "WAS",
-            "starter": "no",
-            "age": 31,
-            "sleeper_rank": 55,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3121422",
-            "roto_link": "https://www.rotowire.com/football/player/terry-mclaurin-13536/",
-            "fp_rank": 113,
-            "fp_pos_rank": 43
         },
         {
             "name": "Mike Evans",
@@ -1795,20 +1783,20 @@
             "sleeper_rank": 60,
             "espn_link": "https://www.espn.com/nfl/player/_/id/16737",
             "roto_link": "https://www.rotowire.com/football/player/mike-evans-9253/",
-            "fp_rank": 117,
-            "fp_pos_rank": 47
+            "fp_rank": 112,
+            "fp_pos_rank": 43
         },
         {
-            "name": "Wan'Dale Robinson",
+            "name": "Terry McLaurin",
             "position": "WR",
-            "team": "TEN",
+            "team": "WAS",
             "starter": "no",
-            "age": 25,
-            "sleeper_rank": 105,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/wandale-robinson-15838/",
-            "fp_rank": 140,
-            "fp_pos_rank": 55
+            "age": 31,
+            "sleeper_rank": 55,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3121422",
+            "roto_link": "https://www.rotowire.com/football/player/terry-mclaurin-13536/",
+            "fp_rank": 127,
+            "fp_pos_rank": 48
         },
         {
             "name": "Chig Okonkwo",
@@ -1819,8 +1807,20 @@
             "sleeper_rank": 137,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/chig-okonkwo-16042/",
-            "fp_rank": 151,
+            "fp_rank": 156,
             "fp_pos_rank": 17
+        },
+        {
+            "name": "Wan'Dale Robinson",
+            "position": "WR",
+            "team": "TEN",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 105,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/wandale-robinson-15838/",
+            "fp_rank": 161,
+            "fp_pos_rank": 62
         },
         {
             "name": "Malik Willis",
@@ -1831,20 +1831,8 @@
             "sleeper_rank": 122,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/malik-willis-15872/",
-            "fp_rank": 165,
-            "fp_pos_rank": 25
-        },
-        {
-            "name": "Mark Andrews",
-            "position": "TE",
-            "team": "BAL",
-            "starter": "yes",
-            "age": 31,
-            "sleeper_rank": 96,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3116365",
-            "roto_link": "https://www.rotowire.com/football/player/mark-andrews-12559/",
-            "fp_rank": 190,
-            "fp_pos_rank": 24
+            "fp_rank": 189,
+            "fp_pos_rank": 27
         },
         {
             "name": "Kenny Gainwell",
@@ -1855,8 +1843,20 @@
             "sleeper_rank": 86,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kenny-gainwell-15222/",
-            "fp_rank": 196,
-            "fp_pos_rank": 42
+            "fp_rank": 204,
+            "fp_pos_rank": 46
+        },
+        {
+            "name": "Mark Andrews",
+            "position": "TE",
+            "team": "BAL",
+            "starter": "yes",
+            "age": 31,
+            "sleeper_rank": 96,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3116365",
+            "roto_link": "https://www.rotowire.com/football/player/mark-andrews-12559/",
+            "fp_rank": 207,
+            "fp_pos_rank": 26
         },
         {
             "name": "Tyler Allgeier",
@@ -1868,31 +1868,7 @@
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tyler-allgeier-15976/",
             "fp_rank": 209,
-            "fp_pos_rank": 46
-        },
-        {
-            "name": "Jauan Jennings",
-            "position": "WR",
-            "team": "FA",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 123,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3886598",
-            "roto_link": "https://www.rotowire.com/football/player/jauan-jennings-14376/",
-            "fp_rank": 223,
-            "fp_pos_rank": 81
-        },
-        {
-            "name": "Brian Robinson Jr.",
-            "position": "RB",
-            "team": "ATL",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 80,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/brian-robinsonjr-15907/",
-            "fp_rank": 241,
-            "fp_pos_rank": 56
+            "fp_pos_rank": 47
         },
         {
             "name": "Greg Dulcich",
@@ -1903,8 +1879,32 @@
             "sleeper_rank": 230,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/greg-dulcich-15891/",
-            "fp_rank": 243,
-            "fp_pos_rank": 33
+            "fp_rank": 242,
+            "fp_pos_rank": 34
+        },
+        {
+            "name": "Brian Robinson Jr.",
+            "position": "RB",
+            "team": "ATL",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 80,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/brian-robinsonjr-15907/",
+            "fp_rank": 254,
+            "fp_pos_rank": 56
+        },
+        {
+            "name": "Jauan Jennings",
+            "position": "WR",
+            "team": "FA",
+            "starter": "no",
+            "age": 29,
+            "sleeper_rank": 123,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3886598",
+            "roto_link": "https://www.rotowire.com/football/player/jauan-jennings-14376/",
+            "fp_rank": 293,
+            "fp_pos_rank": 106
         },
         {
             "name": "Tyquan Thornton",
@@ -1915,32 +1915,8 @@
             "sleeper_rank": 522,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tyquan-thornton-15831/",
-            "fp_rank": 334,
-            "fp_pos_rank": 116
-        },
-        {
-            "name": "Sean Tucker",
-            "position": "RB",
-            "team": "TB",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 155,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/sean-tucker-16728/",
-            "fp_rank": 344,
-            "fp_pos_rank": 73
-        },
-        {
-            "name": "Xavier Hutchinson",
-            "position": "WR",
-            "team": "HOU",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 679,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/xavier-hutchinson-16932/",
-            "fp_rank": 370,
-            "fp_pos_rank": 124
+            "fp_rank": 311,
+            "fp_pos_rank": 110
         },
         {
             "name": "Sione Vaki",
@@ -1951,8 +1927,20 @@
             "sleeper_rank": 527,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/sione-vaki-17760/",
-            "fp_rank": 393,
-            "fp_pos_rank": 84
+            "fp_rank": 312,
+            "fp_pos_rank": 66
+        },
+        {
+            "name": "Xavier Hutchinson",
+            "position": "WR",
+            "team": "HOU",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 679,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/xavier-hutchinson-16932/",
+            "fp_rank": 321,
+            "fp_pos_rank": 116
         },
         {
             "name": "Dohnte Meyers",
@@ -1963,8 +1951,20 @@
             "sleeper_rank": 622,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/dohnte-meyers-19247/",
-            "fp_rank": 441,
-            "fp_pos_rank": 138
+            "fp_rank": 362,
+            "fp_pos_rank": 125
+        },
+        {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 155,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/sean-tucker-16728/",
+            "fp_rank": 368,
+            "fp_pos_rank": 77
         },
         {
             "name": "Tai Felton",
@@ -1975,8 +1975,8 @@
             "sleeper_rank": 693,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tai-felton-18553/",
-            "fp_rank": 491,
-            "fp_pos_rank": 149
+            "fp_rank": 464,
+            "fp_pos_rank": 152
         },
         {
             "name": "Khalil Herbert",
@@ -1987,8 +1987,8 @@
             "sleeper_rank": 684,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/khalil-herbert-15281/",
-            "fp_rank": 555,
-            "fp_pos_rank": 138
+            "fp_rank": 546,
+            "fp_pos_rank": 125
         },
         {
             "name": "Harrison Wallace III",
@@ -1999,8 +1999,8 @@
             "sleeper_rank": 615,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/harrison-wallaceiii-19331/",
-            "fp_rank": 687,
-            "fp_pos_rank": 198
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
         },
         {
             "name": "Camden Brown",
@@ -2037,8 +2037,8 @@
             "sleeper_rank": 38,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/emeka-egbuka-18549/",
-            "fp_rank": 30,
-            "fp_pos_rank": 16
+            "fp_rank": 37,
+            "fp_pos_rank": 19
         },
         {
             "name": "Patrick Mahomes",
@@ -2049,8 +2049,8 @@
             "sleeper_rank": 39,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3139477",
             "roto_link": "https://www.rotowire.com/football/player/patrick-mahomes-11839/",
-            "fp_rank": 40,
-            "fp_pos_rank": 5
+            "fp_rank": 43,
+            "fp_pos_rank": 4
         },
         {
             "name": "Makai Lemon",
@@ -2061,8 +2061,8 @@
             "sleeper_rank": 91,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/makai-lemon-19231/",
-            "fp_rank": 66,
-            "fp_pos_rank": 29
+            "fp_rank": 71,
+            "fp_pos_rank": 31
         },
         {
             "name": "Kyle Pitts Sr.",
@@ -2073,8 +2073,8 @@
             "sleeper_rank": 67,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kyle-pittssr-15265/",
-            "fp_rank": 78,
-            "fp_pos_rank": 9
+            "fp_rank": 83,
+            "fp_pos_rank": 10
         },
         {
             "name": "Jadarian Price",
@@ -2085,7 +2085,7 @@
             "sleeper_rank": 52,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jadarian-price-19299/",
-            "fp_rank": 93,
+            "fp_rank": 92,
             "fp_pos_rank": 23
         },
         {
@@ -2097,8 +2097,8 @@
             "sleeper_rank": 151,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/omar-cooperjr-19314/",
-            "fp_rank": 103,
-            "fp_pos_rank": 39
+            "fp_rank": 100,
+            "fp_pos_rank": 38
         },
         {
             "name": "Antonio Williams",
@@ -2109,8 +2109,8 @@
             "sleeper_rank": 156,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/antonio-williams-19237/",
-            "fp_rank": 114,
-            "fp_pos_rank": 44
+            "fp_rank": 110,
+            "fp_pos_rank": 41
         },
         {
             "name": "Josh Jacobs",
@@ -2121,8 +2121,8 @@
             "sleeper_rank": 20,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4047365",
             "roto_link": "https://www.rotowire.com/football/player/josh-jacobs-13582/",
-            "fp_rank": 120,
-            "fp_pos_rank": 28
+            "fp_rank": 126,
+            "fp_pos_rank": 30
         },
         {
             "name": "Germie Bernard",
@@ -2133,20 +2133,8 @@
             "sleeper_rank": 194,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/germie-bernard-19263/",
-            "fp_rank": 133,
+            "fp_rank": 137,
             "fp_pos_rank": 52
-        },
-        {
-            "name": "Chris Bell",
-            "position": "WR",
-            "team": "MIA",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 197,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/chris-bell-19309/",
-            "fp_rank": 159,
-            "fp_pos_rank": 61
         },
         {
             "name": "Braelon Allen",
@@ -2157,8 +2145,20 @@
             "sleeper_rank": 135,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/braelon-allen-17702/",
-            "fp_rank": 181,
-            "fp_pos_rank": 40
+            "fp_rank": 150,
+            "fp_pos_rank": 36
+        },
+        {
+            "name": "Chris Bell",
+            "position": "WR",
+            "team": "MIA",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 197,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/chris-bell-19309/",
+            "fp_rank": 151,
+            "fp_pos_rank": 57
         },
         {
             "name": "Michael Mayer",
@@ -2169,8 +2169,8 @@
             "sleeper_rank": 418,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/michael-mayer-16666/",
-            "fp_rank": 210,
-            "fp_pos_rank": 27
+            "fp_rank": 198,
+            "fp_pos_rank": 24
         },
         {
             "name": "Max Klare",
@@ -2181,20 +2181,8 @@
             "sleeper_rank": 212,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/max-klare-19278/",
-            "fp_rank": 218,
-            "fp_pos_rank": 30
-        },
-        {
-            "name": "Cade Otton",
-            "position": "TE",
-            "team": "TB",
-            "starter": "yes",
-            "age": 27,
-            "sleeper_rank": 148,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/cade-otton-16032/",
-            "fp_rank": 259,
-            "fp_pos_rank": 35
+            "fp_rank": 226,
+            "fp_pos_rank": 31
         },
         {
             "name": "Brandon Aiyuk",
@@ -2205,32 +2193,8 @@
             "sleeper_rank": 177,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4360438",
             "roto_link": "https://www.rotowire.com/football/player/brandon-aiyuk-14386/",
-            "fp_rank": 271,
-            "fp_pos_rank": 99
-        },
-        {
-            "name": "Shedeur Sanders",
-            "position": "QB",
-            "team": "CLE",
-            "starter": "yes",
-            "age": 24,
-            "sleeper_rank": 227,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/shedeur-sanders-18479/",
-            "fp_rank": 281,
-            "fp_pos_rank": 38
-        },
-        {
-            "name": "Sam Roush",
-            "position": "TE",
-            "team": "CHI",
-            "starter": "yes",
-            "age": 23,
-            "sleeper_rank": 630,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/sam-roush-19357/",
-            "fp_rank": 324,
-            "fp_pos_rank": 44
+            "fp_rank": 243,
+            "fp_pos_rank": 87
         },
         {
             "name": "Josh Cameron",
@@ -2241,20 +2205,32 @@
             "sleeper_rank": 656,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/josh-cameron-19321/",
-            "fp_rank": 378,
-            "fp_pos_rank": 127
+            "fp_rank": 253,
+            "fp_pos_rank": 92
         },
         {
-            "name": "Will Shipley",
-            "position": "RB",
-            "team": "PHI",
-            "starter": "no",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "starter": "yes",
             "age": 24,
-            "sleeper_rank": 686,
+            "sleeper_rank": 227,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/will-shipley-17802/",
-            "fp_rank": 394,
-            "fp_pos_rank": 85
+            "roto_link": "https://www.rotowire.com/football/player/shedeur-sanders-18479/",
+            "fp_rank": 272,
+            "fp_pos_rank": 35
+        },
+        {
+            "name": "Sam Roush",
+            "position": "TE",
+            "team": "CHI",
+            "starter": "yes",
+            "age": 23,
+            "sleeper_rank": 630,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/sam-roush-19357/",
+            "fp_rank": 286,
+            "fp_pos_rank": 38
         },
         {
             "name": "Joe Milton",
@@ -2265,8 +2241,32 @@
             "sleeper_rank": 503,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/joe-milton-17830/",
-            "fp_rank": 404,
-            "fp_pos_rank": 58
+            "fp_rank": 287,
+            "fp_pos_rank": 39
+        },
+        {
+            "name": "Cade Otton",
+            "position": "TE",
+            "team": "TB",
+            "starter": "yes",
+            "age": 27,
+            "sleeper_rank": 148,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/cade-otton-16032/",
+            "fp_rank": 290,
+            "fp_pos_rank": 39
+        },
+        {
+            "name": "Will Shipley",
+            "position": "RB",
+            "team": "PHI",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 686,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/will-shipley-17802/",
+            "fp_rank": 356,
+            "fp_pos_rank": 74
         },
         {
             "name": "LeQuint Allen Jr.",
@@ -2277,20 +2277,8 @@
             "sleeper_rank": 510,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/lequint-allenjr-18476/",
-            "fp_rank": 417,
-            "fp_pos_rank": 93
-        },
-        {
-            "name": "Jack Endries",
-            "position": "TE",
-            "team": "CIN",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 508,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jack-endries-19258/",
-            "fp_rank": 419,
-            "fp_pos_rank": 56
+            "fp_rank": 360,
+            "fp_pos_rank": 75
         },
         {
             "name": "Colbie Young",
@@ -2301,20 +2289,20 @@
             "sleeper_rank": 644,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/colbie-young-19447/",
-            "fp_rank": 462,
-            "fp_pos_rank": 144
+            "fp_rank": 386,
+            "fp_pos_rank": 130
         },
         {
-            "name": "CJ Donaldson",
-            "position": "RB",
-            "team": "NO",
+            "name": "Jack Endries",
+            "position": "TE",
+            "team": "CIN",
             "starter": "no",
             "age": 22,
-            "sleeper_rank": 466,
+            "sleeper_rank": 508,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/cj-donaldson-19431/",
-            "fp_rank": 465,
-            "fp_pos_rank": 112
+            "roto_link": "https://www.rotowire.com/football/player/jack-endries-19258/",
+            "fp_rank": 408,
+            "fp_pos_rank": 56
         },
         {
             "name": "Barion Brown",
@@ -2325,8 +2313,8 @@
             "sleeper_rank": 452,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/barion-brown-19336/",
-            "fp_rank": 470,
-            "fp_pos_rank": 145
+            "fp_rank": 428,
+            "fp_pos_rank": 140
         },
         {
             "name": "Malik Benson",
@@ -2337,8 +2325,20 @@
             "sleeper_rank": 502,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/malik-benson-19432/",
-            "fp_rank": 476,
-            "fp_pos_rank": 146
+            "fp_rank": 444,
+            "fp_pos_rank": 143
+        },
+        {
+            "name": "CJ Donaldson",
+            "position": "RB",
+            "team": "NO",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 466,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/cj-donaldson-19431/",
+            "fp_rank": 475,
+            "fp_pos_rank": 107
         }
     ],
     "Patrick Neafsey": [
@@ -2351,7 +2351,7 @@
             "sleeper_rank": 61,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/carnell-tate-19268/",
-            "fp_rank": 27,
+            "fp_rank": 25,
             "fp_pos_rank": 13
         },
         {
@@ -2363,20 +2363,8 @@
             "sleeper_rank": 68,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/parker-washington-16690/",
-            "fp_rank": 41,
-            "fp_pos_rank": 19
-        },
-        {
-            "name": "Omarion Hampton",
-            "position": "RB",
-            "team": "LAC",
-            "starter": "yes",
-            "age": 23,
-            "sleeper_rank": 12,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/omarion-hampton-18445/",
-            "fp_rank": 53,
-            "fp_pos_rank": 13
+            "fp_rank": 30,
+            "fp_pos_rank": 16
         },
         {
             "name": "Sam LaPorta",
@@ -2387,8 +2375,20 @@
             "sleeper_rank": 58,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/sam-laporta-17033/",
-            "fp_rank": 55,
+            "fp_rank": 50,
             "fp_pos_rank": 4
+        },
+        {
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "team": "LAC",
+            "starter": "yes",
+            "age": 23,
+            "sleeper_rank": 12,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/omarion-hampton-18445/",
+            "fp_rank": 56,
+            "fp_pos_rank": 14
         },
         {
             "name": "Harold Fannin Jr.",
@@ -2399,8 +2399,8 @@
             "sleeper_rank": 63,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/harold-fanninjr-18472/",
-            "fp_rank": 69,
-            "fp_pos_rank": 7
+            "fp_rank": 66,
+            "fp_pos_rank": 6
         },
         {
             "name": "Jaxson Dart",
@@ -2411,7 +2411,7 @@
             "sleeper_rank": 43,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jaxson-dart-18574/",
-            "fp_rank": 104,
+            "fp_rank": 108,
             "fp_pos_rank": 16
         },
         {
@@ -2423,8 +2423,32 @@
             "sleeper_rank": 68,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/blake-corum-17690/",
-            "fp_rank": 127,
+            "fp_rank": 113,
+            "fp_pos_rank": 28
+        },
+        {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "team": "CHI",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 61,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kyle-monangai-18520/",
+            "fp_rank": 124,
             "fp_pos_rank": 29
+        },
+        {
+            "name": "Tank Dell",
+            "position": "WR",
+            "team": "HOU",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 187,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/tank-dell-16935/",
+            "fp_rank": 128,
+            "fp_pos_rank": 49
         },
         {
             "name": "Jayden Higgins",
@@ -2436,31 +2460,19 @@
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jayden-higgins-18551/",
             "fp_rank": 130,
-            "fp_pos_rank": 49
+            "fp_pos_rank": 50
         },
         {
-            "name": "Kyle Monangai",
-            "position": "RB",
-            "team": "CHI",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 61,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kyle-monangai-18520/",
-            "fp_rank": 135,
-            "fp_pos_rank": 31
-        },
-        {
-            "name": "Tank Dell",
+            "name": "Pat Bryant",
             "position": "WR",
-            "team": "HOU",
+            "team": "DEN",
             "starter": "no",
-            "age": 27,
-            "sleeper_rank": 187,
+            "age": 23,
+            "sleeper_rank": 172,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/tank-dell-16935/",
-            "fp_rank": 141,
-            "fp_pos_rank": 56
+            "roto_link": "https://www.rotowire.com/football/player/pat-bryant-18562/",
+            "fp_rank": 152,
+            "fp_pos_rank": 58
         },
         {
             "name": "Eli Raridon",
@@ -2471,8 +2483,8 @@
             "sleeper_rank": 363,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/eli-raridon-19348/",
-            "fp_rank": 158,
-            "fp_pos_rank": 19
+            "fp_rank": 154,
+            "fp_pos_rank": 16
         },
         {
             "name": "Sam Darnold",
@@ -2483,7 +2495,7 @@
             "sleeper_rank": 92,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3912547",
             "roto_link": "https://www.rotowire.com/football/player/sam-darnold-12490/",
-            "fp_rank": 160,
+            "fp_rank": 158,
             "fp_pos_rank": 23
         },
         {
@@ -2495,8 +2507,8 @@
             "sleeper_rank": 140,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/eli-stowers-18539/",
-            "fp_rank": 168,
-            "fp_pos_rank": 20
+            "fp_rank": 167,
+            "fp_pos_rank": 19
         },
         {
             "name": "Tre' Harris",
@@ -2511,18 +2523,6 @@
             "fp_pos_rank": 66
         },
         {
-            "name": "Pat Bryant",
-            "position": "WR",
-            "team": "DEN",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 172,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/pat-bryant-18562/",
-            "fp_rank": 174,
-            "fp_pos_rank": 69
-        },
-        {
             "name": "Ted Hurst III",
             "position": "WR",
             "team": "TB",
@@ -2531,8 +2531,8 @@
             "sleeper_rank": 196,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ted-hurstiii-19320/",
-            "fp_rank": 203,
-            "fp_pos_rank": 75
+            "fp_rank": 178,
+            "fp_pos_rank": 68
         },
         {
             "name": "Tre Tucker",
@@ -2543,20 +2543,8 @@
             "sleeper_rank": 184,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tre-tucker-16694/",
-            "fp_rank": 211,
-            "fp_pos_rank": 77
-        },
-        {
-            "name": "Elijah Sarratt",
-            "position": "WR",
-            "team": "BAL",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 201,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/elijah-sarratt-19310/",
-            "fp_rank": 238,
-            "fp_pos_rank": 85
+            "fp_rank": 206,
+            "fp_pos_rank": 76
         },
         {
             "name": "Tank Bigsby",
@@ -2567,8 +2555,8 @@
             "sleeper_rank": 147,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tank-bigsby-16705/",
-            "fp_rank": 260,
-            "fp_pos_rank": 57
+            "fp_rank": 248,
+            "fp_pos_rank": 55
         },
         {
             "name": "Bryce Lance",
@@ -2579,20 +2567,20 @@
             "sleeper_rank": 486,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/bryce-lance-19319/",
-            "fp_rank": 280,
-            "fp_pos_rank": 103
+            "fp_rank": 262,
+            "fp_pos_rank": 97
         },
         {
-            "name": "Demond Claiborne",
-            "position": "RB",
-            "team": "MIN",
+            "name": "Elijah Sarratt",
+            "position": "WR",
+            "team": "BAL",
             "starter": "no",
             "age": 23,
-            "sleeper_rank": 176,
+            "sleeper_rank": 201,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/demond-claiborne-19234/",
-            "fp_rank": 290,
-            "fp_pos_rank": 65
+            "roto_link": "https://www.rotowire.com/football/player/elijah-sarratt-19310/",
+            "fp_rank": 269,
+            "fp_pos_rank": 98
         },
         {
             "name": "Devaughn Vele",
@@ -2603,20 +2591,8 @@
             "sleeper_rank": 209,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/devaughn-vele-17975/",
-            "fp_rank": 294,
-            "fp_pos_rank": 106
-        },
-        {
-            "name": "Isiah Pacheco",
-            "position": "RB",
-            "team": "DET",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 151,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/isiah-pacheco-16104/",
-            "fp_rank": 301,
-            "fp_pos_rank": 66
+            "fp_rank": 270,
+            "fp_pos_rank": 99
         },
         {
             "name": "Adam Randall",
@@ -2627,7 +2603,7 @@
             "sleeper_rank": 412,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/adam-randall-19301/",
-            "fp_rank": 321,
+            "fp_rank": 322,
             "fp_pos_rank": 68
         },
         {
@@ -2639,8 +2615,32 @@
             "sleeper_rank": 174,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jaylen-wright-17800/",
-            "fp_rank": 331,
-            "fp_pos_rank": 71
+            "fp_rank": 328,
+            "fp_pos_rank": 69
+        },
+        {
+            "name": "Demond Claiborne",
+            "position": "RB",
+            "team": "MIN",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 176,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/demond-claiborne-19234/",
+            "fp_rank": 330,
+            "fp_pos_rank": 70
+        },
+        {
+            "name": "Isiah Pacheco",
+            "position": "RB",
+            "team": "DET",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 151,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/isiah-pacheco-16104/",
+            "fp_rank": 382,
+            "fp_pos_rank": 82
         },
         {
             "name": "Kyle McCord",
@@ -2651,8 +2651,8 @@
             "sleeper_rank": 608,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kyle-mccord-18498/",
-            "fp_rank": 473,
-            "fp_pos_rank": 65
+            "fp_rank": 432,
+            "fp_pos_rank": 62
         },
         {
             "name": "Mason Rudolph",
@@ -2663,8 +2663,8 @@
             "sleeper_rank": 655,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3116407",
             "roto_link": "https://www.rotowire.com/football/player/mason-rudolph-12629/",
-            "fp_rank": 493,
-            "fp_pos_rank": 71
+            "fp_rank": 455,
+            "fp_pos_rank": 65
         },
         {
             "name": "Reggie Virgil",
@@ -2675,8 +2675,8 @@
             "sleeper_rank": 699,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/reggie-virgil-19445/",
-            "fp_rank": 515,
-            "fp_pos_rank": 153
+            "fp_rank": 483,
+            "fp_pos_rank": 160
         }
     ],
     "Ryan Shannon": [
@@ -2689,8 +2689,8 @@
             "sleeper_rank": 12,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ashton-jeanty-18487/",
-            "fp_rank": 10,
-            "fp_pos_rank": 3
+            "fp_rank": 11,
+            "fp_pos_rank": 4
         },
         {
             "name": "Chris Olave",
@@ -2713,20 +2713,8 @@
             "sleeper_rank": 23,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/george-pickens-15853/",
-            "fp_rank": 34,
-            "fp_pos_rank": 17
-        },
-        {
-            "name": "Joe Burrow",
-            "position": "QB",
-            "team": "CIN",
-            "starter": "yes",
-            "age": 29,
-            "sleeper_rank": 15,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3915511",
-            "roto_link": "https://www.rotowire.com/football/player/joe-burrow-14442/",
-            "fp_rank": 39,
-            "fp_pos_rank": 4
+            "fp_rank": 35,
+            "fp_pos_rank": 18
         },
         {
             "name": "Matthew Golden",
@@ -2737,20 +2725,20 @@
             "sleeper_rank": 118,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/matthew-golden-18500/",
-            "fp_rank": 48,
-            "fp_pos_rank": 23
+            "fp_rank": 38,
+            "fp_pos_rank": 20
         },
         {
-            "name": "Rashee Rice",
-            "position": "WR",
-            "team": "KC",
+            "name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
             "starter": "yes",
-            "age": 26,
-            "sleeper_rank": 30,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/rashee-rice-16963/",
-            "fp_rank": 49,
-            "fp_pos_rank": 24
+            "age": 29,
+            "sleeper_rank": 15,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3915511",
+            "roto_link": "https://www.rotowire.com/football/player/joe-burrow-14442/",
+            "fp_rank": 41,
+            "fp_pos_rank": 3
         },
         {
             "name": "Christian Watson",
@@ -2761,20 +2749,8 @@
             "sleeper_rank": 64,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/christian-watson-15946/",
-            "fp_rank": 54,
-            "fp_pos_rank": 26
-        },
-        {
-            "name": "Ladd McConkey",
-            "position": "WR",
-            "team": "LAC",
-            "starter": "yes",
-            "age": 25,
-            "sleeper_rank": 35,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/ladd-mcconkey-17724/",
-            "fp_rank": 57,
-            "fp_pos_rank": 28
+            "fp_rank": 49,
+            "fp_pos_rank": 24
         },
         {
             "name": "Tyler Warren",
@@ -2789,6 +2765,30 @@
             "fp_pos_rank": 5
         },
         {
+            "name": "Ladd McConkey",
+            "position": "WR",
+            "team": "LAC",
+            "starter": "yes",
+            "age": 25,
+            "sleeper_rank": 35,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/ladd-mcconkey-17724/",
+            "fp_rank": 62,
+            "fp_pos_rank": 28
+        },
+        {
+            "name": "Rashee Rice",
+            "position": "WR",
+            "team": "KC",
+            "starter": "yes",
+            "age": 26,
+            "sleeper_rank": 30,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/rashee-rice-16963/",
+            "fp_rank": 64,
+            "fp_pos_rank": 29
+        },
+        {
             "name": "Dalton Kincaid",
             "position": "TE",
             "team": "BUF",
@@ -2797,8 +2797,8 @@
             "sleeper_rank": 81,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/dalton-kincaid-16697/",
-            "fp_rank": 72,
-            "fp_pos_rank": 8
+            "fp_rank": 77,
+            "fp_pos_rank": 9
         },
         {
             "name": "Chuba Hubbard",
@@ -2809,44 +2809,8 @@
             "sleeper_rank": 66,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/chuba-hubbard-15242/",
-            "fp_rank": 112,
-            "fp_pos_rank": 27
-        },
-        {
-            "name": "Jonathon Brooks",
-            "position": "RB",
-            "team": "CAR",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 88,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jonathon-brooks-17747/",
-            "fp_rank": 128,
-            "fp_pos_rank": 30
-        },
-        {
-            "name": "Baker Mayfield",
-            "position": "QB",
-            "team": "TB",
-            "starter": "yes",
-            "age": 31,
-            "sleeper_rank": 77,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3052587",
-            "roto_link": "https://www.rotowire.com/football/player/baker-mayfield-12619/",
-            "fp_rank": 139,
-            "fp_pos_rank": 21
-        },
-        {
-            "name": "RJ Harvey",
-            "position": "RB",
-            "team": "DEN",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 56,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/rj-harvey-18522/",
-            "fp_rank": 152,
-            "fp_pos_rank": 34
+            "fp_rank": 94,
+            "fp_pos_rank": 24
         },
         {
             "name": "Caleb Douglas",
@@ -2857,20 +2821,32 @@
             "sleeper_rank": 199,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/caleb-douglas-19343/",
-            "fp_rank": 162,
-            "fp_pos_rank": 62
+            "fp_rank": 132,
+            "fp_pos_rank": 51
         },
         {
-            "name": "Romeo Doubs",
-            "position": "WR",
-            "team": "NE",
+            "name": "Jonathon Brooks",
+            "position": "RB",
+            "team": "CAR",
             "starter": "no",
-            "age": 26,
-            "sleeper_rank": 117,
+            "age": 23,
+            "sleeper_rank": 88,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/romeo-doubs-16027/",
-            "fp_rank": 170,
-            "fp_pos_rank": 65
+            "roto_link": "https://www.rotowire.com/football/player/jonathon-brooks-17747/",
+            "fp_rank": 134,
+            "fp_pos_rank": 31
+        },
+        {
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "starter": "yes",
+            "age": 31,
+            "sleeper_rank": 77,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3052587",
+            "roto_link": "https://www.rotowire.com/football/player/baker-mayfield-12619/",
+            "fp_rank": 141,
+            "fp_pos_rank": 21
         },
         {
             "name": "Ja'Kobi Lane",
@@ -2881,8 +2857,32 @@
             "sleeper_rank": 147,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jakobi-lane-19230/",
-            "fp_rank": 172,
-            "fp_pos_rank": 67
+            "fp_rank": 157,
+            "fp_pos_rank": 60
+        },
+        {
+            "name": "RJ Harvey",
+            "position": "RB",
+            "team": "DEN",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 56,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/rj-harvey-18522/",
+            "fp_rank": 160,
+            "fp_pos_rank": 37
+        },
+        {
+            "name": "Romeo Doubs",
+            "position": "WR",
+            "team": "NE",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 117,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/romeo-doubs-16027/",
+            "fp_rank": 168,
+            "fp_pos_rank": 65
         },
         {
             "name": "Malachi Fields",
@@ -2893,20 +2893,8 @@
             "sleeper_rank": 201,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/malachi-fields-19313/",
-            "fp_rank": 197,
-            "fp_pos_rank": 72
-        },
-        {
-            "name": "Jalen McMillan",
-            "position": "WR",
-            "team": "TB",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 165,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jalen-mcmillan-17763/",
-            "fp_rank": 199,
-            "fp_pos_rank": 74
+            "fp_rank": 173,
+            "fp_pos_rank": 67
         },
         {
             "name": "Ryan Flournoy",
@@ -2917,8 +2905,8 @@
             "sleeper_rank": 199,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ryan-flournoy-17974/",
-            "fp_rank": 204,
-            "fp_pos_rank": 76
+            "fp_rank": 201,
+            "fp_pos_rank": 75
         },
         {
             "name": "Dylan Sampson",
@@ -2929,44 +2917,8 @@
             "sleeper_rank": 129,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/dylan-sampson-18467/",
-            "fp_rank": 206,
-            "fp_pos_rank": 44
-        },
-        {
-            "name": "Isaac TeSlaa",
-            "position": "WR",
-            "team": "DET",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 184,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/isaac-teslaa-18642/",
-            "fp_rank": 235,
-            "fp_pos_rank": 84
-        },
-        {
-            "name": "Zachariah Branch",
-            "position": "WR",
-            "team": "ATL",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 185,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/zachariah-branch-19262/",
-            "fp_rank": 240,
-            "fp_pos_rank": 87
-        },
-        {
-            "name": "Cyrus Allen",
-            "position": "WR",
-            "team": "KC",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 181,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/cyrus-allen-19631/",
-            "fp_rank": 254,
-            "fp_pos_rank": 95
+            "fp_rank": 213,
+            "fp_pos_rank": 49
         },
         {
             "name": "Kirk Cousins",
@@ -2977,8 +2929,56 @@
             "sleeper_rank": 260,
             "espn_link": "https://www.espn.com/nfl/player/_/id/14880",
             "roto_link": "https://www.rotowire.com/football/player/kirk-cousins-8057/",
+            "fp_rank": 219,
+            "fp_pos_rank": 30
+        },
+        {
+            "name": "Jalen McMillan",
+            "position": "WR",
+            "team": "TB",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 165,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jalen-mcmillan-17763/",
+            "fp_rank": 227,
+            "fp_pos_rank": 81
+        },
+        {
+            "name": "Cyrus Allen",
+            "position": "WR",
+            "team": "KC",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 181,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/cyrus-allen-19631/",
+            "fp_rank": 231,
+            "fp_pos_rank": 83
+        },
+        {
+            "name": "Isaac TeSlaa",
+            "position": "WR",
+            "team": "DET",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 184,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/isaac-teslaa-18642/",
+            "fp_rank": 240,
+            "fp_pos_rank": 86
+        },
+        {
+            "name": "Zachariah Branch",
+            "position": "WR",
+            "team": "ATL",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 185,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/zachariah-branch-19262/",
             "fp_rank": 256,
-            "fp_pos_rank": 33
+            "fp_pos_rank": 94
         },
         {
             "name": "Kimani Vidal",
@@ -2989,8 +2989,8 @@
             "sleeper_rank": 141,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/kimani-vidal-17821/",
-            "fp_rank": 277,
-            "fp_pos_rank": 61
+            "fp_rank": 267,
+            "fp_pos_rank": 60
         },
         {
             "name": "MarShawn Lloyd",
@@ -3001,8 +3001,8 @@
             "sleeper_rank": 98,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/marshawn-lloyd-17795/",
-            "fp_rank": 302,
-            "fp_pos_rank": 67
+            "fp_rank": 309,
+            "fp_pos_rank": 65
         },
         {
             "name": "Tanner McKee",
@@ -3013,8 +3013,8 @@
             "sleeper_rank": 677,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/tanner-mckee-16686/",
-            "fp_rank": 338,
-            "fp_pos_rank": 48
+            "fp_rank": 450,
+            "fp_pos_rank": 64
         }
     ],
     "TJ Pickeral": [
@@ -3027,8 +3027,8 @@
             "sleeper_rank": 10,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4241389",
             "roto_link": "https://www.rotowire.com/football/player/ceedee-lamb-14411/",
-            "fp_rank": 5,
-            "fp_pos_rank": 3
+            "fp_rank": 6,
+            "fp_pos_rank": 4
         },
         {
             "name": "Puka Nacua",
@@ -3039,8 +3039,8 @@
             "sleeper_rank": 4,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/puka-nacua-16790/",
-            "fp_rank": 7,
-            "fp_pos_rank": 5
+            "fp_rank": 8,
+            "fp_pos_rank": 6
         },
         {
             "name": "Josh Allen",
@@ -3075,8 +3075,8 @@
             "sleeper_rank": 45,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/quinshon-judkins-18516/",
-            "fp_rank": 61,
-            "fp_pos_rank": 15
+            "fp_rank": 78,
+            "fp_pos_rank": 18
         },
         {
             "name": "Cam Skattebo",
@@ -3087,8 +3087,8 @@
             "sleeper_rank": 37,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/cam-skattebo-18514/",
-            "fp_rank": 87,
-            "fp_pos_rank": 20
+            "fp_rank": 88,
+            "fp_pos_rank": 22
         },
         {
             "name": "Jaylen Warren",
@@ -3099,8 +3099,20 @@
             "sleeper_rank": 52,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jaylen-warren-15984/",
-            "fp_rank": 111,
-            "fp_pos_rank": 26
+            "fp_rank": 95,
+            "fp_pos_rank": 25
+        },
+        {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "team": "LV",
+            "starter": "yes",
+            "age": 23,
+            "sleeper_rank": 108,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/fernando-mendoza-19281/",
+            "fp_rank": 115,
+            "fp_pos_rank": 17
         },
         {
             "name": "Brenton Strange",
@@ -3115,16 +3127,28 @@
             "fp_pos_rank": 13
         },
         {
-            "name": "Fernando Mendoza",
-            "position": "QB",
-            "team": "LV",
-            "starter": "yes",
+            "name": "Emmett Johnson",
+            "position": "RB",
+            "team": "KC",
+            "starter": "no",
             "age": 23,
-            "sleeper_rank": 108,
+            "sleeper_rank": 113,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/fernando-mendoza-19281/",
-            "fp_rank": 125,
-            "fp_pos_rank": 19
+            "roto_link": "https://www.rotowire.com/football/player/emmett-johnson-19240/",
+            "fp_rank": 135,
+            "fp_pos_rank": 32
+        },
+        {
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "starter": "yes",
+            "age": 33,
+            "sleeper_rank": 105,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/2976212",
+            "roto_link": "https://www.rotowire.com/football/player/stefon-diggs-10133/",
+            "fp_rank": 148,
+            "fp_pos_rank": 56
         },
         {
             "name": "Khalil Shakir",
@@ -3136,7 +3160,7 @@
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/khalil-shakir-15892/",
             "fp_rank": 153,
-            "fp_pos_rank": 60
+            "fp_pos_rank": 59
         },
         {
             "name": "David Montgomery",
@@ -3147,32 +3171,8 @@
             "sleeper_rank": 42,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4035538",
             "roto_link": "https://www.rotowire.com/football/player/david-montgomery-13556/",
-            "fp_rank": 161,
-            "fp_pos_rank": 36
-        },
-        {
-            "name": "Emmett Johnson",
-            "position": "RB",
-            "team": "KC",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 113,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/emmett-johnson-19240/",
-            "fp_rank": 164,
-            "fp_pos_rank": 37
-        },
-        {
-            "name": "Stefon Diggs",
-            "position": "WR",
-            "team": "WAS",
-            "starter": "yes",
-            "age": 33,
-            "sleeper_rank": 105,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/2976212",
-            "roto_link": "https://www.rotowire.com/football/player/stefon-diggs-10133/",
-            "fp_rank": 169,
-            "fp_pos_rank": 64
+            "fp_rank": 172,
+            "fp_pos_rank": 38
         },
         {
             "name": "Rico Dowdle",
@@ -3183,8 +3183,8 @@
             "sleeper_rank": 65,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4038815",
             "roto_link": "https://www.rotowire.com/football/player/rico-dowdle-14657/",
-            "fp_rank": 175,
-            "fp_pos_rank": 38
+            "fp_rank": 176,
+            "fp_pos_rank": 39
         },
         {
             "name": "Jacory Croskey-Merritt",
@@ -3195,8 +3195,8 @@
             "sleeper_rank": 95,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jacory-croskeymerritt-18811/",
-            "fp_rank": 180,
-            "fp_pos_rank": 39
+            "fp_rank": 181,
+            "fp_pos_rank": 40
         },
         {
             "name": "Deebo Samuel Sr.",
@@ -3207,7 +3207,7 @@
             "sleeper_rank": 130,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3126486",
             "roto_link": "https://www.rotowire.com/football/player/deebo-samuelsr-13429/",
-            "fp_rank": 193,
+            "fp_rank": 182,
             "fp_pos_rank": 71
         },
         {
@@ -3219,8 +3219,8 @@
             "sleeper_rank": 125,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/rachaad-white-15802/",
-            "fp_rank": 224,
-            "fp_pos_rank": 50
+            "fp_rank": 229,
+            "fp_pos_rank": 51
         },
         {
             "name": "Jack Bech",
@@ -3231,8 +3231,8 @@
             "sleeper_rank": 208,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jack-bech-18457/",
-            "fp_rank": 250,
-            "fp_pos_rank": 93
+            "fp_rank": 251,
+            "fp_pos_rank": 91
         },
         {
             "name": "Keaton Mitchell",
@@ -3243,32 +3243,8 @@
             "sleeper_rank": 148,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/keaton-mitchell-16810/",
-            "fp_rank": 270,
-            "fp_pos_rank": 60
-        },
-        {
-            "name": "Theo Johnson",
-            "position": "TE",
-            "team": "NYG",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 144,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/theo-johnson-17021/",
-            "fp_rank": 293,
-            "fp_pos_rank": 39
-        },
-        {
-            "name": "Jameis Winston",
-            "position": "QB",
-            "team": "NYG",
-            "starter": "no",
-            "age": 32,
-            "sleeper_rank": 468,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/2969939",
-            "roto_link": "https://www.rotowire.com/football/player/jameis-winston-10037/",
-            "fp_rank": 310,
-            "fp_pos_rank": 44
+            "fp_rank": 298,
+            "fp_pos_rank": 63
         },
         {
             "name": "Evan Engram",
@@ -3279,8 +3255,20 @@
             "sleeper_rank": 462,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3051876",
             "roto_link": "https://www.rotowire.com/football/player/evan-engram-11805/",
-            "fp_rank": 312,
-            "fp_pos_rank": 40
+            "fp_rank": 335,
+            "fp_pos_rank": 43
+        },
+        {
+            "name": "Jameis Winston",
+            "position": "QB",
+            "team": "NYG",
+            "starter": "no",
+            "age": 32,
+            "sleeper_rank": 468,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/2969939",
+            "roto_link": "https://www.rotowire.com/football/player/jameis-winston-10037/",
+            "fp_rank": 336,
+            "fp_pos_rank": 49
         },
         {
             "name": "James Conner",
@@ -3291,32 +3279,20 @@
             "sleeper_rank": 92,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3045147",
             "roto_link": "https://www.rotowire.com/football/player/james-conner-11691/",
-            "fp_rank": 330,
-            "fp_pos_rank": 70
+            "fp_rank": 349,
+            "fp_pos_rank": 72
         },
         {
-            "name": "Deion Burks",
-            "position": "WR",
-            "team": "IND",
+            "name": "Theo Johnson",
+            "position": "TE",
+            "team": "NYG",
             "starter": "no",
-            "age": 23,
-            "sleeper_rank": 670,
+            "age": 25,
+            "sleeper_rank": 144,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/deion-burks-19315/",
-            "fp_rank": 376,
-            "fp_pos_rank": 125
-        },
-        {
-            "name": "Jaydon Blue",
-            "position": "RB",
-            "team": "PHI",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 189,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jaydon-blue-18499/",
-            "fp_rank": 400,
-            "fp_pos_rank": 87
+            "roto_link": "https://www.rotowire.com/football/player/theo-johnson-17021/",
+            "fp_rank": 366,
+            "fp_pos_rank": 46
         },
         {
             "name": "Audric Estime",
@@ -3327,8 +3303,32 @@
             "sleeper_rank": 190,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/audric-estime-17788/",
-            "fp_rank": 430,
-            "fp_pos_rank": 99
+            "fp_rank": 377,
+            "fp_pos_rank": 80
+        },
+        {
+            "name": "Deion Burks",
+            "position": "WR",
+            "team": "IND",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 670,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/deion-burks-19315/",
+            "fp_rank": 392,
+            "fp_pos_rank": 131
+        },
+        {
+            "name": "Jaydon Blue",
+            "position": "RB",
+            "team": "PHI",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 189,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jaydon-blue-18499/",
+            "fp_rank": 410,
+            "fp_pos_rank": 88
         },
         {
             "name": "Riley Leonard",
@@ -3339,8 +3339,8 @@
             "sleeper_rank": 547,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/riley-leonard-18513/",
-            "fp_rank": 437,
-            "fp_pos_rank": 60
+            "fp_rank": 431,
+            "fp_pos_rank": 61
         }
     ],
     "Tyler Smith": [
@@ -3353,7 +3353,7 @@
             "sleeper_rank": 4,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3117251",
             "roto_link": "https://www.rotowire.com/football/player/christian-mccaffrey-11690/",
-            "fp_rank": 32,
+            "fp_rank": 31,
             "fp_pos_rank": 10
         },
         {
@@ -3365,7 +3365,7 @@
             "sleeper_rank": 20,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jayden-daniels-17692/",
-            "fp_rank": 51,
+            "fp_rank": 52,
             "fp_pos_rank": 7
         },
         {
@@ -3377,20 +3377,8 @@
             "sleeper_rank": 66,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4036378",
             "roto_link": "https://www.rotowire.com/football/player/jordan-love-14371/",
-            "fp_rank": 73,
-            "fp_pos_rank": 11
-        },
-        {
-            "name": "DJ Moore",
-            "position": "WR",
-            "team": "BUF",
-            "starter": "yes",
-            "age": 29,
-            "sleeper_rank": 49,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3915416",
-            "roto_link": "https://www.rotowire.com/football/player/dj-moore-12477/",
-            "fp_rank": 76,
-            "fp_pos_rank": 33
+            "fp_rank": 72,
+            "fp_pos_rank": 12
         },
         {
             "name": "Isaiah Likely",
@@ -3401,8 +3389,20 @@
             "sleeper_rank": 105,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/isaiah-likely-16033/",
-            "fp_rank": 85,
-            "fp_pos_rank": 10
+            "fp_rank": 75,
+            "fp_pos_rank": 8
+        },
+        {
+            "name": "DJ Moore",
+            "position": "WR",
+            "team": "BUF",
+            "starter": "yes",
+            "age": 29,
+            "sleeper_rank": 49,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3915416",
+            "roto_link": "https://www.rotowire.com/football/player/dj-moore-12477/",
+            "fp_rank": 79,
+            "fp_pos_rank": 33
         },
         {
             "name": "Derrick Henry",
@@ -3413,8 +3413,8 @@
             "sleeper_rank": 7,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3043078",
             "roto_link": "https://www.rotowire.com/football/player/derrick-henry-10819/",
-            "fp_rank": 107,
-            "fp_pos_rank": 25
+            "fp_rank": 105,
+            "fp_pos_rank": 26
         },
         {
             "name": "Davante Adams",
@@ -3425,8 +3425,8 @@
             "sleeper_rank": 46,
             "espn_link": "https://www.espn.com/nfl/player/_/id/16800",
             "roto_link": "https://www.rotowire.com/football/player/davante-adams-9455/",
-            "fp_rank": 116,
-            "fp_pos_rank": 46
+            "fp_rank": 117,
+            "fp_pos_rank": 45
         },
         {
             "name": "Jakobi Meyers",
@@ -3437,20 +3437,8 @@
             "sleeper_rank": 77,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3916433",
             "roto_link": "https://www.rotowire.com/football/player/jakobi-meyers-13517/",
-            "fp_rank": 132,
-            "fp_pos_rank": 51
-        },
-        {
-            "name": "Courtland Sutton",
-            "position": "WR",
-            "team": "DEN",
-            "starter": "no",
-            "age": 31,
-            "sleeper_rank": 72,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3128429",
-            "roto_link": "https://www.rotowire.com/football/player/courtland-sutton-12586/",
-            "fp_rank": 134,
-            "fp_pos_rank": 53
+            "fp_rank": 140,
+            "fp_pos_rank": 54
         },
         {
             "name": "Tony Pollard",
@@ -3461,8 +3449,20 @@
             "sleeper_rank": 63,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3916148",
             "roto_link": "https://www.rotowire.com/football/player/tony-pollard-13590/",
-            "fp_rank": 150,
-            "fp_pos_rank": 33
+            "fp_rank": 149,
+            "fp_pos_rank": 35
+        },
+        {
+            "name": "Courtland Sutton",
+            "position": "WR",
+            "team": "DEN",
+            "starter": "no",
+            "age": 31,
+            "sleeper_rank": 72,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3128429",
+            "roto_link": "https://www.rotowire.com/football/player/courtland-sutton-12586/",
+            "fp_rank": 159,
+            "fp_pos_rank": 61
         },
         {
             "name": "Travis Kelce",
@@ -3473,19 +3473,19 @@
             "sleeper_rank": 89,
             "espn_link": "https://www.espn.com/nfl/player/_/id/15847",
             "roto_link": "https://www.rotowire.com/football/player/travis-kelce-8783/",
-            "fp_rank": 182,
-            "fp_pos_rank": 22
+            "fp_rank": 175,
+            "fp_pos_rank": 21
         },
         {
             "name": "Jordan Mason",
             "position": "RB",
             "team": "MIN",
-            "starter": "yes",
+            "starter": "no",
             "age": 27,
             "sleeper_rank": 91,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jordan-mason-16163/",
-            "fp_rank": 207,
+            "fp_rank": 203,
             "fp_pos_rank": 45
         },
         {
@@ -3497,56 +3497,8 @@
             "sleeper_rank": 98,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3117256",
             "roto_link": "https://www.rotowire.com/football/player/dalton-schultz-12514/",
-            "fp_rank": 213,
-            "fp_pos_rank": 28
-        },
-        {
-            "name": "Rashod Bateman",
-            "position": "WR",
-            "team": "BAL",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 203,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/rashod-bateman-15210/",
-            "fp_rank": 255,
-            "fp_pos_rank": 96
-        },
-        {
-            "name": "Keenan Allen",
-            "position": "WR",
-            "team": "SF",
-            "starter": "no",
-            "age": 34,
-            "sleeper_rank": 180,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/15818",
-            "roto_link": "https://www.rotowire.com/football/player/keenan-allen-8627/",
-            "fp_rank": 278,
-            "fp_pos_rank": 102
-        },
-        {
-            "name": "Carson Beck",
-            "position": "QB",
-            "team": "ARI",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 287,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/carson-beck-19287/",
-            "fp_rank": 288,
-            "fp_pos_rank": 39
-        },
-        {
-            "name": "Justin Fields",
-            "position": "QB",
-            "team": "KC",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 465,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/justin-fields-15416/",
-            "fp_rank": 308,
-            "fp_pos_rank": 42
+            "fp_rank": 217,
+            "fp_pos_rank": 29
         },
         {
             "name": "Konata Mumpfield",
@@ -3557,8 +3509,44 @@
             "sleeper_rank": 678,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/konata-mumpfield-17081/",
-            "fp_rank": 333,
-            "fp_pos_rank": 115
+            "fp_rank": 236,
+            "fp_pos_rank": 85
+        },
+        {
+            "name": "Keenan Allen",
+            "position": "WR",
+            "team": "SF",
+            "starter": "no",
+            "age": 34,
+            "sleeper_rank": 180,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/15818",
+            "roto_link": "https://www.rotowire.com/football/player/keenan-allen-8627/",
+            "fp_rank": 250,
+            "fp_pos_rank": 90
+        },
+        {
+            "name": "Rashod Bateman",
+            "position": "WR",
+            "team": "BAL",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 203,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/rashod-bateman-15210/",
+            "fp_rank": 258,
+            "fp_pos_rank": 96
+        },
+        {
+            "name": "Carson Beck",
+            "position": "QB",
+            "team": "ARI",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 287,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/carson-beck-19287/",
+            "fp_rank": 291,
+            "fp_pos_rank": 40
         },
         {
             "name": "Cole Payton",
@@ -3569,8 +3557,20 @@
             "sleeper_rank": 647,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/cole-payton-19296/",
-            "fp_rank": 363,
-            "fp_pos_rank": 53
+            "fp_rank": 331,
+            "fp_pos_rank": 47
+        },
+        {
+            "name": "Justin Fields",
+            "position": "QB",
+            "team": "KC",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 465,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/justin-fields-15416/",
+            "fp_rank": 350,
+            "fp_pos_rank": 54
         },
         {
             "name": "Jordan James",
@@ -3581,68 +3581,8 @@
             "sleeper_rank": 222,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/jordan-james-18485/",
-            "fp_rank": 375,
-            "fp_pos_rank": 79
-        },
-        {
-            "name": "Jalen Tolbert",
-            "position": "WR",
-            "team": "MIA",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 617,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/jalen-tolbert-16010/",
-            "fp_rank": 381,
-            "fp_pos_rank": 128
-        },
-        {
-            "name": "Garrett Nussmeier",
-            "position": "QB",
-            "team": "KC",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 515,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/garrett-nussmeier-19283/",
-            "fp_rank": 389,
-            "fp_pos_rank": 56
-        },
-        {
-            "name": "Brashard Smith",
-            "position": "RB",
-            "team": "KC",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 182,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/brashard-smith-18529/",
-            "fp_rank": 403,
-            "fp_pos_rank": 88
-        },
-        {
-            "name": "Isaac Guerendo",
-            "position": "RB",
-            "team": "SF",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 678,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/isaac-guerendo-17947/",
-            "fp_rank": 412,
-            "fp_pos_rank": 91
-        },
-        {
-            "name": "Devin Singletary",
-            "position": "RB",
-            "team": "NYG",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 660,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4040761",
-            "roto_link": "https://www.rotowire.com/football/player/devin-singletary-13449/",
-            "fp_rank": 423,
-            "fp_pos_rank": 94
+            "fp_rank": 384,
+            "fp_pos_rank": 84
         },
         {
             "name": "Najee Harris",
@@ -3653,8 +3593,68 @@
             "sleeper_rank": 170,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/najee-harris-15468/",
-            "fp_rank": 425,
-            "fp_pos_rank": 96
+            "fp_rank": 412,
+            "fp_pos_rank": 89
+        },
+        {
+            "name": "Brashard Smith",
+            "position": "RB",
+            "team": "KC",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 182,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/brashard-smith-18529/",
+            "fp_rank": 422,
+            "fp_pos_rank": 92
+        },
+        {
+            "name": "Devin Singletary",
+            "position": "RB",
+            "team": "NYG",
+            "starter": "no",
+            "age": 29,
+            "sleeper_rank": 660,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4040761",
+            "roto_link": "https://www.rotowire.com/football/player/devin-singletary-13449/",
+            "fp_rank": 429,
+            "fp_pos_rank": 95
+        },
+        {
+            "name": "Isaac Guerendo",
+            "position": "RB",
+            "team": "SF",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 678,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/isaac-guerendo-17947/",
+            "fp_rank": 438,
+            "fp_pos_rank": 99
+        },
+        {
+            "name": "Jalen Tolbert",
+            "position": "WR",
+            "team": "MIA",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 617,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/jalen-tolbert-16010/",
+            "fp_rank": 440,
+            "fp_pos_rank": 142
+        },
+        {
+            "name": "Garrett Nussmeier",
+            "position": "QB",
+            "team": "KC",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 515,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/garrett-nussmeier-19283/",
+            "fp_rank": 442,
+            "fp_pos_rank": 63
         },
         {
             "name": "Darius Cooper",
@@ -3665,8 +3665,8 @@
             "sleeper_rank": 658,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/darius-cooper-18958/",
-            "fp_rank": 459,
-            "fp_pos_rank": 143
+            "fp_rank": 482,
+            "fp_pos_rank": 159
         },
         {
             "name": "Gavin Bartholomew",
@@ -3677,8 +3677,8 @@
             "sleeper_rank": 667,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/gavin-bartholomew-18573/",
-            "fp_rank": 673,
-            "fp_pos_rank": 115
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
         }
     ],
     "Victor Dankens": [
@@ -3691,8 +3691,8 @@
             "sleeper_rank": 7,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/amonra-stbrown-15332/",
-            "fp_rank": 6,
-            "fp_pos_rank": 4
+            "fp_rank": 5,
+            "fp_pos_rank": 3
         },
         {
             "name": "Justin Jefferson",
@@ -3703,8 +3703,8 @@
             "sleeper_rank": 12,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4262921",
             "roto_link": "https://www.rotowire.com/football/player/justin-jefferson-14509/",
-            "fp_rank": 8,
-            "fp_pos_rank": 6
+            "fp_rank": 7,
+            "fp_pos_rank": 5
         },
         {
             "name": "De'Von Achane",
@@ -3715,7 +3715,7 @@
             "sleeper_rank": 8,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/devon-achane-16661/",
-            "fp_rank": 25,
+            "fp_rank": 26,
             "fp_pos_rank": 9
         },
         {
@@ -3739,7 +3739,7 @@
             "sleeper_rank": 11,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/drake-maye-17673/",
-            "fp_rank": 31,
+            "fp_rank": 32,
             "fp_pos_rank": 2
         },
         {
@@ -3751,20 +3751,8 @@
             "sleeper_rank": 33,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/devonta-smith-15406/",
-            "fp_rank": 35,
-            "fp_pos_rank": 18
-        },
-        {
-            "name": "Lamar Jackson",
-            "position": "QB",
-            "team": "BAL",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 11,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3916387",
-            "roto_link": "https://www.rotowire.com/football/player/lamar-jackson-12561/",
-            "fp_rank": 38,
-            "fp_pos_rank": 3
+            "fp_rank": 34,
+            "fp_pos_rank": 17
         },
         {
             "name": "Bhayshul Tuten",
@@ -3775,8 +3763,20 @@
             "sleeper_rank": 44,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/bhayshul-tuten-18524/",
-            "fp_rank": 59,
-            "fp_pos_rank": 14
+            "fp_rank": 42,
+            "fp_pos_rank": 12
+        },
+        {
+            "name": "Lamar Jackson",
+            "position": "QB",
+            "team": "BAL",
+            "starter": "no",
+            "age": 29,
+            "sleeper_rank": 11,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3916387",
+            "roto_link": "https://www.rotowire.com/football/player/lamar-jackson-12561/",
+            "fp_rank": 44,
+            "fp_pos_rank": 5
         },
         {
             "name": "Travis Etienne Jr.",
@@ -3787,8 +3787,8 @@
             "sleeper_rank": 34,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/travis-etiennejr-15385/",
-            "fp_rank": 80,
-            "fp_pos_rank": 19
+            "fp_rank": 85,
+            "fp_pos_rank": 20
         },
         {
             "name": "DK Metcalf",
@@ -3803,6 +3803,18 @@
             "fp_pos_rank": 34
         },
         {
+            "name": "Michael Wilson",
+            "position": "WR",
+            "team": "ARI",
+            "starter": "no",
+            "age": 26,
+            "sleeper_rank": 75,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/michael-wilson-16957/",
+            "fp_rank": 93,
+            "fp_pos_rank": 35
+        },
+        {
             "name": "George Kittle",
             "position": "TE",
             "team": "SF",
@@ -3812,31 +3824,7 @@
             "espn_link": "https://www.espn.com/nfl/player/_/id/3040151",
             "roto_link": "https://www.rotowire.com/football/player/george-kittle-11892/",
             "fp_rank": 97,
-            "fp_pos_rank": 12
-        },
-        {
-            "name": "Michael Wilson",
-            "position": "WR",
-            "team": "ARI",
-            "starter": "no",
-            "age": 26,
-            "sleeper_rank": 75,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/michael-wilson-16957/",
-            "fp_rank": 106,
-            "fp_pos_rank": 41
-        },
-        {
-            "name": "Xavier Worthy",
-            "position": "WR",
-            "team": "KC",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 122,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/xavier-worthy-17687/",
-            "fp_rank": 121,
-            "fp_pos_rank": 48
+            "fp_pos_rank": 11
         },
         {
             "name": "Terrance Ferguson",
@@ -3847,8 +3835,20 @@
             "sleeper_rank": 141,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/terrance-ferguson-18497/",
-            "fp_rank": 144,
-            "fp_pos_rank": 15
+            "fp_rank": 133,
+            "fp_pos_rank": 14
+        },
+        {
+            "name": "Xavier Worthy",
+            "position": "WR",
+            "team": "KC",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 122,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/xavier-worthy-17687/",
+            "fp_rank": 147,
+            "fp_pos_rank": 55
         },
         {
             "name": "Juwan Johnson",
@@ -3859,20 +3859,8 @@
             "sleeper_rank": 103,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3929645",
             "roto_link": "https://www.rotowire.com/football/player/juwan-johnson-14630/",
-            "fp_rank": 189,
-            "fp_pos_rank": 23
-        },
-        {
-            "name": "Kaelon Black",
-            "position": "RB",
-            "team": "SF",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 161,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kaelon-black-19607/",
-            "fp_rank": 219,
-            "fp_pos_rank": 47
+            "fp_rank": 184,
+            "fp_pos_rank": 22
         },
         {
             "name": "Ollie Gordon II",
@@ -3883,8 +3871,20 @@
             "sleeper_rank": 385,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/ollie-gordonii-18450/",
-            "fp_rank": 221,
-            "fp_pos_rank": 49
+            "fp_rank": 190,
+            "fp_pos_rank": 42
+        },
+        {
+            "name": "Kaelon Black",
+            "position": "RB",
+            "team": "SF",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 161,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kaelon-black-19607/",
+            "fp_rank": 195,
+            "fp_pos_rank": 43
         },
         {
             "name": "Oscar Delp",
@@ -3895,32 +3895,8 @@
             "sleeper_rank": 454,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/oscar-delp-18544/",
-            "fp_rank": 227,
-            "fp_pos_rank": 31
-        },
-        {
-            "name": "J.K. Dobbins",
-            "position": "RB",
-            "team": "FA",
-            "starter": "no",
-            "age": 27,
-            "sleeper_rank": 68,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4241985",
-            "roto_link": "https://www.rotowire.com/football/player/jk-dobbins-14418/",
-            "fp_rank": 231,
-            "fp_pos_rank": 53
-        },
-        {
-            "name": "Nicholas Singleton",
-            "position": "RB",
-            "team": "TEN",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 167,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/nicholas-singleton-18518/",
-            "fp_rank": 237,
-            "fp_pos_rank": 55
+            "fp_rank": 221,
+            "fp_pos_rank": 30
         },
         {
             "name": "Chimere Dike",
@@ -3931,20 +3907,32 @@
             "sleeper_rank": 175,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/chimere-dike-18641/",
-            "fp_rank": 246,
-            "fp_pos_rank": 89
+            "fp_rank": 230,
+            "fp_pos_rank": 82
         },
         {
-            "name": "Deshaun Watson",
-            "position": "QB",
-            "team": "CLE",
+            "name": "Nicholas Singleton",
+            "position": "RB",
+            "team": "TEN",
             "starter": "no",
-            "age": 31,
-            "sleeper_rank": 291,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3122840",
-            "roto_link": "https://www.rotowire.com/football/player/deshaun-watson-11712/",
-            "fp_rank": 266,
-            "fp_pos_rank": 35
+            "age": 22,
+            "sleeper_rank": 167,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/nicholas-singleton-18518/",
+            "fp_rank": 239,
+            "fp_pos_rank": 53
+        },
+        {
+            "name": "J.K. Dobbins",
+            "position": "RB",
+            "team": "FA",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 68,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4241985",
+            "roto_link": "https://www.rotowire.com/football/player/jk-dobbins-14418/",
+            "fp_rank": 260,
+            "fp_pos_rank": 57
         },
         {
             "name": "Jacoby Brissett",
@@ -3955,8 +3943,20 @@
             "sleeper_rank": 203,
             "espn_link": "https://www.espn.com/nfl/player/_/id/2578570",
             "roto_link": "https://www.rotowire.com/football/player/jacoby-brissett-10919/",
-            "fp_rank": 276,
+            "fp_rank": 277,
             "fp_pos_rank": 37
+        },
+        {
+            "name": "Deshaun Watson",
+            "position": "QB",
+            "team": "CLE",
+            "starter": "no",
+            "age": 31,
+            "sleeper_rank": 291,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3122840",
+            "roto_link": "https://www.rotowire.com/football/player/deshaun-watson-11712/",
+            "fp_rank": 301,
+            "fp_pos_rank": 41
         },
         {
             "name": "Drew Allar",
@@ -3967,20 +3967,8 @@
             "sleeper_rank": 362,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/drew-allar-19286/",
-            "fp_rank": 298,
-            "fp_pos_rank": 41
-        },
-        {
-            "name": "Corey Kiner",
-            "position": "RB",
-            "team": "NE",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 487,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/corey-kiner-18532/",
-            "fp_rank": 336,
-            "fp_pos_rank": 72
+            "fp_rank": 326,
+            "fp_pos_rank": 44
         },
         {
             "name": "Mack Hollins",
@@ -3991,8 +3979,8 @@
             "sleeper_rank": 697,
             "espn_link": "https://www.espn.com/nfl/player/_/id/2991662",
             "roto_link": "https://www.rotowire.com/football/player/mack-hollins-11861/",
-            "fp_rank": 337,
-            "fp_pos_rank": 118
+            "fp_rank": 346,
+            "fp_pos_rank": 121
         },
         {
             "name": "Justice Hill",
@@ -4003,8 +3991,8 @@
             "sleeper_rank": 220,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4038441",
             "roto_link": "https://www.rotowire.com/football/player/justice-hill-13427/",
-            "fp_rank": 385,
-            "fp_pos_rank": 81
+            "fp_rank": 383,
+            "fp_pos_rank": 83
         },
         {
             "name": "Spencer Rattler",
@@ -4015,8 +4003,20 @@
             "sleeper_rank": 686,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/spencer-rattler-17782/",
-            "fp_rank": 428,
-            "fp_pos_rank": 59
+            "fp_rank": 409,
+            "fp_pos_rank": 58
+        },
+        {
+            "name": "Simi Fehoko",
+            "position": "WR",
+            "team": "ARI",
+            "starter": "yes",
+            "age": 29,
+            "sleeper_rank": 427,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/simi-fehoko-15559/",
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
         }
     ]
 }
