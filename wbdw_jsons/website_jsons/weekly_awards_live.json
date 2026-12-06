@@ -16,8 +16,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 306,
         "receiving_yards": 444,
-        "rushing_yards": 41,
-        "total_yards": 791,
+        "rushing_yards": 46,
+        "total_yards": 796,
         "yet_to_play": [
             "George Pickens"
         ],
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 314,
+        "receiving_yards": 323,
         "rushing_yards": 200,
-        "total_yards": 628,
+        "total_yards": 637,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -90,8 +90,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 75,
-        "rushing_yards": 162,
-        "total_yards": 545,
+        "rushing_yards": 164,
+        "total_yards": 547,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -135,8 +135,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 231,
-        "rushing_yards": 27,
-        "total_yards": 258,
+        "rushing_yards": 36,
+        "total_yards": 267,
         "yet_to_play": [
             "Dak Prescott",
             "Woody Marks",
@@ -168,9 +168,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 23,
-        "receiving_yards": 139,
+        "receiving_yards": 180,
         "rushing_yards": -3,
-        "total_yards": 159,
+        "total_yards": 200,
         "yet_to_play": [
             "Cooper Kupp"
         ],
