@@ -19,6 +19,25 @@
         "in_play": []
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 86,
+        "rushing_yards": 107,
+        "total_yards": 193,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Omarion Hampton",
+            "Carnell Tate",
+            "Devaughn Vele",
+            "Pat Bryant",
+            "Sam LaPorta",
+            "Kyle Monangai",
+            "Tank Dell",
+            "Harold Fannin"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 126,
@@ -37,30 +56,11 @@
         "in_play": []
     },
     {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": 3,
-        "rushing_yards": 107,
-        "total_yards": 110,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Omarion Hampton",
-            "Carnell Tate",
-            "Devaughn Vele",
-            "Pat Bryant",
-            "Sam LaPorta",
-            "Kyle Monangai",
-            "Tank Dell",
-            "Harold Fannin"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Ryan Shannon",
-        "passing_yards": 0,
+        "passing_yards": 6,
         "receiving_yards": 52,
         "rushing_yards": 0,
-        "total_yards": 52,
+        "total_yards": 58,
         "yet_to_play": [
             "Joe Burrow",
             "Dylan Sampson",
@@ -114,9 +114,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 1,
+        "receiving_yards": 7,
         "rushing_yards": 14,
-        "total_yards": 15,
+        "total_yards": 21,
         "yet_to_play": [
             "Justin Herbert",
             "Bijan Robinson",
@@ -127,6 +127,26 @@
             "Ja'Marr Chase",
             "Greg Dulcich",
             "Tyler Allgeier"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 5,
+        "total_yards": 5,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Bucky Irving",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Kalif Raymond",
+            "Mike Gesicki",
+            "Zach Charbonnet",
+            "Chris Rodriguez",
+            "Samaje Perine"
         ],
         "in_play": []
     },
@@ -206,26 +226,6 @@
             "Darren Waller",
             "Chris Godwin",
             "D'Andre Swift"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Bucky Irving",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Kalif Raymond",
-            "Mike Gesicki",
-            "Zach Charbonnet",
-            "Chris Rodriguez",
-            "Samaje Perine"
         ],
         "in_play": []
     }
