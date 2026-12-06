@@ -23,8 +23,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 60,
         "receiving_yards": 126,
-        "rushing_yards": 74,
-        "total_yards": 260,
+        "rushing_yards": 73,
+        "total_yards": 259,
         "yet_to_play": [
             "James Cook",
             "Saquon Barkley",
@@ -41,9 +41,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 107,
+        "receiving_yards": 136,
         "rushing_yards": 121,
-        "total_yards": 228,
+        "total_yards": 257,
         "yet_to_play": [
             "Sam Darnold",
             "Pat Bryant",
@@ -99,11 +99,30 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 78,
+        "rushing_yards": 32,
+        "total_yards": 110,
+        "yet_to_play": [
+            "DJ Moore",
+            "Jordan Mason"
+        ],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey",
+            "Tony Pollard",
+            "Jakobi Meyers",
+            "Isaiah Likely",
+            "Devin Singletary"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 40,
         "receiving_yards": 5,
-        "rushing_yards": 35,
-        "total_yards": 80,
+        "rushing_yards": 39,
+        "total_yards": 84,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -117,25 +136,6 @@
             "Mike Gesicki",
             "Chris Rodriguez",
             "Samaje Perine"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 65,
-        "rushing_yards": 15,
-        "total_yards": 80,
-        "yet_to_play": [
-            "DJ Moore",
-            "Jordan Mason"
-        ],
-        "in_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey",
-            "Tony Pollard",
-            "Jakobi Meyers",
-            "Isaiah Likely",
-            "Devin Singletary"
         ]
     },
     {
@@ -159,11 +159,52 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 22,
+        "receiving_yards": -1,
+        "rushing_yards": 42,
+        "total_yards": 63,
+        "yet_to_play": [
+            "Ollie Gordon",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "DK Metcalf",
+            "Mack Hollins"
+        ],
+        "in_play": [
+            "Spencer Rattler",
+            "Travis Etienne",
+            "Amon-Ra St. Brown",
+            "George Kittle",
+            "Kaelon Black"
+        ]
+    },
+    {
+        "owner": "Chad Hill",
+        "passing_yards": 0,
+        "receiving_yards": 57,
+        "rushing_yards": 0,
+        "total_yards": 57,
+        "yet_to_play": [
+            "Bryce Young",
+            "Ty Johnson",
+            "Cooper Kupp",
+            "T.J. Hockenson",
+            "DeMario Douglas"
+        ],
+        "in_play": [
+            "Alvin Kamara",
+            "Jordyn Tyson",
+            "Luther Burden",
+            "Calvin Ridley"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 0,
         "receiving_yards": 40,
-        "rushing_yards": 5,
-        "total_yards": 45,
+        "rushing_yards": 3,
+        "total_yards": 43,
         "yet_to_play": [
             "C.J. Stroud",
             "Javonte Williams",
@@ -177,26 +218,6 @@
             "Jameson Williams",
             "Chris Godwin",
             "D'Andre Swift"
-        ]
-    },
-    {
-        "owner": "Chad Hill",
-        "passing_yards": 0,
-        "receiving_yards": 37,
-        "rushing_yards": 0,
-        "total_yards": 37,
-        "yet_to_play": [
-            "Bryce Young",
-            "Ty Johnson",
-            "Cooper Kupp",
-            "T.J. Hockenson",
-            "DeMario Douglas"
-        ],
-        "in_play": [
-            "Alvin Kamara",
-            "Jordyn Tyson",
-            "Luther Burden",
-            "Calvin Ridley"
         ]
     },
     {
@@ -218,27 +239,6 @@
             "Quinshon Judkins",
             "Stefon Diggs",
             "Jacory Croskey-Merritt"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": -1,
-        "rushing_yards": -2,
-        "total_yards": -3,
-        "yet_to_play": [
-            "Ollie Gordon",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "DK Metcalf",
-            "Mack Hollins"
-        ],
-        "in_play": [
-            "Spencer Rattler",
-            "Travis Etienne",
-            "Amon-Ra St. Brown",
-            "George Kittle",
-            "Kaelon Black"
         ]
     }
 ]
