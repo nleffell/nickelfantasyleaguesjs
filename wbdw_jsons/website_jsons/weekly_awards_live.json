@@ -30,8 +30,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 362,
-        "rushing_yards": 148,
-        "total_yards": 699,
+        "rushing_yards": 155,
+        "total_yards": 706,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -115,10 +115,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 128,
+        "passing_yards": 124,
         "receiving_yards": 141,
         "rushing_yards": 123,
-        "total_yards": 392,
+        "total_yards": 388,
         "yet_to_play": [
             "Jaylen Warren",
             "CeeDee Lamb",
@@ -151,8 +151,8 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 23,
-        "receiving_yards": 218,
-        "rushing_yards": -3,
+        "receiving_yards": 214,
+        "rushing_yards": 1,
         "total_yards": 238,
         "yet_to_play": [
             "Cooper Kupp"
