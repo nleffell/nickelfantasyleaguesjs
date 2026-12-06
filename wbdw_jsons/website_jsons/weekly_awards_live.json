@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 258,
-        "receiving_yards": 399,
-        "rushing_yards": 108,
-        "total_yards": 765,
+        "receiving_yards": 400,
+        "rushing_yards": 113,
+        "total_yards": 771,
         "yet_to_play": [
             "James Cook"
         ],
@@ -57,9 +57,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 151,
+        "receiving_yards": 154,
         "rushing_yards": 95,
-        "total_yards": 561,
+        "total_yards": 564,
         "yet_to_play": [
             "Corey Kiner",
             "Germie Bernard"
@@ -127,8 +127,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 114,
         "receiving_yards": 131,
-        "rushing_yards": 168,
-        "total_yards": 413,
+        "rushing_yards": 174,
+        "total_yards": 419,
         "yet_to_play": [
             "Justin Jefferson",
             "DK Metcalf",
