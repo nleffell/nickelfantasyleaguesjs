@@ -3,19 +3,19 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 399,
-        "rushing_yards": 104,
-        "total_yards": 761,
+        "rushing_yards": 108,
+        "total_yards": 765,
         "yet_to_play": [
-            "James Cook",
-            "Saquon Barkley",
-            "Jonah Coleman"
+            "James Cook"
         ],
         "in_play": [
             "Jared Goff",
             "Drake London",
             "Rome Odunze",
             "Tucker Kraft",
-            "Chase Brown"
+            "Saquon Barkley",
+            "Chase Brown",
+            "Jonah Coleman"
         ]
     },
     {
@@ -41,52 +41,50 @@
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 313,
-        "rushing_yards": 74,
-        "total_yards": 576,
+        "rushing_yards": 82,
+        "total_yards": 584,
         "yet_to_play": [
-            "Nico Collins",
-            "Jaylen Waddle",
-            "Greg Dulcich",
-            "Tyler Allgeier"
+            "Nico Collins"
         ],
         "in_play": [
             "Bijan Robinson",
-            "Mike Evans",
-            "Ja'Marr Chase"
+            "Jaylen Waddle",
+            "Ja'Marr Chase",
+            "Greg Dulcich",
+            "Tyler Allgeier"
         ]
     },
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 151,
-        "rushing_yards": 96,
-        "total_yards": 562,
+        "rushing_yards": 95,
+        "total_yards": 561,
         "yet_to_play": [
             "Corey Kiner",
-            "Makai Lemon",
-            "Germie Bernard",
-            "Will Shipley"
+            "Germie Bernard"
         ],
         "in_play": [
             "Josh Jacobs",
-            "Malik Nabers",
+            "Makai Lemon",
             "Kyle Pitts",
-            "Josh Cameron"
+            "Josh Cameron",
+            "Will Shipley"
         ]
     },
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 317,
+        "receiving_yards": 341,
         "rushing_yards": 211,
-        "total_yards": 528,
+        "total_yards": 552,
         "yet_to_play": [
             "Sam Darnold",
-            "Pat Bryant",
             "Tank Dell"
         ],
         "in_play": [
             "Devaughn Vele",
+            "Pat Bryant",
             "Sam LaPorta",
             "Kyle Monangai",
             "Harold Fannin"
@@ -105,7 +103,6 @@
             "Zach Charbonnet"
         ],
         "in_play": [
-            "Brock Purdy",
             "Kalif Raymond",
             "Mike Gesicki",
             "Chris Rodriguez",
@@ -123,31 +120,26 @@
             "Jordan Mason"
         ],
         "in_play": [
-            "Christian McCaffrey",
-            "Jakobi Meyers",
-            "Isaiah Likely",
-            "Devin Singletary"
+            "Jakobi Meyers"
         ]
     },
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
         "receiving_yards": 131,
-        "rushing_yards": 153,
-        "total_yards": 398,
+        "rushing_yards": 168,
+        "total_yards": 413,
         "yet_to_play": [
-            "Ollie Gordon",
-            "DeVonta Smith",
             "Justin Jefferson",
             "DK Metcalf",
             "Mack Hollins"
         ],
         "in_play": [
             "Spencer Rattler",
+            "Ollie Gordon",
             "Travis Etienne",
-            "Amon-Ra St. Brown",
-            "George Kittle",
-            "Kaelon Black"
+            "DeVonta Smith",
+            "Amon-Ra St. Brown"
         ]
     },
     {
@@ -181,12 +173,12 @@
             "Jaylen Warren",
             "CeeDee Lamb",
             "Khalil Shakir",
-            "Evan Engram",
             "David Montgomery",
             "Rico Dowdle"
         ],
         "in_play": [
-            "Quinshon Judkins"
+            "Quinshon Judkins",
+            "Evan Engram"
         ]
     },
     {
@@ -200,12 +192,12 @@
             "Rhamondre Stevenson",
             "Hunter Henry",
             "Woody Marks",
-            "Rashid Shaheed",
-            "Trey McBride"
+            "Rashid Shaheed"
         ],
         "in_play": [
             "Denzel Boston",
-            "KC Concepcion"
+            "KC Concepcion",
+            "Trey McBride"
         ]
     },
     {
