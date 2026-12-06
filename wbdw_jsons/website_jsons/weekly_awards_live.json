@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 400,
-        "rushing_yards": 124,
-        "total_yards": 782,
+        "rushing_yards": 134,
+        "total_yards": 792,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -73,9 +73,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
-        "receiving_yards": 62,
-        "rushing_yards": 149,
-        "total_yards": 519,
+        "receiving_yards": 65,
+        "rushing_yards": 158,
+        "total_yards": 531,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -86,23 +86,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 251,
-        "rushing_yards": 225,
-        "total_yards": 476,
-        "yet_to_play": [],
-        "in_play": [
-            "DJ Moore",
-            "Jordan Mason"
-        ]
-    },
-    {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 161,
+        "receiving_yards": 232,
         "rushing_yards": 182,
-        "total_yards": 457,
+        "total_yards": 528,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -111,6 +99,18 @@
             "DeVonta Smith",
             "Justin Jefferson",
             "Mack Hollins"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 251,
+        "rushing_yards": 229,
+        "total_yards": 480,
+        "yet_to_play": [],
+        "in_play": [
+            "DJ Moore",
+            "Jordan Mason"
         ]
     },
     {
@@ -151,9 +151,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 183,
-        "rushing_yards": 18,
-        "total_yards": 201,
+        "receiving_yards": 192,
+        "rushing_yards": 23,
+        "total_yards": 215,
         "yet_to_play": [
             "Dak Prescott",
             "Woody Marks",
@@ -168,9 +168,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 6,
-        "receiving_yards": 138,
+        "receiving_yards": 139,
         "rushing_yards": -3,
-        "total_yards": 141,
+        "total_yards": 142,
         "yet_to_play": [
             "Cooper Kupp"
         ],
