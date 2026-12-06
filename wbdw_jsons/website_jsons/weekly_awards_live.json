@@ -41,9 +41,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 122,
+        "receiving_yards": 144,
         "rushing_yards": 76,
-        "total_yards": 513,
+        "total_yards": 535,
         "yet_to_play": [
             "Corey Kiner",
             "Makai Lemon",
@@ -61,9 +61,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 275,
-        "rushing_yards": 170,
-        "total_yards": 445,
+        "receiving_yards": 296,
+        "rushing_yards": 173,
+        "total_yards": 469,
         "yet_to_play": [
             "Sam Darnold",
             "Pat Bryant",
@@ -82,8 +82,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 146,
         "receiving_yards": 206,
-        "rushing_yards": 44,
-        "total_yards": 396,
+        "rushing_yards": 46,
+        "total_yards": 398,
         "yet_to_play": [
             "Nico Collins",
             "Jaylen Waddle",
@@ -102,8 +102,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 189,
-        "rushing_yards": 161,
-        "total_yards": 350,
+        "rushing_yards": 178,
+        "total_yards": 367,
         "yet_to_play": [
             "DJ Moore",
             "Jordan Mason"
@@ -121,8 +121,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 175,
         "receiving_yards": 55,
-        "rushing_yards": 92,
-        "total_yards": 322,
+        "rushing_yards": 99,
+        "total_yards": 329,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -142,8 +142,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 106,
         "receiving_yards": 54,
-        "rushing_yards": 121,
-        "total_yards": 281,
+        "rushing_yards": 145,
+        "total_yards": 305,
         "yet_to_play": [
             "Ollie Gordon",
             "DeVonta Smith",
