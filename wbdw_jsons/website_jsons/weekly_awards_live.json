@@ -29,9 +29,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 354,
-        "rushing_yards": 130,
-        "total_yards": 673,
+        "receiving_yards": 362,
+        "rushing_yards": 136,
+        "total_yards": 687,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -60,9 +60,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 414,
+        "receiving_yards": 417,
         "rushing_yards": 211,
-        "total_yards": 625,
+        "total_yards": 628,
         "yet_to_play": [
             "Sam Darnold",
             "Tank Dell"
@@ -89,9 +89,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
-        "receiving_yards": 65,
-        "rushing_yards": 159,
-        "total_yards": 532,
+        "receiving_yards": 75,
+        "rushing_yards": 162,
+        "total_yards": 545,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -115,10 +115,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 95,
-        "receiving_yards": 122,
+        "passing_yards": 101,
+        "receiving_yards": 128,
         "rushing_yards": 123,
-        "total_yards": 340,
+        "total_yards": 352,
         "yet_to_play": [
             "Jaylen Warren",
             "CeeDee Lamb",
@@ -134,9 +134,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 217,
+        "receiving_yards": 231,
         "rushing_yards": 27,
-        "total_yards": 244,
+        "total_yards": 258,
         "yet_to_play": [
             "Dak Prescott",
             "Woody Marks",
