@@ -1,10 +1,29 @@
 [
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 241,
+        "receiving_yards": 314,
+        "rushing_yards": 97,
+        "total_yards": 652,
+        "yet_to_play": [
+            "James Cook",
+            "Saquon Barkley",
+            "Jonah Coleman"
+        ],
+        "in_play": [
+            "Jared Goff",
+            "Drake London",
+            "Rome Odunze",
+            "Tucker Kraft",
+            "Chase Brown"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
-        "passing_yards": 259,
+        "passing_yards": 265,
         "receiving_yards": 318,
         "rushing_yards": 26,
-        "total_yards": 603,
+        "total_yards": 609,
         "yet_to_play": [
             "Chuba Hubbard",
             "Dalton Kincaid",
@@ -17,25 +36,6 @@
             "Matthew Golden",
             "Chris Olave",
             "Ladd McConkey"
-        ]
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 190,
-        "receiving_yards": 295,
-        "rushing_yards": 83,
-        "total_yards": 568,
-        "yet_to_play": [
-            "James Cook",
-            "Saquon Barkley",
-            "Jonah Coleman"
-        ],
-        "in_play": [
-            "Jared Goff",
-            "Drake London",
-            "Rome Odunze",
-            "Tucker Kraft",
-            "Chase Brown"
         ]
     },
     {
@@ -61,9 +61,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 296,
-        "rushing_yards": 173,
-        "total_yards": 469,
+        "receiving_yards": 304,
+        "rushing_yards": 179,
+        "total_yards": 483,
         "yet_to_play": [
             "Sam Darnold",
             "Pat Bryant",
@@ -101,9 +101,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 189,
-        "rushing_yards": 178,
-        "total_yards": 367,
+        "receiving_yards": 204,
+        "rushing_yards": 181,
+        "total_yards": 385,
         "yet_to_play": [
             "DJ Moore",
             "Jordan Mason"
@@ -119,10 +119,10 @@
     },
     {
         "owner": "Brad Lowe",
-        "passing_yards": 175,
+        "passing_yards": 202,
         "receiving_yards": 55,
-        "rushing_yards": 99,
-        "total_yards": 329,
+        "rushing_yards": 102,
+        "total_yards": 359,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -140,10 +140,10 @@
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 106,
-        "receiving_yards": 54,
+        "passing_yards": 114,
+        "receiving_yards": 77,
         "rushing_yards": 145,
-        "total_yards": 305,
+        "total_yards": 336,
         "yet_to_play": [
             "Ollie Gordon",
             "DeVonta Smith",
@@ -162,9 +162,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 0,
-        "receiving_yards": 125,
+        "receiving_yards": 153,
         "rushing_yards": 47,
-        "total_yards": 172,
+        "total_yards": 200,
         "yet_to_play": [
             "C.J. Stroud",
             "Javonte Williams",
