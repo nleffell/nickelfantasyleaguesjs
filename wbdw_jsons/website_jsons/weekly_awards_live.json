@@ -1,10 +1,10 @@
 [
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 243,
+        "passing_yards": 258,
         "receiving_yards": 332,
         "rushing_yards": 96,
-        "total_yards": 671,
+        "total_yards": 686,
         "yet_to_play": [
             "James Cook",
             "Saquon Barkley",
@@ -42,8 +42,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 147,
-        "rushing_yards": 87,
-        "total_yards": 549,
+        "rushing_yards": 86,
+        "total_yards": 548,
         "yet_to_play": [
             "Corey Kiner",
             "Makai Lemon",
@@ -82,8 +82,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 304,
-        "rushing_yards": 193,
-        "total_yards": 497,
+        "rushing_yards": 199,
+        "total_yards": 503,
         "yet_to_play": [
             "Sam Darnold",
             "Pat Bryant",
@@ -99,30 +99,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 211,
-        "rushing_yards": 197,
-        "total_yards": 408,
-        "yet_to_play": [
-            "DJ Moore",
-            "Jordan Mason"
-        ],
-        "in_play": [
-            "Jayden Daniels",
-            "Christian McCaffrey",
-            "Tony Pollard",
-            "Jakobi Meyers",
-            "Isaiah Likely",
-            "Devin Singletary"
-        ]
-    },
-    {
         "owner": "Brad Lowe",
-        "passing_yards": 216,
-        "receiving_yards": 55,
+        "passing_yards": 276,
+        "receiving_yards": 58,
         "rushing_yards": 102,
-        "total_yards": 373,
+        "total_yards": 436,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -139,11 +120,30 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 215,
+        "rushing_yards": 202,
+        "total_yards": 417,
+        "yet_to_play": [
+            "DJ Moore",
+            "Jordan Mason"
+        ],
+        "in_play": [
+            "Jayden Daniels",
+            "Christian McCaffrey",
+            "Tony Pollard",
+            "Jakobi Meyers",
+            "Isaiah Likely",
+            "Devin Singletary"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 77,
+        "receiving_yards": 133,
         "rushing_yards": 145,
-        "total_yards": 336,
+        "total_yards": 392,
         "yet_to_play": [
             "Ollie Gordon",
             "DeVonta Smith",
@@ -224,9 +224,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 0,
-        "receiving_yards": 108,
+        "receiving_yards": 114,
         "rushing_yards": -3,
-        "total_yards": 105,
+        "total_yards": 111,
         "yet_to_play": [
             "Bryce Young",
             "Ty Johnson",
