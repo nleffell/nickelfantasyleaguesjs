@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 408,
-        "rushing_yards": 244,
-        "total_yards": 910,
+        "rushing_yards": 246,
+        "total_yards": 912,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -30,8 +30,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 362,
-        "rushing_yards": 136,
-        "total_yards": 687,
+        "rushing_yards": 139,
+        "total_yards": 690,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 341,
+        "receiving_yards": 347,
         "rushing_yards": 200,
-        "total_yards": 655,
+        "total_yards": 661,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -74,9 +74,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 154,
+        "receiving_yards": 160,
         "rushing_yards": 102,
-        "total_yards": 571,
+        "total_yards": 577,
         "yet_to_play": [
             "Germie Bernard"
         ],
@@ -89,9 +89,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
-        "receiving_yards": 75,
+        "receiving_yards": 79,
         "rushing_yards": 164,
-        "total_yards": 547,
+        "total_yards": 551,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -115,10 +115,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 108,
-        "receiving_yards": 135,
+        "passing_yards": 128,
+        "receiving_yards": 141,
         "rushing_yards": 123,
-        "total_yards": 366,
+        "total_yards": 392,
         "yet_to_play": [
             "Jaylen Warren",
             "CeeDee Lamb",
@@ -149,6 +149,22 @@
         ]
     },
     {
+        "owner": "Chad Hill",
+        "passing_yards": 23,
+        "receiving_yards": 218,
+        "rushing_yards": -3,
+        "total_yards": 238,
+        "yet_to_play": [
+            "Cooper Kupp"
+        ],
+        "in_play": [
+            "Bryce Young",
+            "Ty Johnson",
+            "T.J. Hockenson",
+            "DeMario Douglas"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 0,
         "receiving_yards": 170,
@@ -163,22 +179,6 @@
         "in_play": [
             "Tetairoa McMillan",
             "Darren Waller"
-        ]
-    },
-    {
-        "owner": "Chad Hill",
-        "passing_yards": 23,
-        "receiving_yards": 203,
-        "rushing_yards": -3,
-        "total_yards": 223,
-        "yet_to_play": [
-            "Cooper Kupp"
-        ],
-        "in_play": [
-            "Bryce Young",
-            "Ty Johnson",
-            "T.J. Hockenson",
-            "DeMario Douglas"
         ]
     }
 ]
