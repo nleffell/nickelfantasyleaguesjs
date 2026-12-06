@@ -2,9 +2,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 9,
-        "rushing_yards": 32,
-        "total_yards": 356,
+        "receiving_yards": 13,
+        "rushing_yards": 36,
+        "total_yards": 364,
         "yet_to_play": [
             "Corey Kiner",
             "Makai Lemon",
@@ -17,6 +17,26 @@
             "Emeka Egbuka",
             "Kyle Pitts",
             "Josh Cameron"
+        ]
+    },
+    {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 149,
+        "rushing_yards": 140,
+        "total_yards": 289,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Pat Bryant",
+            "Tank Dell"
+        ],
+        "in_play": [
+            "Omarion Hampton",
+            "Carnell Tate",
+            "Devaughn Vele",
+            "Sam LaPorta",
+            "Kyle Monangai",
+            "Harold Fannin"
         ]
     },
     {
@@ -39,31 +59,11 @@
         ]
     },
     {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": 136,
-        "rushing_yards": 129,
-        "total_yards": 265,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Pat Bryant",
-            "Tank Dell"
-        ],
-        "in_play": [
-            "Omarion Hampton",
-            "Carnell Tate",
-            "Devaughn Vele",
-            "Sam LaPorta",
-            "Kyle Monangai",
-            "Harold Fannin"
-        ]
-    },
-    {
         "owner": "Ryan Shannon",
         "passing_yards": 52,
-        "receiving_yards": 107,
+        "receiving_yards": 124,
         "rushing_yards": 17,
-        "total_yards": 176,
+        "total_yards": 193,
         "yet_to_play": [
             "Chuba Hubbard",
             "Dalton Kincaid",
@@ -80,10 +80,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 34,
+        "passing_yards": 51,
         "receiving_yards": 59,
-        "rushing_yards": 36,
-        "total_yards": 129,
+        "rushing_yards": 33,
+        "total_yards": 143,
         "yet_to_play": [
             "Nico Collins",
             "Jaylen Waddle",
@@ -101,9 +101,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 78,
-        "rushing_yards": 33,
-        "total_yards": 111,
+        "receiving_yards": 80,
+        "rushing_yards": 32,
+        "total_yards": 112,
         "yet_to_play": [
             "DJ Moore",
             "Jordan Mason"
@@ -115,6 +115,27 @@
             "Jakobi Meyers",
             "Isaiah Likely",
             "Devin Singletary"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 42,
+        "receiving_yards": 5,
+        "rushing_yards": 39,
+        "total_yards": 86,
+        "yet_to_play": [
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Zach Charbonnet"
+        ],
+        "in_play": [
+            "Brock Purdy",
+            "Bucky Irving",
+            "Kalif Raymond",
+            "Mike Gesicki",
+            "Chris Rodriguez",
+            "Samaje Perine"
         ]
     },
     {
@@ -135,27 +156,6 @@
             "Denzel Boston",
             "Elic Ayomanor",
             "KC Concepcion"
-        ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 40,
-        "receiving_yards": 5,
-        "rushing_yards": 39,
-        "total_yards": 84,
-        "yet_to_play": [
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Zach Charbonnet"
-        ],
-        "in_play": [
-            "Brock Purdy",
-            "Bucky Irving",
-            "Kalif Raymond",
-            "Mike Gesicki",
-            "Chris Rodriguez",
-            "Samaje Perine"
         ]
     },
     {
@@ -224,8 +224,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 5,
-        "rushing_yards": 6,
-        "total_yards": 11,
+        "rushing_yards": 7,
+        "total_yards": 12,
         "yet_to_play": [
             "Josh Allen",
             "Jaylen Warren",
