@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 258,
-        "receiving_yards": 400,
-        "rushing_yards": 134,
-        "total_yards": 792,
+        "receiving_yards": 408,
+        "rushing_yards": 152,
+        "total_yards": 818,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -29,9 +29,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 338,
+        "receiving_yards": 354,
         "rushing_yards": 94,
-        "total_yards": 621,
+        "total_yards": 637,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -45,8 +45,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 154,
-        "rushing_yards": 95,
-        "total_yards": 564,
+        "rushing_yards": 96,
+        "total_yards": 565,
         "yet_to_play": [
             "Germie Bernard"
         ],
@@ -74,8 +74,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 65,
-        "rushing_yards": 158,
-        "total_yards": 531,
+        "rushing_yards": 157,
+        "total_yards": 530,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -88,9 +88,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 232,
+        "receiving_yards": 233,
         "rushing_yards": 182,
-        "total_yards": 528,
+        "total_yards": 529,
         "yet_to_play": [
             "DK Metcalf"
         ],
