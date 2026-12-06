@@ -133,10 +133,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 86,
+        "passing_yards": 124,
         "receiving_yards": 240,
         "rushing_yards": 3,
-        "total_yards": 329,
+        "total_yards": 367,
         "yet_to_play": [
             "Cooper Kupp"
         ],
@@ -150,9 +150,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 246,
+        "receiving_yards": 274,
         "rushing_yards": 40,
-        "total_yards": 286,
+        "total_yards": 314,
         "yet_to_play": [
             "Dak Prescott",
             "Woody Marks",
@@ -167,9 +167,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 0,
-        "receiving_yards": 187,
+        "receiving_yards": 202,
         "rushing_yards": 65,
-        "total_yards": 252,
+        "total_yards": 267,
         "yet_to_play": [
             "C.J. Stroud",
             "Javonte Williams",
