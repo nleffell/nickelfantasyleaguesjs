@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 408,
-        "rushing_yards": 283,
-        "total_yards": 949,
+        "rushing_yards": 315,
+        "total_yards": 981,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 389,
+        "receiving_yards": 398,
         "rushing_yards": 200,
-        "total_yards": 703,
+        "total_yards": 712,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -75,8 +75,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 172,
-        "rushing_yards": 120,
-        "total_yards": 607,
+        "rushing_yards": 134,
+        "total_yards": 621,
         "yet_to_play": [
             "Germie Bernard"
         ],
@@ -115,10 +115,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 124,
+        "passing_yards": 144,
         "receiving_yards": 141,
         "rushing_yards": 133,
-        "total_yards": 398,
+        "total_yards": 418,
         "yet_to_play": [
             "Jaylen Warren",
             "CeeDee Lamb",
