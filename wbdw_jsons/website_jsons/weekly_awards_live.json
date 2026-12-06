@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 408,
-        "rushing_yards": 250,
-        "total_yards": 916,
+        "rushing_yards": 261,
+        "total_yards": 927,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 347,
+        "receiving_yards": 358,
         "rushing_yards": 200,
-        "total_yards": 661,
+        "total_yards": 672,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -60,9 +60,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 418,
+        "receiving_yards": 432,
         "rushing_yards": 211,
-        "total_yards": 629,
+        "total_yards": 643,
         "yet_to_play": [
             "Sam Darnold",
             "Tank Dell"
@@ -74,9 +74,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 160,
+        "receiving_yards": 172,
         "rushing_yards": 102,
-        "total_yards": 577,
+        "total_yards": 589,
         "yet_to_play": [
             "Germie Bernard"
         ],
