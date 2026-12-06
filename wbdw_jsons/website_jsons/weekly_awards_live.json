@@ -1,5 +1,24 @@
 [
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 258,
+        "receiving_yards": 399,
+        "rushing_yards": 104,
+        "total_yards": 761,
+        "yet_to_play": [
+            "James Cook",
+            "Saquon Barkley",
+            "Jonah Coleman"
+        ],
+        "in_play": [
+            "Jared Goff",
+            "Drake London",
+            "Rome Odunze",
+            "Tucker Kraft",
+            "Chase Brown"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 306,
         "receiving_yards": 418,
@@ -19,30 +38,29 @@
         ]
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 258,
-        "receiving_yards": 353,
-        "rushing_yards": 96,
-        "total_yards": 707,
+        "owner": "Nick Janowicz",
+        "passing_yards": 189,
+        "receiving_yards": 313,
+        "rushing_yards": 74,
+        "total_yards": 576,
         "yet_to_play": [
-            "James Cook",
-            "Saquon Barkley",
-            "Jonah Coleman"
+            "Nico Collins",
+            "Jaylen Waddle",
+            "Greg Dulcich",
+            "Tyler Allgeier"
         ],
         "in_play": [
-            "Jared Goff",
-            "Drake London",
-            "Rome Odunze",
-            "Tucker Kraft",
-            "Chase Brown"
+            "Bijan Robinson",
+            "Mike Evans",
+            "Ja'Marr Chase"
         ]
     },
     {
         "owner": "Nick Leffell",
         "passing_yards": 315,
-        "receiving_yards": 152,
+        "receiving_yards": 151,
         "rushing_yards": 96,
-        "total_yards": 563,
+        "total_yards": 562,
         "yet_to_play": [
             "Corey Kiner",
             "Makai Lemon",
@@ -54,24 +72,6 @@
             "Malik Nabers",
             "Kyle Pitts",
             "Josh Cameron"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 189,
-        "receiving_yards": 313,
-        "rushing_yards": 46,
-        "total_yards": 548,
-        "yet_to_play": [
-            "Nico Collins",
-            "Jaylen Waddle",
-            "Greg Dulcich",
-            "Tyler Allgeier"
-        ],
-        "in_play": [
-            "Bijan Robinson",
-            "Mike Evans",
-            "Ja'Marr Chase"
         ]
     },
     {
@@ -94,10 +94,10 @@
     },
     {
         "owner": "Brad Lowe",
-        "passing_yards": 291,
+        "passing_yards": 308,
         "receiving_yards": 58,
-        "rushing_yards": 131,
-        "total_yards": 480,
+        "rushing_yards": 129,
+        "total_yards": 495,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -154,8 +154,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 0,
         "receiving_yards": 153,
-        "rushing_yards": 66,
-        "total_yards": 219,
+        "rushing_yards": 65,
+        "total_yards": 218,
         "yet_to_play": [
             "C.J. Stroud",
             "Javonte Williams",
@@ -168,6 +168,25 @@
             "Jahmyr Gibbs",
             "Jameson Williams",
             "D'Andre Swift"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 0,
+        "receiving_yards": 61,
+        "rushing_yards": 102,
+        "total_yards": 163,
+        "yet_to_play": [
+            "Josh Allen",
+            "Jaylen Warren",
+            "CeeDee Lamb",
+            "Khalil Shakir",
+            "Evan Engram",
+            "David Montgomery",
+            "Rico Dowdle"
+        ],
+        "in_play": [
+            "Quinshon Judkins"
         ]
     },
     {
@@ -187,25 +206,6 @@
         "in_play": [
             "Denzel Boston",
             "KC Concepcion"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 0,
-        "receiving_yards": 61,
-        "rushing_yards": 96,
-        "total_yards": 157,
-        "yet_to_play": [
-            "Josh Allen",
-            "Jaylen Warren",
-            "CeeDee Lamb",
-            "Khalil Shakir",
-            "Evan Engram",
-            "David Montgomery",
-            "Rico Dowdle"
-        ],
-        "in_play": [
-            "Quinshon Judkins"
         ]
     },
     {
