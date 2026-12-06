@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 400,
-        "rushing_yards": 121,
-        "total_yards": 779,
+        "rushing_yards": 124,
+        "total_yards": 782,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -29,9 +29,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 337,
+        "receiving_yards": 338,
         "rushing_yards": 94,
-        "total_yards": 620,
+        "total_yards": 621,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -100,9 +100,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 146,
-        "rushing_yards": 176,
-        "total_yards": 436,
+        "receiving_yards": 161,
+        "rushing_yards": 182,
+        "total_yards": 457,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -111,6 +111,24 @@
             "DeVonta Smith",
             "Justin Jefferson",
             "Mack Hollins"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 69,
+        "receiving_yards": 122,
+        "rushing_yards": 102,
+        "total_yards": 293,
+        "yet_to_play": [
+            "Jaylen Warren",
+            "CeeDee Lamb",
+            "David Montgomery",
+            "Rico Dowdle"
+        ],
+        "in_play": [
+            "Josh Allen",
+            "Khalil Shakir",
+            "Evan Engram"
         ]
     },
     {
@@ -131,29 +149,11 @@
         ]
     },
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 8,
-        "receiving_yards": 61,
-        "rushing_yards": 102,
-        "total_yards": 171,
-        "yet_to_play": [
-            "Jaylen Warren",
-            "CeeDee Lamb",
-            "David Montgomery",
-            "Rico Dowdle"
-        ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir",
-            "Evan Engram"
-        ]
-    },
-    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 154,
-        "rushing_yards": 9,
-        "total_yards": 163,
+        "receiving_yards": 183,
+        "rushing_yards": 18,
+        "total_yards": 201,
         "yet_to_play": [
             "Dak Prescott",
             "Woody Marks",
@@ -167,10 +167,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 10,
-        "receiving_yards": 126,
+        "passing_yards": 6,
+        "receiving_yards": 138,
         "rushing_yards": -3,
-        "total_yards": 133,
+        "total_yards": 141,
         "yet_to_play": [
             "Cooper Kupp"
         ],
