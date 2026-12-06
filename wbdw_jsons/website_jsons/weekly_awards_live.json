@@ -30,8 +30,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 362,
-        "rushing_yards": 155,
-        "total_yards": 706,
+        "rushing_yards": 165,
+        "total_yards": 716,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 358,
+        "receiving_yards": 365,
         "rushing_yards": 200,
-        "total_yards": 672,
+        "total_yards": 679,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -134,9 +134,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 72,
-        "receiving_yards": 214,
+        "receiving_yards": 219,
         "rushing_yards": 1,
-        "total_yards": 287,
+        "total_yards": 292,
         "yet_to_play": [
             "Cooper Kupp"
         ],
