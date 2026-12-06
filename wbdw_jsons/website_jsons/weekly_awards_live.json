@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 408,
-        "rushing_yards": 200,
-        "total_yards": 866,
+        "rushing_yards": 219,
+        "total_yards": 885,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -60,9 +60,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 365,
+        "receiving_yards": 385,
         "rushing_yards": 211,
-        "total_yards": 576,
+        "total_yards": 596,
         "yet_to_play": [
             "Sam Darnold",
             "Tank Dell"
@@ -105,8 +105,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 251,
-        "rushing_yards": 235,
-        "total_yards": 486,
+        "rushing_yards": 236,
+        "total_yards": 487,
         "yet_to_play": [],
         "in_play": [
             "DJ Moore",
@@ -132,6 +132,23 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 217,
+        "rushing_yards": 27,
+        "total_yards": 244,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Woody Marks",
+            "Rashid Shaheed"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Hunter Henry",
+            "Trey McBride"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 0,
         "receiving_yards": 153,
@@ -146,23 +163,6 @@
         "in_play": [
             "Tetairoa McMillan",
             "Darren Waller"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 192,
-        "rushing_yards": 23,
-        "total_yards": 215,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Woody Marks",
-            "Rashid Shaheed"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry",
-            "Trey McBride"
         ]
     },
     {
