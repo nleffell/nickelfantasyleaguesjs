@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 400,
-        "rushing_yards": 114,
-        "total_yards": 772,
+        "rushing_yards": 117,
+        "total_yards": 775,
         "yet_to_play": [
             "James Cook"
         ],
@@ -33,9 +33,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 318,
-        "rushing_yards": 90,
-        "total_yards": 597,
+        "receiving_yards": 333,
+        "rushing_yards": 89,
+        "total_yards": 611,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -80,8 +80,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 58,
-        "rushing_yards": 129,
-        "total_yards": 495,
+        "rushing_yards": 147,
+        "total_yards": 513,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -108,9 +108,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 133,
+        "receiving_yards": 147,
         "rushing_yards": 176,
-        "total_yards": 423,
+        "total_yards": 437,
         "yet_to_play": [
             "Justin Jefferson",
             "DK Metcalf",
@@ -160,8 +160,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 154,
-        "rushing_yards": 5,
-        "total_yards": 159,
+        "rushing_yards": 8,
+        "total_yards": 162,
         "yet_to_play": [
             "Dak Prescott",
             "Rhamondre Stevenson",
@@ -178,9 +178,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 0,
-        "receiving_yards": 114,
+        "receiving_yards": 126,
         "rushing_yards": -3,
-        "total_yards": 111,
+        "total_yards": 123,
         "yet_to_play": [
             "Bryce Young",
             "Ty Johnson",
