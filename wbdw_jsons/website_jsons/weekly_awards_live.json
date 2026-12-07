@@ -58,8 +58,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 172,
-        "rushing_yards": 142,
-        "total_yards": 629,
+        "rushing_yards": 138,
+        "total_yards": 625,
         "yet_to_play": [],
         "in_play": [
             "Germie Bernard"
@@ -88,9 +88,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 159,
+        "receiving_yards": 162,
         "rushing_yards": 176,
-        "total_yards": 552,
+        "total_yards": 555,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
