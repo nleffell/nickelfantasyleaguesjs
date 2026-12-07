@@ -22,9 +22,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 473,
+        "receiving_yards": 494,
         "rushing_yards": 200,
-        "total_yards": 787,
+        "total_yards": 808,
         "yet_to_play": [],
         "in_play": [
             "DK Metcalf"
@@ -80,8 +80,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 217,
         "receiving_yards": 174,
-        "rushing_yards": 178,
-        "total_yards": 569,
+        "rushing_yards": 182,
+        "total_yards": 573,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
