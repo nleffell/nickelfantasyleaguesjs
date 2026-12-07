@@ -55,6 +55,21 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 217,
+        "receiving_yards": 193,
+        "rushing_yards": 218,
+        "total_yards": 628,
+        "yet_to_play": [
+            "CeeDee Lamb"
+        ],
+        "in_play": [
+            "Jaylen Warren",
+            "David Montgomery",
+            "Rico Dowdle"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 315,
         "receiving_yards": 172,
@@ -63,21 +78,6 @@
         "yet_to_play": [],
         "in_play": [
             "Germie Bernard"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 217,
-        "receiving_yards": 193,
-        "rushing_yards": 214,
-        "total_yards": 624,
-        "yet_to_play": [
-            "CeeDee Lamb"
-        ],
-        "in_play": [
-            "Jaylen Warren",
-            "David Montgomery",
-            "Rico Dowdle"
         ]
     },
     {
@@ -93,10 +93,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 217,
+        "passing_yards": 223,
         "receiving_yards": 278,
         "rushing_yards": 68,
-        "total_yards": 563,
+        "total_yards": 569,
         "yet_to_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
@@ -129,9 +129,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 283,
-        "rushing_yards": 135,
-        "total_yards": 418,
+        "receiving_yards": 289,
+        "rushing_yards": 141,
+        "total_yards": 430,
         "yet_to_play": [
             "Dak Prescott",
             "Rashid Shaheed"
