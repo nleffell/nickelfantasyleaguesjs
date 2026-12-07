@@ -57,9 +57,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 193,
-        "rushing_yards": 218,
-        "total_yards": 628,
+        "receiving_yards": 197,
+        "rushing_yards": 234,
+        "total_yards": 648,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -93,10 +93,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 238,
+        "passing_yards": 234,
         "receiving_yards": 278,
         "rushing_yards": 68,
-        "total_yards": 584,
+        "total_yards": 580,
         "yet_to_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
