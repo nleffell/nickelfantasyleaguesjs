@@ -79,9 +79,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 174,
-        "rushing_yards": 185,
-        "total_yards": 576,
+        "receiving_yards": 187,
+        "rushing_yards": 187,
+        "total_yards": 591,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -92,20 +92,11 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 278,
-        "rushing_yards": 280,
-        "total_yards": 558,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 196,
+        "passing_yards": 217,
         "receiving_yards": 278,
         "rushing_yards": 68,
-        "total_yards": 542,
+        "total_yards": 563,
         "yet_to_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
@@ -114,6 +105,15 @@
         "in_play": [
             "C.J. Stroud"
         ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 278,
+        "rushing_yards": 280,
+        "total_yards": 558,
+        "yet_to_play": [],
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
