@@ -44,9 +44,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 447,
+        "receiving_yards": 451,
         "rushing_yards": 211,
-        "total_yards": 658,
+        "total_yards": 662,
         "yet_to_play": [
             "Sam Darnold"
         ],
@@ -101,6 +101,21 @@
         "in_play": []
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 196,
+        "receiving_yards": 278,
+        "rushing_yards": 68,
+        "total_yards": 542,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jaxon Smith-Njigba",
+            "AJ Barner"
+        ],
+        "in_play": [
+            "C.J. Stroud"
+        ]
+    },
+    {
         "owner": "Chad Hill",
         "passing_yards": 255,
         "receiving_yards": 269,
@@ -110,21 +125,6 @@
             "Cooper Kupp"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 152,
-        "receiving_yards": 278,
-        "rushing_yards": 68,
-        "total_yards": 498,
-        "yet_to_play": [
-            "Javonte Williams",
-            "Jaxon Smith-Njigba",
-            "AJ Barner"
-        ],
-        "in_play": [
-            "C.J. Stroud"
-        ]
     },
     {
         "owner": "Jon Knicely",
