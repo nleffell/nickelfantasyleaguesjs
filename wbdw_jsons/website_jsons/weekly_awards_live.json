@@ -77,20 +77,11 @@
         "in_play": []
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 278,
-        "rushing_yards": 280,
-        "total_yards": 558,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 162,
+        "receiving_yards": 165,
         "rushing_yards": 176,
-        "total_yards": 555,
+        "total_yards": 558,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -99,6 +90,15 @@
             "David Montgomery",
             "Rico Dowdle"
         ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 278,
+        "rushing_yards": 280,
+        "total_yards": 558,
+        "yet_to_play": [],
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -112,6 +112,21 @@
         "in_play": []
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 36,
+        "receiving_yards": 278,
+        "rushing_yards": 65,
+        "total_yards": 379,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jaxon Smith-Njigba",
+            "AJ Barner"
+        ],
+        "in_play": [
+            "C.J. Stroud"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 275,
@@ -123,21 +138,6 @@
         ],
         "in_play": [
             "Woody Marks"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 33,
-        "receiving_yards": 278,
-        "rushing_yards": 65,
-        "total_yards": 376,
-        "yet_to_play": [
-            "Javonte Williams",
-            "Jaxon Smith-Njigba",
-            "AJ Barner"
-        ],
-        "in_play": [
-            "C.J. Stroud"
         ]
     }
 ]
