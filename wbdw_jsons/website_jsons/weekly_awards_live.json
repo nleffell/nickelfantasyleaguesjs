@@ -29,9 +29,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 382,
-        "rushing_yards": 200,
-        "total_yards": 771,
+        "receiving_yards": 384,
+        "rushing_yards": 199,
+        "total_yards": 772,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -133,10 +133,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 158,
-        "receiving_yards": 240,
+        "passing_yards": 202,
+        "receiving_yards": 258,
         "rushing_yards": 3,
-        "total_yards": 401,
+        "total_yards": 463,
         "yet_to_play": [
             "Cooper Kupp"
         ],
@@ -148,28 +148,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 274,
-        "rushing_yards": 41,
-        "total_yards": 315,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Woody Marks",
-            "Rashid Shaheed"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry",
-            "Trey McBride"
-        ]
-    },
-    {
         "owner": "Kyle Nester",
         "passing_yards": 0,
-        "receiving_yards": 217,
+        "receiving_yards": 261,
         "rushing_yards": 65,
-        "total_yards": 282,
+        "total_yards": 326,
         "yet_to_play": [
             "C.J. Stroud",
             "Javonte Williams",
@@ -179,6 +162,23 @@
         "in_play": [
             "Tetairoa McMillan",
             "Darren Waller"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 274,
+        "rushing_yards": 44,
+        "total_yards": 318,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Woody Marks",
+            "Rashid Shaheed"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Hunter Henry",
+            "Trey McBride"
         ]
     }
 ]
