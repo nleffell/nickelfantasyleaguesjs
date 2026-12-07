@@ -2,9 +2,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 258,
-        "receiving_yards": 417,
-        "rushing_yards": 336,
-        "total_yards": 1011,
+        "receiving_yards": 418,
+        "rushing_yards": 339,
+        "total_yards": 1015,
         "yet_to_play": [],
         "in_play": [
             "James Cook"
@@ -38,9 +38,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 430,
+        "receiving_yards": 449,
         "rushing_yards": 200,
-        "total_yards": 744,
+        "total_yards": 763,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -77,9 +77,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
-        "receiving_yards": 112,
-        "rushing_yards": 185,
-        "total_yards": 605,
+        "receiving_yards": 121,
+        "rushing_yards": 184,
+        "total_yards": 613,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -93,8 +93,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 278,
-        "rushing_yards": 276,
-        "total_yards": 554,
+        "rushing_yards": 280,
+        "total_yards": 558,
         "yet_to_play": [],
         "in_play": [
             "DJ Moore",
@@ -103,10 +103,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 205,
+        "passing_yards": 217,
         "receiving_yards": 151,
         "rushing_yards": 173,
-        "total_yards": 529,
+        "total_yards": 541,
         "yet_to_play": [
             "Jaylen Warren",
             "CeeDee Lamb",
@@ -121,9 +121,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 234,
-        "receiving_yards": 258,
+        "receiving_yards": 269,
         "rushing_yards": 3,
-        "total_yards": 495,
+        "total_yards": 506,
         "yet_to_play": [
             "Cooper Kupp"
         ],
