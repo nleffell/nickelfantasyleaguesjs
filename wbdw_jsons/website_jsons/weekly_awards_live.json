@@ -20,26 +20,26 @@
         "in_play": []
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 114,
+        "receiving_yards": 473,
+        "rushing_yards": 200,
+        "total_yards": 787,
+        "yet_to_play": [],
+        "in_play": [
+            "DK Metcalf"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 384,
         "rushing_yards": 199,
         "total_yards": 772,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Nico Collins"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 114,
-        "receiving_yards": 456,
-        "rushing_yards": 200,
-        "total_yards": 770,
-        "yet_to_play": [
-            "DK Metcalf"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Patrick Neafsey",
@@ -48,10 +48,11 @@
         "rushing_yards": 211,
         "total_yards": 643,
         "yet_to_play": [
-            "Sam Darnold",
-            "Tank Dell"
+            "Sam Darnold"
         ],
-        "in_play": []
+        "in_play": [
+            "Tank Dell"
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -59,10 +60,10 @@
         "receiving_yards": 172,
         "rushing_yards": 142,
         "total_yards": 629,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Germie Bernard"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brad Lowe",
@@ -88,15 +89,16 @@
         "owner": "TJ Pickeral",
         "passing_yards": 217,
         "receiving_yards": 151,
-        "rushing_yards": 176,
-        "total_yards": 544,
+        "rushing_yards": 177,
+        "total_yards": 545,
         "yet_to_play": [
+            "CeeDee Lamb"
+        ],
+        "in_play": [
             "Jaylen Warren",
-            "CeeDee Lamb",
             "David Montgomery",
             "Rico Dowdle"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -117,10 +119,11 @@
         "total_yards": 372,
         "yet_to_play": [
             "Dak Prescott",
-            "Woody Marks",
             "Rashid Shaheed"
         ],
-        "in_play": []
+        "in_play": [
+            "Woody Marks"
+        ]
     },
     {
         "owner": "Kyle Nester",
@@ -129,11 +132,12 @@
         "rushing_yards": 65,
         "total_yards": 354,
         "yet_to_play": [
-            "C.J. Stroud",
             "Javonte Williams",
             "Jaxon Smith-Njigba",
             "AJ Barner"
         ],
-        "in_play": []
+        "in_play": [
+            "C.J. Stroud"
+        ]
     }
 ]
