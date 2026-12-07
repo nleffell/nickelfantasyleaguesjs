@@ -6,9 +6,7 @@
         "rushing_yards": 339,
         "total_yards": 1015,
         "yet_to_play": [],
-        "in_play": [
-            "James Cook"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -19,10 +17,7 @@
         "yet_to_play": [
             "George Pickens"
         ],
-        "in_play": [
-            "Chuba Hubbard",
-            "Dalton Kincaid"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -44,10 +39,7 @@
         "yet_to_play": [
             "DK Metcalf"
         ],
-        "in_play": [
-            "Justin Jefferson",
-            "Mack Hollins"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -70,9 +62,7 @@
         "yet_to_play": [
             "Germie Bernard"
         ],
-        "in_play": [
-            "Corey Kiner"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -83,11 +73,7 @@
         "yet_to_play": [
             "Zach Charbonnet"
         ],
-        "in_play": [
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -96,10 +82,7 @@
         "rushing_yards": 280,
         "total_yards": 558,
         "yet_to_play": [],
-        "in_play": [
-            "DJ Moore",
-            "Jordan Mason"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -113,10 +96,7 @@
             "David Montgomery",
             "Rico Dowdle"
         ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -127,12 +107,7 @@
         "yet_to_play": [
             "Cooper Kupp"
         ],
-        "in_play": [
-            "Bryce Young",
-            "Ty Johnson",
-            "T.J. Hockenson",
-            "DeMario Douglas"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -145,10 +120,7 @@
             "Woody Marks",
             "Rashid Shaheed"
         ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
@@ -162,9 +134,6 @@
             "Jaxon Smith-Njigba",
             "AJ Barner"
         ],
-        "in_play": [
-            "Tetairoa McMillan",
-            "Darren Waller"
-        ]
+        "in_play": []
     }
 ]
