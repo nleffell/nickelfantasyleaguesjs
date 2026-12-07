@@ -3,21 +3,19 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 417,
-        "rushing_yards": 332,
-        "total_yards": 1007,
+        "rushing_yards": 336,
+        "total_yards": 1011,
         "yet_to_play": [],
         "in_play": [
-            "James Cook",
-            "Saquon Barkley",
-            "Jonah Coleman"
+            "James Cook"
         ]
     },
     {
         "owner": "Ryan Shannon",
         "passing_yards": 306,
-        "receiving_yards": 471,
+        "receiving_yards": 479,
         "rushing_yards": 76,
-        "total_yards": 853,
+        "total_yards": 861,
         "yet_to_play": [
             "George Pickens"
         ],
@@ -35,11 +33,7 @@
         "yet_to_play": [
             "Nico Collins"
         ],
-        "in_play": [
-            "Jaylen Waddle",
-            "Greg Dulcich",
-            "Tyler Allgeier"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -51,8 +45,6 @@
             "DK Metcalf"
         ],
         "in_play": [
-            "Ollie Gordon",
-            "DeVonta Smith",
             "Justin Jefferson",
             "Mack Hollins"
         ]
@@ -67,9 +59,7 @@
             "Sam Darnold",
             "Tank Dell"
         ],
-        "in_play": [
-            "Pat Bryant"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -81,17 +71,15 @@
             "Germie Bernard"
         ],
         "in_play": [
-            "Corey Kiner",
-            "Makai Lemon",
-            "Will Shipley"
+            "Corey Kiner"
         ]
     },
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 112,
-        "rushing_yards": 182,
-        "total_yards": 602,
+        "rushing_yards": 185,
+        "total_yards": 605,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -104,13 +92,30 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 253,
+        "receiving_yards": 278,
         "rushing_yards": 276,
-        "total_yards": 529,
+        "total_yards": 554,
         "yet_to_play": [],
         "in_play": [
             "DJ Moore",
             "Jordan Mason"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 205,
+        "receiving_yards": 151,
+        "rushing_yards": 173,
+        "total_yards": 529,
+        "yet_to_play": [
+            "Jaylen Warren",
+            "CeeDee Lamb",
+            "David Montgomery",
+            "Rico Dowdle"
+        ],
+        "in_play": [
+            "Josh Allen",
+            "Khalil Shakir"
         ]
     },
     {
@@ -127,24 +132,6 @@
             "Ty Johnson",
             "T.J. Hockenson",
             "DeMario Douglas"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 172,
-        "receiving_yards": 151,
-        "rushing_yards": 161,
-        "total_yards": 484,
-        "yet_to_play": [
-            "Jaylen Warren",
-            "CeeDee Lamb",
-            "David Montgomery",
-            "Rico Dowdle"
-        ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir",
-            "Evan Engram"
         ]
     },
     {
@@ -177,8 +164,7 @@
         ],
         "in_play": [
             "Rhamondre Stevenson",
-            "Hunter Henry",
-            "Trey McBride"
+            "Hunter Henry"
         ]
     }
 ]
