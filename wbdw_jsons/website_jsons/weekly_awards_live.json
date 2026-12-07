@@ -33,9 +33,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 396,
+        "receiving_yards": 399,
         "rushing_yards": 199,
-        "total_yards": 784,
+        "total_yards": 787,
         "yet_to_play": [],
         "in_play": [
             "Nico Collins"
@@ -113,10 +113,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 149,
+        "passing_yards": 152,
         "receiving_yards": 278,
-        "rushing_yards": 65,
-        "total_yards": 492,
+        "rushing_yards": 69,
+        "total_yards": 499,
         "yet_to_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
@@ -130,8 +130,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 283,
-        "rushing_yards": 120,
-        "total_yards": 403,
+        "rushing_yards": 125,
+        "total_yards": 408,
         "yet_to_play": [
             "Dak Prescott",
             "Rashid Shaheed"
