@@ -13,9 +13,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 306,
-        "receiving_yards": 479,
+        "receiving_yards": 500,
         "rushing_yards": 76,
-        "total_yards": 861,
+        "total_yards": 882,
         "yet_to_play": [
             "George Pickens"
         ],
@@ -38,9 +38,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 444,
+        "receiving_yards": 456,
         "rushing_yards": 200,
-        "total_yards": 758,
+        "total_yards": 770,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -78,8 +78,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 121,
-        "rushing_yards": 184,
-        "total_yards": 613,
+        "rushing_yards": 185,
+        "total_yards": 614,
         "yet_to_play": [
             "Zach Charbonnet"
         ],
@@ -120,10 +120,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 234,
+        "passing_yards": 255,
         "receiving_yards": 269,
         "rushing_yards": 3,
-        "total_yards": 506,
+        "total_yards": 527,
         "yet_to_play": [
             "Cooper Kupp"
         ],
@@ -132,6 +132,22 @@
             "Ty Johnson",
             "T.J. Hockenson",
             "DeMario Douglas"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 274,
+        "rushing_yards": 97,
+        "total_yards": 371,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Woody Marks",
+            "Rashid Shaheed"
+        ],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Hunter Henry"
         ]
     },
     {
@@ -149,22 +165,6 @@
         "in_play": [
             "Tetairoa McMillan",
             "Darren Waller"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 274,
-        "rushing_yards": 45,
-        "total_yards": 319,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Woody Marks",
-            "Rashid Shaheed"
-        ],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry"
         ]
     }
 ]
