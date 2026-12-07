@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 258,
         "receiving_yards": 417,
-        "rushing_yards": 327,
-        "total_yards": 1002,
+        "rushing_yards": 332,
+        "total_yards": 1007,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -29,9 +29,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
-        "receiving_yards": 368,
-        "rushing_yards": 184,
-        "total_yards": 741,
+        "receiving_yards": 382,
+        "rushing_yards": 200,
+        "total_yards": 771,
         "yet_to_play": [
             "Nico Collins"
         ],
@@ -44,9 +44,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 114,
-        "receiving_yards": 410,
+        "receiving_yards": 430,
         "rushing_yards": 200,
-        "total_yards": 724,
+        "total_yards": 744,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -105,8 +105,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 253,
-        "rushing_yards": 256,
-        "total_yards": 509,
+        "rushing_yards": 276,
+        "total_yards": 529,
         "yet_to_play": [],
         "in_play": [
             "DJ Moore",
