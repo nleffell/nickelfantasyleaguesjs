@@ -3,108 +3,108 @@
         "place": "1st",
         "owner": "Kyle Nester",
         "team_name": "Ron Mexico ",
-        "record": "22-2",
-        "points": "1912",
+        "record": "22-4",
+        "points": "2025",
         "agg_record": "112-20-0",
-        "max_points_for": 2203.86
+        "max_points_for": 2334.68
     },
     {
         "place": "2nd",
         "owner": "TJ Pickeral",
         "team_name": "I\u2019m All En",
-        "record": "19-5",
-        "points": "1691",
+        "record": "21-5",
+        "points": "1808",
         "agg_record": "92-40-0",
-        "max_points_for": 1919.24
+        "max_points_for": 2047.42
     },
     {
         "place": "3rd",
         "owner": "Victor Dankens",
         "team_name": "Good Morning Ladies",
-        "record": "17-7",
-        "points": "1704",
+        "record": "18-8",
+        "points": "1844",
         "agg_record": "89-42-1",
-        "max_points_for": 1931.76
+        "max_points_for": 2076.22
     },
     {
         "place": "4th",
         "owner": "Brian Fuquay",
         "team_name": "Anyone Want Bijan?",
-        "record": "16-8",
-        "points": "1617",
+        "record": "18-8",
+        "points": "1789",
         "agg_record": "80-52-0",
-        "max_points_for": 1835.52
+        "max_points_for": 2023.82
     },
     {
         "place": "5th",
         "owner": "Ryan Shannon",
         "team_name": "no team name",
-        "record": "14-10",
-        "points": "1649",
+        "record": "16-10",
+        "points": "1777",
         "agg_record": "86-46-0",
-        "max_points_for": 2019.7
+        "max_points_for": 2182.28
     },
     {
         "place": "6th",
         "owner": "Tyler Smith",
         "team_name": "Grandpa and the Gang",
-        "record": "13-11",
-        "points": "1589",
+        "record": "14-12",
+        "points": "1705",
         "agg_record": "74-58-0",
-        "max_points_for": 1863.02
+        "max_points_for": 2024.38
     },
     {
         "place": "7th",
         "owner": "Nick Janowicz",
-        "team_name": "Dan Patrick and the Gang",
-        "record": "11-13",
-        "points": "1628",
+        "team_name": "Team Facade",
+        "record": "11-15",
+        "points": "1735",
         "agg_record": "75-57-0",
-        "max_points_for": 1957.66
+        "max_points_for": 2106.32
     },
     {
         "place": "8th",
-        "owner": "Nick Leffell",
-        "team_name": "Team Name Redacted",
-        "record": "8-16",
-        "points": "1267",
-        "agg_record": "42-90-0",
-        "max_points_for": 1542.72
+        "owner": "Patrick Neafsey",
+        "team_name": "Darts Inside",
+        "record": "9-17",
+        "points": "1473",
+        "agg_record": "40-92-0",
+        "max_points_for": 1716.26
     },
     {
         "place": "9th",
         "owner": "Jon Knicely",
         "team_name": "Teamy McTeamface",
-        "record": "7-17",
-        "points": "1365",
+        "record": "8-18",
+        "points": "1465",
         "agg_record": "44-88-0",
-        "max_points_for": 1689.78
+        "max_points_for": 1791.1
     },
     {
         "place": "10th",
-        "owner": "Patrick Neafsey",
-        "team_name": "Darts Inside",
-        "record": "7-17",
-        "points": "1344",
-        "agg_record": "40-92-0",
-        "max_points_for": 1549.52
+        "owner": "Nick Leffell",
+        "team_name": "Team Name Redacted",
+        "record": "8-18",
+        "points": "1330",
+        "agg_record": "42-90-0",
+        "max_points_for": 1635.58
     },
     {
         "place": "11th",
         "owner": "Brad Lowe",
         "team_name": "Damn She Purdy",
-        "record": "6-18",
-        "points": "1311",
+        "record": "7-19",
+        "points": "1428",
         "agg_record": "38-93-1",
-        "max_points_for": 1595.34
+        "max_points_for": 1729.16
     },
     {
         "place": "12th",
         "owner": "Chad Hill",
         "team_name": "Russini\u2019s Receipts",
-        "record": "4-20",
-        "points": "1073",
+        "record": "4-22",
+        "points": "1143",
         "agg_record": "19-113-0",
-        "max_points_for": 1326.26
+        "max_points_for": 1403.86
     }
 ]
