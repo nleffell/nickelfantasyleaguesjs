@@ -73,9 +73,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 238,
-        "receiving_yards": 347,
-        "rushing_yards": 94,
-        "total_yards": 679,
+        "receiving_yards": 358,
+        "rushing_yards": 102,
+        "total_yards": 698,
         "yet_to_play": [],
         "in_play": [
             "Javonte Williams",
@@ -85,10 +85,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 171,
+        "passing_yards": 182,
         "receiving_yards": 311,
         "rushing_yards": 163,
-        "total_yards": 645,
+        "total_yards": 656,
         "yet_to_play": [],
         "in_play": [
             "Dak Prescott",
