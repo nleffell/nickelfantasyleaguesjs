@@ -39,10 +39,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 89,
+        "passing_yards": 101,
         "receiving_yards": 457,
         "rushing_yards": 211,
-        "total_yards": 757,
+        "total_yards": 769,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold"
@@ -51,9 +51,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 292,
+        "receiving_yards": 291,
         "rushing_yards": 246,
-        "total_yards": 755,
+        "total_yards": 754,
         "yet_to_play": [],
         "in_play": [
             "CeeDee Lamb"
@@ -93,6 +93,18 @@
         "in_play": []
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 104,
+        "receiving_yards": 308,
+        "rushing_yards": 147,
+        "total_yards": 559,
+        "yet_to_play": [],
+        "in_play": [
+            "Dak Prescott",
+            "Rashid Shaheed"
+        ]
+    },
+    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 278,
@@ -102,23 +114,11 @@
         "in_play": []
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 105,
-        "receiving_yards": 308,
-        "rushing_yards": 142,
-        "total_yards": 555,
-        "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott",
-            "Rashid Shaheed"
-        ]
-    },
-    {
         "owner": "Chad Hill",
         "passing_yards": 255,
-        "receiving_yards": 269,
+        "receiving_yards": 281,
         "rushing_yards": 3,
-        "total_yards": 527,
+        "total_yards": 539,
         "yet_to_play": [],
         "in_play": [
             "Cooper Kupp"
