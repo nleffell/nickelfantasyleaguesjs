@@ -15,9 +15,7 @@
         "rushing_yards": 76,
         "total_yards": 905,
         "yet_to_play": [],
-        "in_play": [
-            "George Pickens"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -35,9 +33,7 @@
         "rushing_yards": 219,
         "total_yards": 813,
         "yet_to_play": [],
-        "in_play": [
-            "Sam Darnold"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -55,9 +51,7 @@
         "rushing_yards": 246,
         "total_yards": 759,
         "yet_to_play": [],
-        "in_play": [
-            "CeeDee Lamb"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -66,9 +60,7 @@
         "rushing_yards": 296,
         "total_yards": 739,
         "yet_to_play": [],
-        "in_play": [
-            "Zach Charbonnet"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
@@ -77,11 +69,7 @@
         "rushing_yards": 102,
         "total_yards": 698,
         "yet_to_play": [],
-        "in_play": [
-            "Javonte Williams",
-            "Jaxon Smith-Njigba",
-            "AJ Barner"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -90,10 +78,7 @@
         "rushing_yards": 163,
         "total_yards": 667,
         "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott",
-            "Rashid Shaheed"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -120,8 +105,6 @@
         "rushing_yards": 3,
         "total_yards": 539,
         "yet_to_play": [],
-        "in_play": [
-            "Cooper Kupp"
-        ]
+        "in_play": []
     }
 ]
