@@ -253,6 +253,13 @@
                 "value": 1315.0,
                 "amount": 50
             }
+        },
+        "13": {
+            "most combined yards": {
+                "owner": "Brian Fuquay",
+                "value": 1015.0,
+                "amount": 50
+            }
         }
     }
 }
