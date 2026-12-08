@@ -50,10 +50,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 8,
+        "passing_yards": 17,
         "receiving_yards": 457,
         "rushing_yards": 211,
-        "total_yards": 676,
+        "total_yards": 685,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold"
@@ -72,8 +72,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 121,
-        "rushing_yards": 189,
-        "total_yards": 618,
+        "rushing_yards": 192,
+        "total_yards": 621,
         "yet_to_play": [],
         "in_play": [
             "Zach Charbonnet"
