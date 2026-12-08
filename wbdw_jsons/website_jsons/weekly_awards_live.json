@@ -51,9 +51,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 291,
+        "receiving_yards": 296,
         "rushing_yards": 246,
-        "total_yards": 754,
+        "total_yards": 759,
         "yet_to_play": [],
         "in_play": [
             "CeeDee Lamb"
@@ -73,8 +73,8 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 238,
-        "receiving_yards": 344,
-        "rushing_yards": 99,
+        "receiving_yards": 347,
+        "rushing_yards": 96,
         "total_yards": 681,
         "yet_to_play": [],
         "in_play": [
@@ -94,10 +94,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 104,
+        "passing_yards": 126,
         "receiving_yards": 311,
-        "rushing_yards": 151,
-        "total_yards": 566,
+        "rushing_yards": 161,
+        "total_yards": 598,
         "yet_to_play": [],
         "in_play": [
             "Dak Prescott",
