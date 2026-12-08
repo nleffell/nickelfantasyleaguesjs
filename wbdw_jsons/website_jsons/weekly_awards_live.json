@@ -14,10 +14,10 @@
         "receiving_yards": 500,
         "rushing_yards": 76,
         "total_yards": 882,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "George Pickens"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -40,24 +40,24 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 217,
-        "receiving_yards": 262,
+        "receiving_yards": 264,
         "rushing_yards": 246,
-        "total_yards": 725,
-        "yet_to_play": [
+        "total_yards": 727,
+        "yet_to_play": [],
+        "in_play": [
             "CeeDee Lamb"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 0,
+        "passing_yards": 8,
         "receiving_yards": 457,
         "rushing_yards": 211,
-        "total_yards": 668,
-        "yet_to_play": [
+        "total_yards": 676,
+        "yet_to_play": [],
+        "in_play": [
             "Sam Darnold"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -72,25 +72,25 @@
         "owner": "Brad Lowe",
         "passing_yards": 308,
         "receiving_yards": 121,
-        "rushing_yards": 185,
-        "total_yards": 614,
-        "yet_to_play": [
+        "rushing_yards": 189,
+        "total_yards": 618,
+        "yet_to_play": [],
+        "in_play": [
             "Zach Charbonnet"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Kyle Nester",
         "passing_yards": 238,
-        "receiving_yards": 283,
-        "rushing_yards": 70,
-        "total_yards": 591,
-        "yet_to_play": [
+        "receiving_yards": 286,
+        "rushing_yards": 75,
+        "total_yards": 599,
+        "yet_to_play": [],
+        "in_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
             "AJ Barner"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Tyler Smith",
@@ -107,21 +107,21 @@
         "receiving_yards": 269,
         "rushing_yards": 3,
         "total_yards": 527,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Cooper Kupp"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 70,
+        "passing_yards": 67,
         "receiving_yards": 289,
         "rushing_yards": 142,
-        "total_yards": 501,
-        "yet_to_play": [
+        "total_yards": 498,
+        "yet_to_play": [],
+        "in_play": [
             "Dak Prescott",
             "Rashid Shaheed"
-        ],
-        "in_play": []
+        ]
     }
 ]
