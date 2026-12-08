@@ -38,6 +38,17 @@
         "in_play": []
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 217,
+        "receiving_yards": 262,
+        "rushing_yards": 246,
+        "total_yards": 725,
+        "yet_to_play": [
+            "CeeDee Lamb"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 457,
@@ -45,17 +56,6 @@
         "total_yards": 668,
         "yet_to_play": [
             "Sam Darnold"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 217,
-        "receiving_yards": 197,
-        "rushing_yards": 246,
-        "total_yards": 660,
-        "yet_to_play": [
-            "CeeDee Lamb"
         ],
         "in_play": []
     },
@@ -82,9 +82,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 238,
-        "receiving_yards": 278,
-        "rushing_yards": 68,
-        "total_yards": 584,
+        "receiving_yards": 283,
+        "rushing_yards": 70,
+        "total_yards": 591,
         "yet_to_play": [
             "Javonte Williams",
             "Jaxon Smith-Njigba",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 0,
+        "passing_yards": 70,
         "receiving_yards": 289,
         "rushing_yards": 142,
-        "total_yards": 431,
+        "total_yards": 501,
         "yet_to_play": [
             "Dak Prescott",
             "Rashid Shaheed"
