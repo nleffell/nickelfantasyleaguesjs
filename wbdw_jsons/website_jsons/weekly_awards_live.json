@@ -29,6 +29,17 @@
         "in_play": []
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 137,
+        "receiving_yards": 457,
+        "rushing_yards": 219,
+        "total_yards": 813,
+        "yet_to_play": [],
+        "in_play": [
+            "Sam Darnold"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 189,
         "receiving_yards": 399,
@@ -36,17 +47,6 @@
         "total_yards": 787,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 104,
-        "receiving_yards": 457,
-        "rushing_yards": 211,
-        "total_yards": 772,
-        "yet_to_play": [],
-        "in_play": [
-            "Sam Darnold"
-        ]
     },
     {
         "owner": "TJ Pickeral",
@@ -62,9 +62,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 308,
-        "receiving_yards": 141,
+        "receiving_yards": 135,
         "rushing_yards": 283,
-        "total_yards": 732,
+        "total_yards": 726,
         "yet_to_play": [],
         "in_play": [
             "Zach Charbonnet"
@@ -73,9 +73,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 238,
-        "receiving_yards": 320,
+        "receiving_yards": 344,
         "rushing_yards": 98,
-        "total_yards": 656,
+        "total_yards": 680,
         "yet_to_play": [],
         "in_play": [
             "Javonte Williams",
