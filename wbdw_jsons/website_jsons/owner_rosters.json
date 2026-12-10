@@ -977,6 +977,18 @@
             "fp_pos_rank": 57
         },
         {
+            "name": "CJ Daniels",
+            "position": "WR",
+            "team": "LAR",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 550,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/cj-daniels-19316/",
+            "fp_rank": 447,
+            "fp_pos_rank": 145
+        },
+        {
             "name": "Ty Johnson",
             "position": "RB",
             "team": "BUF",
@@ -1895,18 +1907,6 @@
             "fp_pos_rank": 56
         },
         {
-            "name": "Jauan Jennings",
-            "position": "WR",
-            "team": "FA",
-            "starter": "no",
-            "age": 29,
-            "sleeper_rank": 123,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3886598",
-            "roto_link": "https://www.rotowire.com/football/player/jauan-jennings-14376/",
-            "fp_rank": 293,
-            "fp_pos_rank": 106
-        },
-        {
             "name": "Tyquan Thornton",
             "position": "WR",
             "team": "KC",
@@ -1991,18 +1991,6 @@
             "fp_pos_rank": 152
         },
         {
-            "name": "Harrison Wallace III",
-            "position": "WR",
-            "team": "ARI",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 615,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/harrison-wallaceiii-19331/",
-            "fp_rank": "NR",
-            "fp_pos_rank": "NR"
-        },
-        {
             "name": "Camden Brown",
             "position": "WR",
             "team": "DAL",
@@ -2011,6 +1999,30 @@
             "sleeper_rank": 608,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/camden-brown-19989/",
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
+        },
+        {
+            "name": "Kedon Slovis",
+            "position": "QB",
+            "team": "ARI",
+            "starter": "yes",
+            "age": 25,
+            "sleeper_rank": 591,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/kedon-slovis-17979/",
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
+        },
+        {
+            "name": "Harrison Wallace III",
+            "position": "WR",
+            "team": "ARI",
+            "starter": "no",
+            "age": 23,
+            "sleeper_rank": 615,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/harrison-wallaceiii-19331/",
             "fp_rank": "NR",
             "fp_pos_rank": "NR"
         }
@@ -3271,18 +3283,6 @@
             "fp_pos_rank": 72
         },
         {
-            "name": "Theo Johnson",
-            "position": "TE",
-            "team": "NYG",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 144,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/theo-johnson-17021/",
-            "fp_rank": 366,
-            "fp_pos_rank": 46
-        },
-        {
             "name": "Audric Estime",
             "position": "RB",
             "team": "NO",
@@ -3329,6 +3329,18 @@
             "roto_link": "https://www.rotowire.com/football/player/riley-leonard-18513/",
             "fp_rank": 431,
             "fp_pos_rank": 61
+        },
+        {
+            "name": "Joe Mixon",
+            "position": "RB",
+            "team": "SEA",
+            "starter": "no",
+            "age": 30,
+            "sleeper_rank": 164,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3116385",
+            "roto_link": "https://www.rotowire.com/football/player/joe-mixon-11707/",
+            "fp_rank": 485,
+            "fp_pos_rank": 109
         }
     ],
     "Tyler Smith": [
@@ -3887,18 +3899,6 @@
             "fp_pos_rank": 30
         },
         {
-            "name": "Chimere Dike",
-            "position": "WR",
-            "team": "TEN",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 175,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/chimere-dike-18641/",
-            "fp_rank": 230,
-            "fp_pos_rank": 82
-        },
-        {
             "name": "Nicholas Singleton",
             "position": "RB",
             "team": "TEN",
@@ -3993,6 +3993,18 @@
             "roto_link": "https://www.rotowire.com/football/player/spencer-rattler-17782/",
             "fp_rank": 409,
             "fp_pos_rank": 58
+        },
+        {
+            "name": "Xavier Restrepo",
+            "position": "WR",
+            "team": "TEN",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 633,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/xavier-restrepo-18466/",
+            "fp_rank": 558,
+            "fp_pos_rank": 172
         },
         {
             "name": "Simi Fehoko",
