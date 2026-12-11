@@ -3,8 +3,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 0,
         "receiving_yards": 68,
-        "rushing_yards": 27,
-        "total_yards": 95,
+        "rushing_yards": 31,
+        "total_yards": 99,
         "yet_to_play": [
             "Brock Purdy",
             "Bucky Irving",
@@ -23,9 +23,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 0,
-        "receiving_yards": 87,
+        "receiving_yards": 90,
         "rushing_yards": 0,
-        "total_yards": 87,
+        "total_yards": 90,
         "yet_to_play": [
             "Ollie Gordon",
             "Travis Etienne",
@@ -65,8 +65,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 11,
-        "rushing_yards": 35,
-        "total_yards": 46,
+        "rushing_yards": 34,
+        "total_yards": 45,
         "yet_to_play": [
             "Denzel Boston",
             "Elic Ayomanor",
