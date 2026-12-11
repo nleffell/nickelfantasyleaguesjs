@@ -1,5 +1,24 @@
 [
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 15,
+        "rushing_yards": 0,
+        "total_yards": 15,
+        "yet_to_play": [
+            "Ollie Gordon",
+            "Travis Etienne",
+            "Mack Hollins",
+            "Justin Jefferson",
+            "Zay Flowers",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "DeVonta Smith",
+            "DK Metcalf"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -16,25 +35,6 @@
             "Makai Lemon",
             "Germie Bernard",
             "Sam Roush"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Ollie Gordon",
-            "Travis Etienne",
-            "Mack Hollins",
-            "Justin Jefferson",
-            "Zay Flowers",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "DeVonta Smith",
-            "DK Metcalf"
         ],
         "in_play": []
     },
@@ -198,26 +198,6 @@
         "in_play": []
     },
     {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Bucky Irving",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Zach Charbonnet",
-            "Chris Rodriguez",
-            "Samaje Perine"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -234,6 +214,26 @@
             "Jordan Mason",
             "Isaiah Likely",
             "Derrick Henry"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": -1,
+        "total_yards": -1,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Bucky Irving",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Tee Higgins",
+            "Mike Gesicki",
+            "Zach Charbonnet",
+            "Chris Rodriguez",
+            "Samaje Perine"
         ],
         "in_play": []
     }
