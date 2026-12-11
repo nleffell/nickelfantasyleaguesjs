@@ -41,6 +41,27 @@
         ]
     },
     {
+        "owner": "Chad Hill",
+        "passing_yards": 0,
+        "receiving_yards": 47,
+        "rushing_yards": 0,
+        "total_yards": 47,
+        "yet_to_play": [
+            "Bryce Young",
+            "Alvin Kamara",
+            "Ty Johnson",
+            "Jordyn Tyson",
+            "Adonai Mitchell",
+            "Luther Burden",
+            "Mike Washington",
+            "Tyler Higbee",
+            "Calvin Ridley"
+        ],
+        "in_play": [
+            "T.J. Hockenson"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 11,
@@ -58,27 +79,6 @@
             "Kyler Murray",
             "Rhamondre Stevenson",
             "Hunter Henry"
-        ]
-    },
-    {
-        "owner": "Chad Hill",
-        "passing_yards": 0,
-        "receiving_yards": 20,
-        "rushing_yards": 0,
-        "total_yards": 20,
-        "yet_to_play": [
-            "Bryce Young",
-            "Alvin Kamara",
-            "Ty Johnson",
-            "Jordyn Tyson",
-            "Adonai Mitchell",
-            "Luther Burden",
-            "Mike Washington",
-            "Tyler Higbee",
-            "Calvin Ridley"
-        ],
-        "in_play": [
-            "T.J. Hockenson"
         ]
     },
     {
