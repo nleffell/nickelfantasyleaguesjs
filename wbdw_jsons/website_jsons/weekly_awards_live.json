@@ -2,9 +2,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 79,
+        "receiving_yards": 93,
         "rushing_yards": 31,
-        "total_yards": 110,
+        "total_yards": 124,
         "yet_to_play": [
             "Brock Purdy",
             "Bucky Irving",
@@ -23,9 +23,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 0,
-        "receiving_yards": 90,
+        "receiving_yards": 88,
         "rushing_yards": 0,
-        "total_yards": 90,
+        "total_yards": 88,
         "yet_to_play": [
             "Ollie Gordon",
             "Travis Etienne",
@@ -84,9 +84,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 1,
+        "receiving_yards": 2,
         "rushing_yards": 36,
-        "total_yards": 37,
+        "total_yards": 38,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
