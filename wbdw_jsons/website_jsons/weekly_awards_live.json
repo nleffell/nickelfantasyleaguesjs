@@ -2,9 +2,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 68,
+        "receiving_yards": 79,
         "rushing_yards": 31,
-        "total_yards": 99,
+        "total_yards": 110,
         "yet_to_play": [
             "Brock Purdy",
             "Bucky Irving",
@@ -84,9 +84,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 33,
-        "total_yards": 33,
+        "receiving_yards": 1,
+        "rushing_yards": 36,
+        "total_yards": 37,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
