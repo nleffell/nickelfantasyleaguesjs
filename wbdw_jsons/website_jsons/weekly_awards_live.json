@@ -21,31 +21,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 17,
-        "total_yards": 17,
-        "yet_to_play": [
-            "Denzel Boston",
-            "Elic Ayomanor",
-            "KC Concepcion",
-            "Woody Marks",
-            "Rashid Shaheed",
-            "Breece Hall"
-        ],
-        "in_play": [
-            "Kyler Murray",
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
-    },
-    {
         "owner": "Victor Dankens",
         "passing_yards": 0,
-        "receiving_yards": 15,
+        "receiving_yards": 20,
         "rushing_yards": 0,
-        "total_yards": 15,
+        "total_yards": 20,
         "yet_to_play": [
             "Ollie Gordon",
             "Travis Etienne",
@@ -58,6 +38,26 @@
         "in_play": [
             "Mack Hollins",
             "Justin Jefferson"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 16,
+        "total_yards": 16,
+        "yet_to_play": [
+            "Denzel Boston",
+            "Elic Ayomanor",
+            "KC Concepcion",
+            "Woody Marks",
+            "Rashid Shaheed",
+            "Breece Hall"
+        ],
+        "in_play": [
+            "Kyler Murray",
+            "Rhamondre Stevenson",
+            "Hunter Henry"
         ]
     },
     {
