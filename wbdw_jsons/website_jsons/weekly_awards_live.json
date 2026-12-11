@@ -1,10 +1,30 @@
 [
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 87,
+        "rushing_yards": 0,
+        "total_yards": 87,
+        "yet_to_play": [
+            "Ollie Gordon",
+            "Travis Etienne",
+            "Zay Flowers",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "DeVonta Smith",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "Mack Hollins",
+            "Justin Jefferson"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 58,
+        "receiving_yards": 69,
         "rushing_yards": 18,
-        "total_yards": 76,
+        "total_yards": 87,
         "yet_to_play": [
             "Brock Purdy",
             "Bucky Irving",
@@ -18,26 +38,6 @@
         "in_play": [
             "Aaron Jones",
             "Jordan Addison"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 70,
-        "rushing_yards": 0,
-        "total_yards": 70,
-        "yet_to_play": [
-            "Ollie Gordon",
-            "Travis Etienne",
-            "Zay Flowers",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "DeVonta Smith",
-            "DK Metcalf"
-        ],
-        "in_play": [
-            "Mack Hollins",
-            "Justin Jefferson"
         ]
     },
     {
@@ -85,8 +85,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 0,
-        "rushing_yards": 16,
-        "total_yards": 16,
+        "rushing_yards": 22,
+        "total_yards": 22,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
