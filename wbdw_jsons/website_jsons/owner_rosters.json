@@ -1174,7 +1174,7 @@
             "name": "Woody Marks",
             "position": "RB",
             "team": "HOU",
-            "starter": "no",
+            "starter": "yes",
             "age": 25,
             "sleeper_rank": 105,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -1279,6 +1279,18 @@
             "fp_pos_rank": 107
         },
         {
+            "name": "Zavion Thomas",
+            "position": "WR",
+            "team": "CHI",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 364,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/zavion-thomas-19259/",
+            "fp_rank": 341,
+            "fp_pos_rank": 119
+        },
+        {
             "name": "Taylen Green",
             "position": "QB",
             "team": "CLE",
@@ -1337,18 +1349,6 @@
             "roto_link": "https://www.rotowire.com/football/player/kendre-miller-16898/",
             "fp_rank": 398,
             "fp_pos_rank": 86
-        },
-        {
-            "name": "Myles Price",
-            "position": "WR",
-            "team": "MIN",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 655,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/myles-price-19095/",
-            "fp_rank": "NR",
-            "fp_pos_rank": "NR"
         }
     ],
     "Kyle Nester": [
@@ -1883,6 +1883,18 @@
             "fp_pos_rank": 47
         },
         {
+            "name": "Chimere Dike",
+            "position": "WR",
+            "team": "TEN",
+            "starter": "no",
+            "age": 24,
+            "sleeper_rank": 175,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/chimere-dike-18641/",
+            "fp_rank": 230,
+            "fp_pos_rank": 82
+        },
+        {
             "name": "Greg Dulcich",
             "position": "TE",
             "team": "MIA",
@@ -1965,18 +1977,6 @@
             "roto_link": "https://www.rotowire.com/football/player/emanuel-wilson-17593/",
             "fp_rank": 365,
             "fp_pos_rank": 76
-        },
-        {
-            "name": "Sean Tucker",
-            "position": "RB",
-            "team": "TB",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 155,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/sean-tucker-16728/",
-            "fp_rank": 368,
-            "fp_pos_rank": 77
         },
         {
             "name": "Tai Felton",
@@ -2479,7 +2479,7 @@
             "position": "WR",
             "team": "DEN",
             "starter": "no",
-            "age": 23,
+            "age": 24,
             "sleeper_rank": 172,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/pat-bryant-18562/",
@@ -2732,7 +2732,7 @@
             "name": "Matthew Golden",
             "position": "WR",
             "team": "GB",
-            "starter": "no",
+            "starter": "yes",
             "age": 23,
             "sleeper_rank": 118,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -2745,7 +2745,7 @@
             "position": "QB",
             "team": "CIN",
             "starter": "yes",
-            "age": 29,
+            "age": 30,
             "sleeper_rank": 15,
             "espn_link": "https://www.espn.com/nfl/player/_/id/3915511",
             "roto_link": "https://www.rotowire.com/football/player/joe-burrow-14442/",
@@ -2756,7 +2756,7 @@
             "name": "Christian Watson",
             "position": "WR",
             "team": "GB",
-            "starter": "yes",
+            "starter": "no",
             "age": 27,
             "sleeper_rank": 64,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -3166,7 +3166,7 @@
             "name": "David Montgomery",
             "position": "RB",
             "team": "HOU",
-            "starter": "yes",
+            "starter": "no",
             "age": 29,
             "sleeper_rank": 42,
             "espn_link": "https://www.espn.com/nfl/player/_/id/4035538",
