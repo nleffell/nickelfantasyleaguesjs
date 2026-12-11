@@ -15,10 +15,7 @@
             "Chris Rodriguez",
             "Samaje Perine"
         ],
-        "in_play": [
-            "Aaron Jones",
-            "Jordan Addison"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -35,10 +32,7 @@
             "DeVonta Smith",
             "DK Metcalf"
         ],
-        "in_play": [
-            "Mack Hollins",
-            "Justin Jefferson"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -54,11 +48,7 @@
             "Rashid Shaheed",
             "Breece Hall"
         ],
-        "in_play": [
-            "Kyler Murray",
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -77,9 +67,7 @@
             "Tyler Higbee",
             "Calvin Ridley"
         ],
-        "in_play": [
-            "T.J. Hockenson"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -98,9 +86,7 @@
             "Isaiah Likely",
             "Derrick Henry"
         ],
-        "in_play": [
-            "Jordan Mason"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
