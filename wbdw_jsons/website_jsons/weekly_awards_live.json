@@ -1,10 +1,10 @@
 [
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 257,
-        "receiving_yards": 249,
-        "rushing_yards": 246,
-        "total_yards": 752,
+        "passing_yards": 282,
+        "receiving_yards": 258,
+        "rushing_yards": 244,
+        "total_yards": 784,
         "yet_to_play": [
             "James Cook",
             "Tucker Kraft"
@@ -61,10 +61,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 281,
+        "passing_yards": 293,
         "receiving_yards": 209,
         "rushing_yards": -1,
-        "total_yards": 489,
+        "total_yards": 501,
         "yet_to_play": [
             "Mike Washington",
             "Ty Johnson",
@@ -80,32 +80,11 @@
         ]
     },
     {
-        "owner": "Kyle Nester",
-        "passing_yards": 237,
-        "receiving_yards": 166,
-        "rushing_yards": 29,
-        "total_yards": 432,
-        "yet_to_play": [
-            "Tyrone Tracy",
-            "Jaxon Smith-Njigba",
-            "Brock Bowers",
-            "Colby Parkinson",
-            "AJ Barner",
-            "Pat Freiermuth"
-        ],
-        "in_play": [
-            "C.J. Stroud",
-            "Salvon Ahmed",
-            "Jameson Williams",
-            "Tetairoa McMillan"
-        ]
-    },
-    {
         "owner": "Nick Leffell",
-        "passing_yards": 222,
-        "receiving_yards": 123,
-        "rushing_yards": 71,
-        "total_yards": 416,
+        "passing_yards": 244,
+        "receiving_yards": 133,
+        "rushing_yards": 85,
+        "total_yards": 462,
         "yet_to_play": [
             "Josh Jacobs",
             "Malik Nabers",
@@ -122,11 +101,32 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 237,
+        "receiving_yards": 189,
+        "rushing_yards": 29,
+        "total_yards": 455,
+        "yet_to_play": [
+            "Tyrone Tracy",
+            "Jaxon Smith-Njigba",
+            "Brock Bowers",
+            "Colby Parkinson",
+            "AJ Barner",
+            "Pat Freiermuth"
+        ],
+        "in_play": [
+            "C.J. Stroud",
+            "Salvon Ahmed",
+            "Jameson Williams",
+            "Tetairoa McMillan"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 286,
+        "receiving_yards": 298,
         "rushing_yards": 91,
-        "total_yards": 377,
+        "total_yards": 389,
         "yet_to_play": [
             "Brock Purdy",
             "Zach Charbonnet"
@@ -142,9 +142,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 264,
+        "receiving_yards": 269,
         "rushing_yards": 67,
-        "total_yards": 331,
+        "total_yards": 336,
         "yet_to_play": [
             "Trevor Lawrence",
             "Mike Evans",
@@ -164,8 +164,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 199,
-        "rushing_yards": 126,
-        "total_yards": 325,
+        "rushing_yards": 131,
+        "total_yards": 330,
         "yet_to_play": [
             "Quentin Johnston"
         ],
@@ -181,8 +181,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 220,
-        "rushing_yards": 60,
-        "total_yards": 280,
+        "rushing_yards": 71,
+        "total_yards": 291,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -201,9 +201,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 102,
+        "receiving_yards": 115,
         "rushing_yards": 115,
-        "total_yards": 217,
+        "total_yards": 230,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
