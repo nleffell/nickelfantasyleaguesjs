@@ -55,8 +55,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 104,
         "receiving_yards": 348,
-        "rushing_yards": 199,
-        "total_yards": 651,
+        "rushing_yards": 206,
+        "total_yards": 658,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -68,9 +68,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 254,
-        "receiving_yards": 329,
+        "receiving_yards": 336,
         "rushing_yards": 33,
-        "total_yards": 616,
+        "total_yards": 623,
         "yet_to_play": [
             "Pat Freiermuth"
         ],
@@ -86,8 +86,8 @@
         "owner": "Chad Hill",
         "passing_yards": 312,
         "receiving_yards": 248,
-        "rushing_yards": 33,
-        "total_yards": 593,
+        "rushing_yards": 34,
+        "total_yards": 594,
         "yet_to_play": [
             "Ty Johnson"
         ],
@@ -113,9 +113,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 340,
+        "receiving_yards": 341,
         "rushing_yards": 142,
-        "total_yards": 482,
+        "total_yards": 483,
         "yet_to_play": [],
         "in_play": [
             "Quentin Johnston"
@@ -156,8 +156,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 123,
-        "rushing_yards": 187,
-        "total_yards": 310,
+        "rushing_yards": 186,
+        "total_yards": 309,
         "yet_to_play": [
             "Josh Allen",
             "Jaylen Warren",
