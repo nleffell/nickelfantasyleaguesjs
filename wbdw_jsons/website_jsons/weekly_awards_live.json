@@ -3,8 +3,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 222,
         "receiving_yards": 371,
-        "rushing_yards": 294,
-        "total_yards": 887,
+        "rushing_yards": 293,
+        "total_yards": 886,
         "yet_to_play": [
             "Christian Watson",
             "Matthew Golden"
@@ -40,29 +40,29 @@
         ]
     },
     {
-        "owner": "Brad Lowe",
-        "passing_yards": 211,
-        "receiving_yards": 347,
-        "rushing_yards": 188,
-        "total_yards": 746,
-        "yet_to_play": [],
-        "in_play": [
-            "Brock Purdy",
-            "Zach Charbonnet"
-        ]
-    },
-    {
         "owner": "Patrick Neafsey",
         "passing_yards": 145,
-        "receiving_yards": 348,
+        "receiving_yards": 393,
         "rushing_yards": 224,
-        "total_yards": 717,
+        "total_yards": 762,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
             "Omarion Hampton",
             "Blake Corum",
             "Tre Tucker"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 211,
+        "receiving_yards": 347,
+        "rushing_yards": 190,
+        "total_yards": 748,
+        "yet_to_play": [],
+        "in_play": [
+            "Brock Purdy",
+            "Zach Charbonnet"
         ]
     },
     {
@@ -138,9 +138,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 206,
-        "rushing_yards": 183,
-        "total_yards": 389,
+        "receiving_yards": 212,
+        "rushing_yards": 196,
+        "total_yards": 408,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
