@@ -17,8 +17,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 217,
         "receiving_yards": 307,
-        "rushing_yards": 239,
-        "total_yards": 763,
+        "rushing_yards": 257,
+        "total_yards": 781,
         "yet_to_play": [
             "Christian Watson",
             "Matthew Golden"
@@ -59,6 +59,23 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 254,
+        "receiving_yards": 222,
+        "rushing_yards": 29,
+        "total_yards": 505,
+        "yet_to_play": [
+            "Tyrone Tracy",
+            "Jaxon Smith-Njigba",
+            "Colby Parkinson",
+            "AJ Barner",
+            "Pat Freiermuth"
+        ],
+        "in_play": [
+            "Brock Bowers"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 172,
@@ -73,23 +90,6 @@
             "Braelon Allen",
             "Emeka Egbuka",
             "Omar Cooper"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 254,
-        "receiving_yards": 208,
-        "rushing_yards": 29,
-        "total_yards": 491,
-        "yet_to_play": [
-            "Tyrone Tracy",
-            "Jaxon Smith-Njigba",
-            "Colby Parkinson",
-            "AJ Barner",
-            "Pat Freiermuth"
-        ],
-        "in_play": [
-            "Brock Bowers"
         ]
     },
     {
