@@ -3,8 +3,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 242,
         "receiving_yards": 202,
-        "rushing_yards": 225,
-        "total_yards": 669,
+        "rushing_yards": 237,
+        "total_yards": 681,
         "yet_to_play": [
             "James Cook",
             "Tucker Kraft"
@@ -18,6 +18,27 @@
             "Jonathan Taylor",
             "Saquon Barkley",
             "Jonah Coleman"
+        ]
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 205,
+        "receiving_yards": 267,
+        "rushing_yards": 205,
+        "total_yards": 677,
+        "yet_to_play": [
+            "Ashton Jeanty",
+            "Ladd McConkey",
+            "Christian Watson",
+            "Matthew Golden"
+        ],
+        "in_play": [
+            "Joe Burrow",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "Rashee Rice",
+            "Tyler Warren",
+            "Dylan Sampson"
         ]
     },
     {
@@ -36,27 +57,6 @@
             "Zay Flowers",
             "Amon-Ra St. Brown",
             "DeVonta Smith"
-        ]
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 205,
-        "receiving_yards": 219,
-        "rushing_yards": 205,
-        "total_yards": 629,
-        "yet_to_play": [
-            "Ashton Jeanty",
-            "Ladd McConkey",
-            "Christian Watson",
-            "Matthew Golden"
-        ],
-        "in_play": [
-            "Joe Burrow",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "Rashee Rice",
-            "Tyler Warren",
-            "Dylan Sampson"
         ]
     },
     {
@@ -81,10 +81,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 204,
+        "passing_yards": 207,
         "receiving_yards": 166,
-        "rushing_yards": 18,
-        "total_yards": 388,
+        "rushing_yards": 26,
+        "total_yards": 399,
         "yet_to_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
@@ -180,9 +180,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 197,
+        "receiving_yards": 200,
         "rushing_yards": 58,
-        "total_yards": 255,
+        "total_yards": 258,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -202,8 +202,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 102,
-        "rushing_yards": 88,
-        "total_yards": 190,
+        "rushing_yards": 106,
+        "total_yards": 208,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
