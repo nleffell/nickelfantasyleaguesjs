@@ -42,9 +42,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 312,
-        "receiving_yards": 223,
+        "receiving_yards": 248,
         "rushing_yards": -1,
-        "total_yards": 534,
+        "total_yards": 559,
         "yet_to_play": [
             "Ty Johnson"
         ],
@@ -55,10 +55,10 @@
     },
     {
         "owner": "Brad Lowe",
-        "passing_yards": 88,
-        "receiving_yards": 328,
-        "rushing_yards": 105,
-        "total_yards": 521,
+        "passing_yards": 89,
+        "receiving_yards": 329,
+        "rushing_yards": 112,
+        "total_yards": 530,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -83,6 +83,20 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 16,
+        "receiving_yards": 322,
+        "rushing_yards": 176,
+        "total_yards": 514,
+        "yet_to_play": [],
+        "in_play": [
+            "Sam Darnold",
+            "Omarion Hampton",
+            "Blake Corum",
+            "Tre Tucker"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 183,
@@ -94,20 +108,6 @@
         ],
         "in_play": [
             "Malik Nabers"
-        ]
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 15,
-        "receiving_yards": 304,
-        "rushing_yards": 173,
-        "total_yards": 492,
-        "yet_to_play": [],
-        "in_play": [
-            "Sam Darnold",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Tre Tucker"
         ]
     },
     {
@@ -125,8 +125,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 309,
-        "rushing_yards": 77,
-        "total_yards": 386,
+        "rushing_yards": 80,
+        "total_yards": 389,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
