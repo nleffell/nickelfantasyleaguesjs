@@ -1,5 +1,47 @@
 [
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 174,
+        "receiving_yards": 129,
+        "rushing_yards": 198,
+        "total_yards": 501,
+        "yet_to_play": [
+            "James Cook",
+            "Tucker Kraft"
+        ],
+        "in_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "Drake London",
+            "Rome Odunze",
+            "Josh Downs",
+            "Jonathan Taylor",
+            "Saquon Barkley",
+            "Jonah Coleman"
+        ]
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 166,
+        "receiving_yards": 161,
+        "rushing_yards": 168,
+        "total_yards": 495,
+        "yet_to_play": [
+            "Ashton Jeanty",
+            "Ladd McConkey",
+            "Christian Watson",
+            "Matthew Golden"
+        ],
+        "in_play": [
+            "Joe Burrow",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "Rashee Rice",
+            "Tyler Warren",
+            "Dylan Sampson"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 138,
         "receiving_yards": 241,
@@ -18,53 +60,11 @@
         ]
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 149,
-        "receiving_yards": 119,
-        "rushing_yards": 191,
-        "total_yards": 459,
-        "yet_to_play": [
-            "James Cook",
-            "Tucker Kraft"
-        ],
-        "in_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "Drake London",
-            "Rome Odunze",
-            "Josh Downs",
-            "Jonathan Taylor",
-            "Saquon Barkley",
-            "Jonah Coleman"
-        ]
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 140,
-        "receiving_yards": 135,
-        "rushing_yards": 140,
-        "total_yards": 415,
-        "yet_to_play": [
-            "Ashton Jeanty",
-            "Ladd McConkey",
-            "Christian Watson",
-            "Matthew Golden"
-        ],
-        "in_play": [
-            "Joe Burrow",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "Rashee Rice",
-            "Tyler Warren",
-            "Dylan Sampson"
-        ]
-    },
-    {
         "owner": "Chad Hill",
-        "passing_yards": 169,
-        "receiving_yards": 147,
+        "passing_yards": 207,
+        "receiving_yards": 205,
         "rushing_yards": -1,
-        "total_yards": 315,
+        "total_yards": 411,
         "yet_to_play": [
             "Mike Washington",
             "Ty Johnson",
@@ -80,32 +80,11 @@
         ]
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 228,
-        "rushing_yards": 67,
-        "total_yards": 295,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Mike Evans",
-            "Kyren Williams"
-        ],
-        "in_play": [
-            "Sione Vaki",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Jaylen Waddle",
-            "Chig Okonkwo",
-            "Garrett Wilson"
-        ]
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 175,
-        "receiving_yards": 107,
+        "passing_yards": 180,
+        "receiving_yards": 127,
         "rushing_yards": 11,
-        "total_yards": 293,
+        "total_yards": 318,
         "yet_to_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
@@ -122,11 +101,32 @@
         ]
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 245,
+        "rushing_yards": 67,
+        "total_yards": 312,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Mike Evans",
+            "Kyren Williams"
+        ],
+        "in_play": [
+            "Sione Vaki",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Nico Collins",
+            "Jaylen Waddle",
+            "Chig Okonkwo",
+            "Garrett Wilson"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 208,
-        "rushing_yards": 77,
-        "total_yards": 285,
+        "receiving_yards": 213,
+        "rushing_yards": 84,
+        "total_yards": 297,
         "yet_to_play": [
             "Brock Purdy",
             "Zach Charbonnet"
@@ -180,9 +180,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 129,
+        "receiving_yards": 146,
         "rushing_yards": 47,
-        "total_yards": 176,
+        "total_yards": 193,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -222,8 +222,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 37,
-        "rushing_yards": 108,
-        "total_yards": 145,
+        "rushing_yards": 107,
+        "total_yards": 144,
         "yet_to_play": [
             "Josh Allen",
             "Jaylen Warren",
