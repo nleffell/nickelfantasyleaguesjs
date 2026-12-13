@@ -1,5 +1,20 @@
 [
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 222,
+        "receiving_yards": 307,
+        "rushing_yards": 271,
+        "total_yards": 800,
+        "yet_to_play": [
+            "Christian Watson",
+            "Matthew Golden"
+        ],
+        "in_play": [
+            "Ashton Jeanty",
+            "Ladd McConkey"
+        ]
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
         "receiving_yards": 258,
@@ -10,21 +25,6 @@
             "Tucker Kraft"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 222,
-        "receiving_yards": 307,
-        "rushing_yards": 264,
-        "total_yards": 793,
-        "yet_to_play": [
-            "Christian Watson",
-            "Matthew Golden"
-        ],
-        "in_play": [
-            "Ashton Jeanty",
-            "Ladd McConkey"
-        ]
     },
     {
         "owner": "Victor Dankens",
@@ -100,10 +100,10 @@
     },
     {
         "owner": "Brad Lowe",
-        "passing_yards": 8,
+        "passing_yards": 7,
         "receiving_yards": 328,
         "rushing_yards": 105,
-        "total_yards": 441,
+        "total_yards": 440,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -139,8 +139,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 123,
-        "rushing_yards": 124,
-        "total_yards": 247,
+        "rushing_yards": 125,
+        "total_yards": 248,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
@@ -156,8 +156,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 52,
-        "rushing_yards": 145,
-        "total_yards": 197,
+        "rushing_yards": 153,
+        "total_yards": 205,
         "yet_to_play": [
             "Josh Allen",
             "Jaylen Warren",
