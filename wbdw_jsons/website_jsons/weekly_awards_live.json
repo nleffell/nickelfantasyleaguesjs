@@ -2,9 +2,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 138,
-        "receiving_yards": 226,
+        "receiving_yards": 241,
         "rushing_yards": 60,
-        "total_yards": 424,
+        "total_yards": 439,
         "yet_to_play": [
             "George Kittle",
             "DK Metcalf"
@@ -41,9 +41,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 122,
-        "receiving_yards": 131,
+        "receiving_yards": 143,
         "rushing_yards": 112,
-        "total_yards": 365,
+        "total_yards": 377,
         "yet_to_play": [
             "Ashton Jeanty",
             "Ladd McConkey",
@@ -120,10 +120,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 132,
+        "passing_yards": 134,
         "receiving_yards": 107,
         "rushing_yards": 8,
-        "total_yards": 247,
+        "total_yards": 249,
         "yet_to_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
@@ -143,8 +143,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 143,
-        "rushing_yards": 93,
-        "total_yards": 236,
+        "rushing_yards": 97,
+        "total_yards": 240,
         "yet_to_play": [
             "Quentin Johnston"
         ],
@@ -160,8 +160,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 60,
         "receiving_yards": 90,
-        "rushing_yards": 22,
-        "total_yards": 172,
+        "rushing_yards": 31,
+        "total_yards": 181,
         "yet_to_play": [
             "Josh Jacobs",
             "Malik Nabers",
@@ -175,6 +175,27 @@
             "Kyle Pitts",
             "Makai Lemon",
             "Sam Roush"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 0,
+        "receiving_yards": 37,
+        "rushing_yards": 106,
+        "total_yards": 143,
+        "yet_to_play": [
+            "Josh Allen",
+            "Jaylen Warren",
+            "Khalil Shakir",
+            "Deebo Samuel",
+            "Brenton Strange",
+            "Cam Skattebo"
+        ],
+        "in_play": [
+            "Jacory Croskey-Merritt",
+            "Stefon Diggs",
+            "Audric Estime",
+            "Emmett Johnson"
         ]
     },
     {
@@ -201,9 +222,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 38,
+        "receiving_yards": 43,
         "rushing_yards": 81,
-        "total_yards": 119,
+        "total_yards": 124,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
@@ -216,27 +237,6 @@
             "Tony Pollard",
             "Travis Kelce",
             "Derrick Henry"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 0,
-        "receiving_yards": 37,
-        "rushing_yards": 50,
-        "total_yards": 87,
-        "yet_to_play": [
-            "Josh Allen",
-            "Jaylen Warren",
-            "Khalil Shakir",
-            "Deebo Samuel",
-            "Brenton Strange",
-            "Cam Skattebo"
-        ],
-        "in_play": [
-            "Jacory Croskey-Merritt",
-            "Stefon Diggs",
-            "Audric Estime",
-            "Emmett Johnson"
         ]
     }
 ]
