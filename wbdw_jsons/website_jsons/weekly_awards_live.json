@@ -2,9 +2,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 222,
-        "receiving_yards": 341,
+        "receiving_yards": 344,
         "rushing_yards": 285,
-        "total_yards": 848,
+        "total_yards": 851,
         "yet_to_play": [
             "Christian Watson",
             "Matthew Golden"
@@ -42,9 +42,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 191,
-        "receiving_yards": 329,
-        "rushing_yards": 162,
-        "total_yards": 682,
+        "receiving_yards": 347,
+        "rushing_yards": 166,
+        "total_yards": 704,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -53,16 +53,33 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 54,
+        "passing_yards": 84,
         "receiving_yards": 348,
         "rushing_yards": 197,
-        "total_yards": 599,
+        "total_yards": 629,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
             "Omarion Hampton",
             "Blake Corum",
             "Tre Tucker"
+        ]
+    },
+    {
+        "owner": "Kyle Nester",
+        "passing_yards": 254,
+        "receiving_yards": 309,
+        "rushing_yards": 33,
+        "total_yards": 596,
+        "yet_to_play": [
+            "Pat Freiermuth"
+        ],
+        "in_play": [
+            "Tyrone Tracy",
+            "Jaxon Smith-Njigba",
+            "Brock Bowers",
+            "Colby Parkinson",
+            "AJ Barner"
         ]
     },
     {
@@ -77,23 +94,6 @@
         "in_play": [
             "Mike Washington",
             "Tyler Higbee"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 254,
-        "receiving_yards": 297,
-        "rushing_yards": 33,
-        "total_yards": 584,
-        "yet_to_play": [
-            "Pat Freiermuth"
-        ],
-        "in_play": [
-            "Tyrone Tracy",
-            "Jaxon Smith-Njigba",
-            "Brock Bowers",
-            "Colby Parkinson",
-            "AJ Barner"
         ]
     },
     {
