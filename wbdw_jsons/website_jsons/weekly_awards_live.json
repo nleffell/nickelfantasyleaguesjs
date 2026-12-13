@@ -2,9 +2,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 222,
-        "receiving_yards": 344,
+        "receiving_yards": 367,
         "rushing_yards": 285,
-        "total_yards": 851,
+        "total_yards": 874,
         "yet_to_play": [
             "Christian Watson",
             "Matthew Golden"
@@ -43,8 +43,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 191,
         "receiving_yards": 347,
-        "rushing_yards": 166,
-        "total_yards": 704,
+        "rushing_yards": 174,
+        "total_yards": 712,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -53,10 +53,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 84,
+        "passing_yards": 104,
         "receiving_yards": 348,
-        "rushing_yards": 197,
-        "total_yards": 629,
+        "rushing_yards": 199,
+        "total_yards": 651,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -68,9 +68,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 254,
-        "receiving_yards": 309,
+        "receiving_yards": 329,
         "rushing_yards": 33,
-        "total_yards": 596,
+        "total_yards": 616,
         "yet_to_play": [
             "Pat Freiermuth"
         ],
@@ -113,9 +113,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 336,
+        "receiving_yards": 340,
         "rushing_yards": 142,
-        "total_yards": 478,
+        "total_yards": 482,
         "yet_to_play": [],
         "in_play": [
             "Quentin Johnston"
@@ -139,8 +139,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 206,
-        "rushing_yards": 167,
-        "total_yards": 373,
+        "rushing_yards": 173,
+        "total_yards": 379,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
