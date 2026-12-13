@@ -3,8 +3,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 138,
         "receiving_yards": 241,
-        "rushing_yards": 60,
-        "total_yards": 439,
+        "rushing_yards": 84,
+        "total_yards": 463,
         "yet_to_play": [
             "George Kittle",
             "DK Metcalf"
@@ -21,8 +21,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 140,
         "receiving_yards": 114,
-        "rushing_yards": 158,
-        "total_yards": 412,
+        "rushing_yards": 186,
+        "total_yards": 440,
         "yet_to_play": [
             "James Cook",
             "Tucker Kraft"
@@ -143,8 +143,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 143,
-        "rushing_yards": 97,
-        "total_yards": 240,
+        "rushing_yards": 111,
+        "total_yards": 254,
         "yet_to_play": [
             "Quentin Johnston"
         ],
@@ -158,10 +158,10 @@
     },
     {
         "owner": "Nick Leffell",
-        "passing_yards": 60,
+        "passing_yards": 125,
         "receiving_yards": 90,
         "rushing_yards": 31,
-        "total_yards": 181,
+        "total_yards": 246,
         "yet_to_play": [
             "Josh Jacobs",
             "Malik Nabers",
@@ -178,11 +178,31 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 91,
+        "rushing_yards": 83,
+        "total_yards": 174,
+        "yet_to_play": [
+            "Jordan Love",
+            "Christian McCaffrey",
+            "Jakobi Meyers",
+            "Konata Mumpfield",
+            "DJ Moore",
+            "Isaiah Likely"
+        ],
+        "in_play": [
+            "Tony Pollard",
+            "Travis Kelce",
+            "Derrick Henry"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 125,
+        "receiving_yards": 129,
         "rushing_yards": 43,
-        "total_yards": 168,
+        "total_yards": 172,
         "yet_to_play": [
             "Sam Darnold",
             "Omarion Hampton",
@@ -217,26 +237,6 @@
             "Stefon Diggs",
             "Audric Estime",
             "Emmett Johnson"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 43,
-        "rushing_yards": 81,
-        "total_yards": 124,
-        "yet_to_play": [
-            "Jordan Love",
-            "Christian McCaffrey",
-            "Jakobi Meyers",
-            "Konata Mumpfield",
-            "DJ Moore",
-            "Isaiah Likely"
-        ],
-        "in_play": [
-            "Tony Pollard",
-            "Travis Kelce",
-            "Derrick Henry"
         ]
     }
 ]
