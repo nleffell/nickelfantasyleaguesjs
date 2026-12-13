@@ -21,8 +21,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 140,
         "receiving_yards": 114,
-        "rushing_yards": 156,
-        "total_yards": 410,
+        "rushing_yards": 157,
+        "total_yards": 411,
         "yet_to_play": [
             "James Cook",
             "Tucker Kraft"
@@ -62,9 +62,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 177,
-        "receiving_yards": 134,
-        "rushing_yards": 0,
-        "total_yards": 311,
+        "receiving_yards": 147,
+        "rushing_yards": -2,
+        "total_yards": 322,
         "yet_to_play": [
             "Mike Washington",
             "Ty Johnson",
@@ -77,6 +77,27 @@
             "Luther Burden",
             "Tommy Tremble",
             "Calvin Ridley"
+        ]
+    },
+    {
+        "owner": "Kyle Nester",
+        "passing_yards": 164,
+        "receiving_yards": 107,
+        "rushing_yards": 11,
+        "total_yards": 282,
+        "yet_to_play": [
+            "Tyrone Tracy",
+            "Jaxon Smith-Njigba",
+            "Brock Bowers",
+            "Colby Parkinson",
+            "AJ Barner",
+            "Pat Freiermuth"
+        ],
+        "in_play": [
+            "C.J. Stroud",
+            "Salvon Ahmed",
+            "Jameson Williams",
+            "Tetairoa McMillan"
         ]
     },
     {
@@ -119,27 +140,6 @@
         ]
     },
     {
-        "owner": "Kyle Nester",
-        "passing_yards": 134,
-        "receiving_yards": 107,
-        "rushing_yards": 8,
-        "total_yards": 249,
-        "yet_to_play": [
-            "Tyrone Tracy",
-            "Jaxon Smith-Njigba",
-            "Brock Bowers",
-            "Colby Parkinson",
-            "AJ Barner",
-            "Pat Freiermuth"
-        ],
-        "in_play": [
-            "C.J. Stroud",
-            "Salvon Ahmed",
-            "Jameson Williams",
-            "Tetairoa McMillan"
-        ]
-    },
-    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 143,
@@ -178,6 +178,27 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 125,
+        "rushing_yards": 43,
+        "total_yards": 168,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Omarion Hampton",
+            "Blake Corum",
+            "Tre Tucker"
+        ],
+        "in_play": [
+            "Kyle Monangai",
+            "Carnell Tate",
+            "Tank Dell",
+            "Pat Bryant",
+            "Sam LaPorta",
+            "Harold Fannin"
+        ]
+    },
+    {
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 37,
@@ -196,27 +217,6 @@
             "Stefon Diggs",
             "Audric Estime",
             "Emmett Johnson"
-        ]
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": 83,
-        "rushing_yards": 43,
-        "total_yards": 126,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Tre Tucker"
-        ],
-        "in_play": [
-            "Kyle Monangai",
-            "Carnell Tate",
-            "Tank Dell",
-            "Pat Bryant",
-            "Sam LaPorta",
-            "Harold Fannin"
         ]
     },
     {
