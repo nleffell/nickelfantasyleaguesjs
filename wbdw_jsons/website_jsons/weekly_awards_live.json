@@ -86,8 +86,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 54,
         "receiving_yards": 329,
-        "rushing_yards": 198,
-        "total_yards": 581,
+        "rushing_yards": 197,
+        "total_yards": 580,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -99,9 +99,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 243,
-        "receiving_yards": 188,
+        "receiving_yards": 221,
         "rushing_yards": 84,
-        "total_yards": 515,
+        "total_yards": 548,
         "yet_to_play": [
             "Josh Jacobs",
             "Germie Bernard"
