@@ -1,10 +1,31 @@
 [
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 257,
+        "receiving_yards": 249,
+        "rushing_yards": 246,
+        "total_yards": 752,
+        "yet_to_play": [
+            "James Cook",
+            "Tucker Kraft"
+        ],
+        "in_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "Drake London",
+            "Rome Odunze",
+            "Josh Downs",
+            "Jonathan Taylor",
+            "Saquon Barkley",
+            "Jonah Coleman"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 284,
-        "receiving_yards": 331,
+        "receiving_yards": 342,
         "rushing_yards": 96,
-        "total_yards": 711,
+        "total_yards": 722,
         "yet_to_play": [
             "George Kittle",
             "DK Metcalf"
@@ -39,32 +60,11 @@
         ]
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 242,
-        "receiving_yards": 210,
-        "rushing_yards": 242,
-        "total_yards": 694,
-        "yet_to_play": [
-            "James Cook",
-            "Tucker Kraft"
-        ],
-        "in_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "Drake London",
-            "Rome Odunze",
-            "Josh Downs",
-            "Jonathan Taylor",
-            "Saquon Barkley",
-            "Jonah Coleman"
-        ]
-    },
-    {
         "owner": "Chad Hill",
-        "passing_yards": 270,
+        "passing_yards": 281,
         "receiving_yards": 209,
         "rushing_yards": -1,
-        "total_yards": 478,
+        "total_yards": 489,
         "yet_to_play": [
             "Mike Washington",
             "Ty Johnson",
@@ -81,10 +81,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 207,
+        "passing_yards": 237,
         "receiving_yards": 166,
         "rushing_yards": 29,
-        "total_yards": 402,
+        "total_yards": 432,
         "yet_to_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
@@ -102,10 +102,10 @@
     },
     {
         "owner": "Nick Leffell",
-        "passing_yards": 197,
-        "receiving_yards": 118,
+        "passing_yards": 222,
+        "receiving_yards": 123,
         "rushing_yards": 71,
-        "total_yards": 386,
+        "total_yards": 416,
         "yet_to_play": [
             "Josh Jacobs",
             "Malik Nabers",
@@ -124,9 +124,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 272,
-        "rushing_yards": 87,
-        "total_yards": 359,
+        "receiving_yards": 286,
+        "rushing_yards": 91,
+        "total_yards": 377,
         "yet_to_play": [
             "Brock Purdy",
             "Zach Charbonnet"
@@ -202,8 +202,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 102,
-        "rushing_yards": 114,
-        "total_yards": 216,
+        "rushing_yards": 115,
+        "total_yards": 217,
         "yet_to_play": [
             "Jordan Love",
             "Christian McCaffrey",
