@@ -37,8 +37,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 44,
-        "rushing_yards": 34,
-        "total_yards": 78,
+        "rushing_yards": 39,
+        "total_yards": 83,
         "yet_to_play": [
             "Denzel Boston",
             "Elic Ayomanor",
@@ -52,9 +52,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 0,
-        "receiving_yards": 48,
+        "receiving_yards": 50,
         "rushing_yards": 0,
-        "total_yards": 48,
+        "total_yards": 50,
         "yet_to_play": [
             "Bryce Young",
             "Mike Washington",
@@ -88,6 +88,66 @@
         "in_play": []
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 0,
+        "receiving_yards": 11,
+        "rushing_yards": 5,
+        "total_yards": 16,
+        "yet_to_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "James Cook",
+            "Drake London",
+            "Rome Odunze",
+            "Josh Downs",
+            "Tucker Kraft",
+            "Jonathan Taylor",
+            "Saquon Barkley",
+            "Jonah Coleman"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 4,
+        "rushing_yards": 3,
+        "total_yards": 7,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Sione Vaki",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Nico Collins",
+            "Jaylen Waddle",
+            "Chig Okonkwo",
+            "Mike Evans",
+            "Kyren Williams",
+            "Garrett Wilson"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 4,
+        "receiving_yards": 0,
+        "rushing_yards": 0,
+        "total_yards": 4,
+        "yet_to_play": [
+            "Joe Burrow",
+            "Ashton Jeanty",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "Ladd McConkey",
+            "Rashee Rice",
+            "Tyler Warren",
+            "Christian Watson",
+            "Matthew Golden",
+            "Dylan Sampson"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -108,26 +168,6 @@
         "in_play": []
     },
     {
-        "owner": "Ryan Shannon",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Joe Burrow",
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "Ladd McConkey",
-            "Rashee Rice",
-            "Tyler Warren",
-            "Christian Watson",
-            "Matthew Golden",
-            "Dylan Sampson"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -144,46 +184,6 @@
             "Audric Estime",
             "Emmett Johnson",
             "Cam Skattebo"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "James Cook",
-            "Drake London",
-            "Rome Odunze",
-            "Josh Downs",
-            "Tucker Kraft",
-            "Jonathan Taylor",
-            "Saquon Barkley",
-            "Jonah Coleman"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Sione Vaki",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Jaylen Waddle",
-            "Chig Okonkwo",
-            "Mike Evans",
-            "Kyren Williams",
-            "Garrett Wilson"
         ],
         "in_play": []
     },
