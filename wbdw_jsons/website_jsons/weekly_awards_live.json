@@ -29,9 +29,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 303,
-        "receiving_yards": 358,
+        "receiving_yards": 365,
         "rushing_yards": 104,
-        "total_yards": 765,
+        "total_yards": 772,
         "yet_to_play": [
             "DK Metcalf"
         ],
@@ -41,10 +41,10 @@
     },
     {
         "owner": "Brad Lowe",
-        "passing_yards": 191,
+        "passing_yards": 204,
         "receiving_yards": 347,
-        "rushing_yards": 174,
-        "total_yards": 712,
+        "rushing_yards": 177,
+        "total_yards": 728,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -55,8 +55,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 104,
         "receiving_yards": 348,
-        "rushing_yards": 206,
-        "total_yards": 658,
+        "rushing_yards": 219,
+        "total_yards": 671,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -139,8 +139,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 206,
-        "rushing_yards": 173,
-        "total_yards": 379,
+        "rushing_yards": 178,
+        "total_yards": 384,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
