@@ -3,8 +3,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 222,
         "receiving_yards": 313,
-        "rushing_yards": 271,
-        "total_yards": 806,
+        "rushing_yards": 284,
+        "total_yards": 819,
         "yet_to_play": [
             "Christian Watson",
             "Matthew Golden"
@@ -67,10 +67,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 33,
-        "receiving_yards": 322,
+        "passing_yards": 43,
+        "receiving_yards": 329,
         "rushing_yards": 198,
-        "total_yards": 553,
+        "total_yards": 570,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -113,9 +113,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 300,
+        "receiving_yards": 336,
         "rushing_yards": 142,
-        "total_yards": 442,
+        "total_yards": 478,
         "yet_to_play": [],
         "in_play": [
             "Quentin Johnston"
@@ -139,8 +139,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 167,
-        "rushing_yards": 152,
-        "total_yards": 319,
+        "rushing_yards": 167,
+        "total_yards": 334,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
