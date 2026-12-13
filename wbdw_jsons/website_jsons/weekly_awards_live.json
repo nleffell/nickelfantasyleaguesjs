@@ -10,9 +10,22 @@
             "Tucker Kraft"
         ],
         "in_play": [
-            "Kenneth Walker",
-            "Rome Odunze",
             "Jonah Coleman"
+        ]
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 217,
+        "receiving_yards": 307,
+        "rushing_yards": 239,
+        "total_yards": 763,
+        "yet_to_play": [
+            "Christian Watson",
+            "Matthew Golden"
+        ],
+        "in_play": [
+            "Ashton Jeanty",
+            "Ladd McConkey"
         ]
     },
     {
@@ -27,46 +40,39 @@
         ],
         "in_play": [
             "Justice Hill",
-            "Travis Etienne",
             "Zay Flowers"
-        ]
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 217,
-        "receiving_yards": 288,
-        "rushing_yards": 239,
-        "total_yards": 744,
-        "yet_to_play": [
-            "Christian Watson",
-            "Matthew Golden"
-        ],
-        "in_play": [
-            "Joe Burrow",
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "Ladd McConkey",
-            "Rashee Rice"
         ]
     },
     {
         "owner": "Chad Hill",
         "passing_yards": 312,
-        "receiving_yards": 222,
+        "receiving_yards": 223,
         "rushing_yards": -3,
-        "total_yards": 531,
+        "total_yards": 532,
         "yet_to_play": [
             "Ty Johnson",
             "Tyler Higbee"
         ],
         "in_play": [
-            "Bryce Young",
             "Mike Washington",
-            "Jordyn Tyson",
-            "Adonai Mitchell",
-            "Luther Burden",
-            "Tommy Tremble"
+            "Adonai Mitchell"
+        ]
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 243,
+        "receiving_yards": 172,
+        "rushing_yards": 84,
+        "total_yards": 499,
+        "yet_to_play": [
+            "Josh Jacobs",
+            "Malik Nabers",
+            "Germie Bernard"
+        ],
+        "in_play": [
+            "Braelon Allen",
+            "Emeka Egbuka",
+            "Omar Cooper"
         ]
     },
     {
@@ -83,29 +89,7 @@
             "Pat Freiermuth"
         ],
         "in_play": [
-            "C.J. Stroud",
-            "Salvon Ahmed",
-            "Tetairoa McMillan",
             "Brock Bowers"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 243,
-        "receiving_yards": 156,
-        "rushing_yards": 84,
-        "total_yards": 483,
-        "yet_to_play": [
-            "Josh Jacobs",
-            "Malik Nabers",
-            "Germie Bernard"
-        ],
-        "in_play": [
-            "Patrick Mahomes",
-            "Braelon Allen",
-            "Emeka Egbuka",
-            "Omar Cooper",
-            "Sam Roush"
         ]
     },
     {
@@ -119,11 +103,7 @@
             "Zach Charbonnet"
         ],
         "in_play": [
-            "Bucky Irving",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Samaje Perine"
+            "Bucky Irving"
         ]
     },
     {
@@ -137,9 +117,7 @@
             "Blake Corum"
         ],
         "in_play": [
-            "Kyle Monangai",
             "Omarion Hampton",
-            "Tank Dell",
             "Pat Bryant",
             "Tre Tucker"
         ]
@@ -156,10 +134,7 @@
             "Kyren Williams"
         ],
         "in_play": [
-            "Ja'Marr Chase",
-            "Nico Collins",
             "Jaylen Waddle",
-            "Chig Okonkwo",
             "Garrett Wilson"
         ]
     },
@@ -171,7 +146,6 @@
         "total_yards": 357,
         "yet_to_play": [],
         "in_play": [
-            "Woody Marks",
             "Quentin Johnston",
             "Breece Hall"
         ]
@@ -191,7 +165,6 @@
             "Isaiah Likely"
         ],
         "in_play": [
-            "Travis Kelce",
             "Derrick Henry"
         ]
     },
@@ -209,11 +182,6 @@
             "Brenton Strange",
             "Cam Skattebo"
         ],
-        "in_play": [
-            "Jacory Croskey-Merritt",
-            "Stefon Diggs",
-            "Audric Estime",
-            "Emmett Johnson"
-        ]
+        "in_play": []
     }
 ]
