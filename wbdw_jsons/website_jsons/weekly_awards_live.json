@@ -57,8 +57,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 89,
         "receiving_yards": 329,
-        "rushing_yards": 112,
-        "total_yards": 530,
+        "rushing_yards": 128,
+        "total_yards": 546,
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy",
@@ -68,9 +68,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 254,
-        "receiving_yards": 233,
+        "receiving_yards": 251,
         "rushing_yards": 32,
-        "total_yards": 519,
+        "total_yards": 537,
         "yet_to_play": [
             "Pat Freiermuth"
         ],
@@ -84,10 +84,10 @@
     },
     {
         "owner": "Patrick Neafsey",
-        "passing_yards": 16,
+        "passing_yards": 34,
         "receiving_yards": 322,
-        "rushing_yards": 176,
-        "total_yards": 514,
+        "rushing_yards": 180,
+        "total_yards": 536,
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
@@ -139,8 +139,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 109,
-        "rushing_yards": 176,
-        "total_yards": 285,
+        "rushing_yards": 175,
+        "total_yards": 284,
         "yet_to_play": [
             "Josh Allen",
             "Jaylen Warren",
@@ -156,8 +156,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 152,
-        "rushing_yards": 129,
-        "total_yards": 281,
+        "rushing_yards": 130,
+        "total_yards": 282,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
