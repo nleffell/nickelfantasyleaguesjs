@@ -2,9 +2,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 222,
-        "receiving_yards": 442,
+        "receiving_yards": 457,
         "rushing_yards": 293,
-        "total_yards": 957,
+        "total_yards": 972,
         "yet_to_play": [],
         "in_play": [
             "Christian Watson",
@@ -65,10 +65,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 160,
+        "passing_yards": 188,
         "receiving_yards": 318,
         "rushing_yards": 187,
-        "total_yards": 665,
+        "total_yards": 693,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
@@ -91,9 +91,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 243,
-        "receiving_yards": 236,
-        "rushing_yards": 129,
-        "total_yards": 608,
+        "receiving_yards": 248,
+        "rushing_yards": 136,
+        "total_yards": 627,
         "yet_to_play": [
             "Germie Bernard"
         ],
