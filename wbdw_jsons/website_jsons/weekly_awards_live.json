@@ -12,6 +12,18 @@
         ]
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 286,
+        "receiving_yards": 319,
+        "rushing_yards": 282,
+        "total_yards": 887,
+        "yet_to_play": [],
+        "in_play": [
+            "James Cook",
+            "Tucker Kraft"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 234,
         "receiving_yards": 416,
@@ -19,18 +31,6 @@
         "total_yards": 877,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 286,
-        "receiving_yards": 319,
-        "rushing_yards": 267,
-        "total_yards": 872,
-        "yet_to_play": [],
-        "in_play": [
-            "James Cook",
-            "Tucker Kraft"
-        ]
     },
     {
         "owner": "Kyle Nester",
@@ -78,8 +78,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 236,
-        "rushing_yards": 117,
-        "total_yards": 596,
+        "rushing_yards": 120,
+        "total_yards": 599,
         "yet_to_play": [
             "Germie Bernard"
         ],
@@ -123,10 +123,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 37,
-        "receiving_yards": 140,
+        "passing_yards": 48,
+        "receiving_yards": 145,
         "rushing_yards": 189,
-        "total_yards": 366,
+        "total_yards": 382,
         "yet_to_play": [
             "Jaylen Warren",
             "Brenton Strange"
