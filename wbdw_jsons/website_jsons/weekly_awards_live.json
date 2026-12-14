@@ -14,9 +14,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
-        "receiving_yards": 318,
+        "receiving_yards": 326,
         "rushing_yards": 342,
-        "total_yards": 946,
+        "total_yards": 954,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -103,10 +103,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 194,
-        "receiving_yards": 201,
+        "passing_yards": 207,
+        "receiving_yards": 206,
         "rushing_yards": 196,
-        "total_yards": 591,
+        "total_yards": 609,
         "yet_to_play": [
             "Jaylen Warren",
             "Brenton Strange"
