@@ -15,6 +15,20 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 234,
+        "receiving_yards": 393,
+        "rushing_yards": 224,
+        "total_yards": 851,
+        "yet_to_play": [],
+        "in_play": [
+            "Sam Darnold",
+            "Omarion Hampton",
+            "Blake Corum",
+            "Tre Tucker"
+        ]
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
         "receiving_yards": 258,
@@ -40,17 +54,20 @@
         ]
     },
     {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 145,
-        "receiving_yards": 393,
-        "rushing_yards": 224,
-        "total_yards": 762,
-        "yet_to_play": [],
+        "owner": "Kyle Nester",
+        "passing_yards": 254,
+        "receiving_yards": 472,
+        "rushing_yards": 33,
+        "total_yards": 759,
+        "yet_to_play": [
+            "Pat Freiermuth"
+        ],
         "in_play": [
-            "Sam Darnold",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Tre Tucker"
+            "Tyrone Tracy",
+            "Jaxon Smith-Njigba",
+            "Brock Bowers",
+            "Colby Parkinson",
+            "AJ Barner"
         ]
     },
     {
@@ -63,23 +80,6 @@
         "in_play": [
             "Brock Purdy",
             "Zach Charbonnet"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 254,
-        "receiving_yards": 383,
-        "rushing_yards": 33,
-        "total_yards": 670,
-        "yet_to_play": [
-            "Pat Freiermuth"
-        ],
-        "in_play": [
-            "Tyrone Tracy",
-            "Jaxon Smith-Njigba",
-            "Brock Bowers",
-            "Colby Parkinson",
-            "AJ Barner"
         ]
     },
     {
@@ -122,6 +122,23 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 245,
+        "rushing_yards": 196,
+        "total_yards": 441,
+        "yet_to_play": [
+            "Jordan Love",
+            "Jakobi Meyers",
+            "DJ Moore"
+        ],
+        "in_play": [
+            "Christian McCaffrey",
+            "Konata Mumpfield",
+            "Isaiah Likely"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 327,
@@ -133,23 +150,6 @@
         "in_play": [
             "Mike Evans",
             "Kyren Williams"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 212,
-        "rushing_yards": 196,
-        "total_yards": 408,
-        "yet_to_play": [
-            "Jordan Love",
-            "Jakobi Meyers",
-            "DJ Moore"
-        ],
-        "in_play": [
-            "Christian McCaffrey",
-            "Konata Mumpfield",
-            "Isaiah Likely"
         ]
     },
     {
