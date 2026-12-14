@@ -9,10 +9,7 @@
             "Christian Watson",
             "Matthew Golden"
         ],
-        "in_play": [
-            "Ashton Jeanty",
-            "Ladd McConkey"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -23,9 +20,7 @@
         "yet_to_play": [],
         "in_play": [
             "Sam Darnold",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Tre Tucker"
+            "Blake Corum"
         ]
     },
     {
@@ -52,7 +47,6 @@
         "in_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
-            "Brock Bowers",
             "Colby Parkinson",
             "AJ Barner"
         ]
@@ -85,14 +79,13 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 312,
-        "receiving_yards": 248,
+        "receiving_yards": 260,
         "rushing_yards": 55,
-        "total_yards": 615,
+        "total_yards": 627,
         "yet_to_play": [
             "Ty Johnson"
         ],
         "in_play": [
-            "Mike Washington",
             "Tyler Higbee"
         ]
     },
@@ -117,16 +110,14 @@
         "rushing_yards": 142,
         "total_yards": 483,
         "yet_to_play": [],
-        "in_play": [
-            "Quentin Johnston"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 245,
+        "receiving_yards": 268,
         "rushing_yards": 195,
-        "total_yards": 440,
+        "total_yards": 463,
         "yet_to_play": [
             "Jordan Love",
             "Jakobi Meyers",
