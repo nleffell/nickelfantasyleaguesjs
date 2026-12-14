@@ -66,9 +66,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 153,
-        "receiving_yards": 304,
+        "receiving_yards": 316,
         "rushing_yards": 188,
-        "total_yards": 645,
+        "total_yards": 657,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
@@ -102,20 +102,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 341,
-        "rushing_yards": 142,
-        "total_yards": 483,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "TJ Pickeral",
-        "passing_yards": 92,
-        "receiving_yards": 156,
+        "passing_yards": 119,
+        "receiving_yards": 171,
         "rushing_yards": 194,
-        "total_yards": 442,
+        "total_yards": 484,
         "yet_to_play": [
             "Jaylen Warren",
             "Brenton Strange"
@@ -124,6 +115,15 @@
             "Josh Allen",
             "Khalil Shakir"
         ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 341,
+        "rushing_yards": 142,
+        "total_yards": 483,
+        "yet_to_play": [],
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
