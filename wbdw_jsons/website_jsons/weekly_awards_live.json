@@ -6,10 +6,7 @@
         "rushing_yards": 293,
         "total_yards": 1028,
         "yet_to_play": [],
-        "in_play": [
-            "Christian Watson",
-            "Matthew Golden"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brian Fuquay",
@@ -18,10 +15,7 @@
         "rushing_yards": 348,
         "total_yards": 960,
         "yet_to_play": [],
-        "in_play": [
-            "James Cook",
-            "Tucker Kraft"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -41,10 +35,7 @@
         "yet_to_play": [
             "Jakobi Meyers"
         ],
-        "in_play": [
-            "Jordan Love",
-            "DJ Moore"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
@@ -87,10 +78,7 @@
             "Jaylen Warren",
             "Brenton Strange"
         ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -101,9 +89,7 @@
         "yet_to_play": [
             "Germie Bernard"
         ],
-        "in_play": [
-            "Josh Jacobs"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -112,9 +98,7 @@
         "rushing_yards": 56,
         "total_yards": 628,
         "yet_to_play": [],
-        "in_play": [
-            "Ty Johnson"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
