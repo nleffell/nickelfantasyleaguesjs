@@ -23,9 +23,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
-        "receiving_yards": 307,
+        "receiving_yards": 319,
         "rushing_yards": 267,
-        "total_yards": 860,
+        "total_yards": 872,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -78,8 +78,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 236,
-        "rushing_yards": 118,
-        "total_yards": 597,
+        "rushing_yards": 117,
+        "total_yards": 596,
         "yet_to_play": [
             "Germie Bernard"
         ],
@@ -89,10 +89,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 47,
+        "passing_yards": 59,
         "receiving_yards": 286,
         "rushing_yards": 187,
-        "total_yards": 520,
+        "total_yards": 532,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
