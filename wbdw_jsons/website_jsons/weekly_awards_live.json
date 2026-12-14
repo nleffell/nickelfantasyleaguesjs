@@ -35,9 +35,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 259,
-        "receiving_yards": 357,
+        "receiving_yards": 366,
         "rushing_yards": 187,
-        "total_yards": 803,
+        "total_yards": 812,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
@@ -79,10 +79,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 247,
+        "passing_yards": 256,
         "receiving_yards": 207,
-        "rushing_yards": 227,
-        "total_yards": 681,
+        "rushing_yards": 232,
+        "total_yards": 695,
         "yet_to_play": [
             "Jaylen Warren",
             "Brenton Strange"
