@@ -33,6 +33,20 @@
         "in_play": []
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 259,
+        "receiving_yards": 342,
+        "rushing_yards": 187,
+        "total_yards": 788,
+        "yet_to_play": [
+            "Jakobi Meyers"
+        ],
+        "in_play": [
+            "Jordan Love",
+            "DJ Moore"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 254,
         "receiving_yards": 494,
@@ -42,20 +56,6 @@
             "Pat Freiermuth"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 252,
-        "receiving_yards": 342,
-        "rushing_yards": 187,
-        "total_yards": 781,
-        "yet_to_play": [
-            "Jakobi Meyers"
-        ],
-        "in_play": [
-            "Jordan Love",
-            "DJ Moore"
-        ]
     },
     {
         "owner": "Victor Dankens",
@@ -81,8 +81,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 253,
-        "rushing_yards": 159,
-        "total_yards": 655,
+        "rushing_yards": 160,
+        "total_yards": 656,
         "yet_to_play": [
             "Germie Bernard"
         ],
