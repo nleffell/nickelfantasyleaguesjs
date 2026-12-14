@@ -64,6 +64,20 @@
         "in_play": []
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 153,
+        "receiving_yards": 304,
+        "rushing_yards": 188,
+        "total_yards": 645,
+        "yet_to_play": [
+            "Jakobi Meyers"
+        ],
+        "in_play": [
+            "Jordan Love",
+            "DJ Moore"
+        ]
+    },
+    {
         "owner": "Chad Hill",
         "passing_yards": 312,
         "receiving_yards": 260,
@@ -72,20 +86,6 @@
         "yet_to_play": [],
         "in_play": [
             "Ty Johnson"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 153,
-        "receiving_yards": 286,
-        "rushing_yards": 188,
-        "total_yards": 627,
-        "yet_to_play": [
-            "Jakobi Meyers"
-        ],
-        "in_play": [
-            "Jordan Love",
-            "DJ Moore"
         ]
     },
     {
@@ -111,6 +111,21 @@
         "in_play": []
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 92,
+        "receiving_yards": 156,
+        "rushing_yards": 194,
+        "total_yards": 442,
+        "yet_to_play": [
+            "Jaylen Warren",
+            "Brenton Strange"
+        ],
+        "in_play": [
+            "Josh Allen",
+            "Khalil Shakir"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 327,
@@ -120,20 +135,5 @@
             "Trevor Lawrence"
         ],
         "in_play": []
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 68,
-        "receiving_yards": 150,
-        "rushing_yards": 185,
-        "total_yards": 403,
-        "yet_to_play": [
-            "Jaylen Warren",
-            "Brenton Strange"
-        ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir"
-        ]
     }
 ]
