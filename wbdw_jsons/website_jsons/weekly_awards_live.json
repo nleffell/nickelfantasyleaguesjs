@@ -5,11 +5,11 @@
         "receiving_yards": 371,
         "rushing_yards": 293,
         "total_yards": 886,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Christian Watson",
             "Matthew Golden"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Patrick Neafsey",
@@ -23,14 +23,14 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
-        "receiving_yards": 258,
+        "receiving_yards": 276,
         "rushing_yards": 252,
-        "total_yards": 796,
-        "yet_to_play": [
+        "total_yards": 814,
+        "yet_to_play": [],
+        "in_play": [
             "James Cook",
             "Tucker Kraft"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Kyle Nester",
@@ -69,22 +69,23 @@
         "receiving_yards": 260,
         "rushing_yards": 55,
         "total_yards": 627,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Ty Johnson"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 238,
-        "rushing_yards": 84,
-        "total_yards": 565,
+        "rushing_yards": 88,
+        "total_yards": 569,
         "yet_to_play": [
-            "Josh Jacobs",
             "Germie Bernard"
         ],
-        "in_play": []
+        "in_play": [
+            "Josh Jacobs"
+        ]
     },
     {
         "owner": "Jon Knicely",
@@ -97,16 +98,17 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 0,
+        "passing_yards": 18,
         "receiving_yards": 264,
         "rushing_yards": 195,
-        "total_yards": 459,
+        "total_yards": 477,
         "yet_to_play": [
-            "Jordan Love",
-            "Jakobi Meyers",
-            "DJ Moore"
+            "Jakobi Meyers"
         ],
-        "in_play": []
+        "in_play": [
+            "Jordan Love",
+            "DJ Moore"
+        ]
     },
     {
         "owner": "Nick Janowicz",
@@ -126,11 +128,12 @@
         "rushing_yards": 189,
         "total_yards": 324,
         "yet_to_play": [
-            "Josh Allen",
             "Jaylen Warren",
-            "Khalil Shakir",
             "Brenton Strange"
         ],
-        "in_play": []
+        "in_play": [
+            "Josh Allen",
+            "Khalil Shakir"
+        ]
     }
 ]
