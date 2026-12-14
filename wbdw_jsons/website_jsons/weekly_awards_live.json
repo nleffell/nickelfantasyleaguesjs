@@ -23,9 +23,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 286,
-        "receiving_yards": 276,
-        "rushing_yards": 252,
-        "total_yards": 814,
+        "receiving_yards": 289,
+        "rushing_yards": 268,
+        "total_yards": 843,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -88,20 +88,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 341,
-        "rushing_yards": 142,
-        "total_yards": 483,
-        "yet_to_play": [],
-        "in_play": []
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 18,
-        "receiving_yards": 268,
-        "rushing_yards": 191,
-        "total_yards": 477,
+        "receiving_yards": 286,
+        "rushing_yards": 187,
+        "total_yards": 491,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
@@ -109,6 +100,15 @@
             "Jordan Love",
             "DJ Moore"
         ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 341,
+        "rushing_yards": 142,
+        "total_yards": 483,
+        "yet_to_play": [],
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -123,10 +123,10 @@
     },
     {
         "owner": "TJ Pickeral",
-        "passing_yards": 0,
+        "passing_yards": 31,
         "receiving_yards": 139,
         "rushing_yards": 189,
-        "total_yards": 328,
+        "total_yards": 359,
         "yet_to_play": [
             "Jaylen Warren",
             "Brenton Strange"
