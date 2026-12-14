@@ -19,8 +19,7 @@
         "total_yards": 877,
         "yet_to_play": [],
         "in_play": [
-            "Sam Darnold",
-            "Blake Corum"
+            "Sam Darnold"
         ]
     },
     {
@@ -47,7 +46,6 @@
         "in_play": [
             "Tyrone Tracy",
             "Jaxon Smith-Njigba",
-            "Colby Parkinson",
             "AJ Barner"
         ]
     },
@@ -60,9 +58,7 @@
         "yet_to_play": [
             "DK Metcalf"
         ],
-        "in_play": [
-            "George Kittle"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -72,7 +68,6 @@
         "total_yards": 753,
         "yet_to_play": [],
         "in_play": [
-            "Brock Purdy",
             "Zach Charbonnet"
         ]
     },
@@ -85,9 +80,7 @@
         "yet_to_play": [
             "Ty Johnson"
         ],
-        "in_play": [
-            "Tyler Higbee"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -124,8 +117,6 @@
             "DJ Moore"
         ],
         "in_play": [
-            "Christian McCaffrey",
-            "Konata Mumpfield",
             "Isaiah Likely"
         ]
     },
@@ -138,10 +129,7 @@
         "yet_to_play": [
             "Trevor Lawrence"
         ],
-        "in_play": [
-            "Mike Evans",
-            "Kyren Williams"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -156,7 +144,6 @@
             "Brenton Strange"
         ],
         "in_play": [
-            "Deebo Samuel",
             "Cam Skattebo"
         ]
     }
