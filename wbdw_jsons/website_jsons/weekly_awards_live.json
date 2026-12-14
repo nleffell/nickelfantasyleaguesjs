@@ -15,8 +15,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 286,
         "receiving_yards": 326,
-        "rushing_yards": 344,
-        "total_yards": 956,
+        "rushing_yards": 348,
+        "total_yards": 960,
         "yet_to_play": [],
         "in_play": [
             "James Cook",
@@ -35,9 +35,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 259,
-        "receiving_yards": 342,
+        "receiving_yards": 357,
         "rushing_yards": 187,
-        "total_yards": 788,
+        "total_yards": 803,
         "yet_to_play": [
             "Jakobi Meyers"
         ],
@@ -78,6 +78,21 @@
         "in_play": []
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 247,
+        "receiving_yards": 207,
+        "rushing_yards": 227,
+        "total_yards": 681,
+        "yet_to_play": [
+            "Jaylen Warren",
+            "Brenton Strange"
+        ],
+        "in_play": [
+            "Josh Allen",
+            "Khalil Shakir"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 243,
         "receiving_yards": 253,
@@ -88,21 +103,6 @@
         ],
         "in_play": [
             "Josh Jacobs"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 232,
-        "receiving_yards": 207,
-        "rushing_yards": 212,
-        "total_yards": 651,
-        "yet_to_play": [
-            "Jaylen Warren",
-            "Brenton Strange"
-        ],
-        "in_play": [
-            "Josh Allen",
-            "Khalil Shakir"
         ]
     },
     {
