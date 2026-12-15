@@ -111,10 +111,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 8,
+        "passing_yards": 20,
         "receiving_yards": 327,
-        "rushing_yards": 83,
-        "total_yards": 418,
+        "rushing_yards": 82,
+        "total_yards": 429,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
