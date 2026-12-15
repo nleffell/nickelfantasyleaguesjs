@@ -18,6 +18,17 @@
         "in_play": []
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 282,
+        "receiving_yards": 421,
+        "rushing_yards": 187,
+        "total_yards": 890,
+        "yet_to_play": [],
+        "in_play": [
+            "Jakobi Meyers"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 234,
         "receiving_yards": 416,
@@ -25,17 +36,6 @@
         "total_yards": 877,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 282,
-        "receiving_yards": 388,
-        "rushing_yards": 187,
-        "total_yards": 857,
-        "yet_to_play": [],
-        "in_play": [
-            "Jakobi Meyers"
-        ]
     },
     {
         "owner": "Victor Dankens",
@@ -101,6 +101,17 @@
         "in_play": []
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 100,
+        "receiving_yards": 327,
+        "rushing_yards": 82,
+        "total_yards": 509,
+        "yet_to_play": [],
+        "in_play": [
+            "Trevor Lawrence"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 341,
@@ -108,16 +119,5 @@
         "total_yards": 483,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 57,
-        "receiving_yards": 327,
-        "rushing_yards": 82,
-        "total_yards": 466,
-        "yet_to_play": [],
-        "in_play": [
-            "Trevor Lawrence"
-        ]
     }
 ]
