@@ -32,10 +32,10 @@
         "receiving_yards": 366,
         "rushing_yards": 187,
         "total_yards": 835,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Jakobi Meyers"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Kyle Nester",
@@ -43,10 +43,10 @@
         "receiving_yards": 494,
         "rushing_yards": 34,
         "total_yards": 782,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Pat Freiermuth"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -54,10 +54,10 @@
         "receiving_yards": 365,
         "rushing_yards": 104,
         "total_yards": 772,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "DK Metcalf"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brad Lowe",
@@ -72,13 +72,13 @@
         "owner": "TJ Pickeral",
         "passing_yards": 256,
         "receiving_yards": 207,
-        "rushing_yards": 233,
-        "total_yards": 696,
-        "yet_to_play": [
+        "rushing_yards": 239,
+        "total_yards": 702,
+        "yet_to_play": [],
+        "in_play": [
             "Jaylen Warren",
             "Brenton Strange"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -86,10 +86,10 @@
         "receiving_yards": 253,
         "rushing_yards": 160,
         "total_yards": 656,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Germie Bernard"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -115,9 +115,9 @@
         "receiving_yards": 327,
         "rushing_yards": 102,
         "total_yards": 429,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Trevor Lawrence"
-        ],
-        "in_play": []
+        ]
     }
 ]
