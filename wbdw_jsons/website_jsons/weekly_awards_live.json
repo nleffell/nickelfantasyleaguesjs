@@ -60,6 +60,18 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 256,
+        "receiving_yards": 228,
+        "rushing_yards": 269,
+        "total_yards": 753,
+        "yet_to_play": [],
+        "in_play": [
+            "Jaylen Warren",
+            "Brenton Strange"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 217,
         "receiving_yards": 347,
@@ -67,18 +79,6 @@
         "total_yards": 753,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 256,
-        "receiving_yards": 228,
-        "rushing_yards": 256,
-        "total_yards": 740,
-        "yet_to_play": [],
-        "in_play": [
-            "Jaylen Warren",
-            "Brenton Strange"
-        ]
     },
     {
         "owner": "Nick Leffell",
@@ -102,10 +102,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 167,
+        "passing_yards": 166,
         "receiving_yards": 327,
         "rushing_yards": 106,
-        "total_yards": 600,
+        "total_yards": 599,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
