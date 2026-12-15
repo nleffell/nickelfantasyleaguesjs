@@ -20,9 +20,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 282,
-        "receiving_yards": 432,
+        "receiving_yards": 442,
         "rushing_yards": 187,
-        "total_yards": 901,
+        "total_yards": 911,
         "yet_to_play": [],
         "in_play": [
             "Jakobi Meyers"
@@ -102,10 +102,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 128,
+        "passing_yards": 146,
         "receiving_yards": 327,
-        "rushing_yards": 82,
-        "total_yards": 537,
+        "rushing_yards": 94,
+        "total_yards": 567,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
