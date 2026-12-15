@@ -71,9 +71,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 256,
-        "receiving_yards": 207,
-        "rushing_yards": 240,
-        "total_yards": 703,
+        "receiving_yards": 224,
+        "rushing_yards": 249,
+        "total_yards": 729,
         "yet_to_play": [],
         "in_play": [
             "Jaylen Warren",
@@ -111,10 +111,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 20,
+        "passing_yards": 19,
         "receiving_yards": 327,
         "rushing_yards": 82,
-        "total_yards": 429,
+        "total_yards": 428,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
