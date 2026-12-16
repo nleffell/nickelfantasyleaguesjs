@@ -1,74 +1,74 @@
 [
     {
-        "pick": "1st",
+        "pick": "1st*",
         "owner": "Chad Hill",
         "team": "Russini\u2019s Receipts",
-        "max_possible_points": 1403.86
+        "max_possible_points": 1522.94
     },
     {
-        "pick": "2nd",
+        "pick": "2nd*",
         "owner": "Nick Leffell",
         "team": "Team Name Redacted",
-        "max_possible_points": 1635.58
+        "max_possible_points": 1754.4
     },
     {
-        "pick": "3rd",
-        "owner": "Patrick Neafsey",
-        "team": "Darts Inside",
-        "max_possible_points": 1716.26
-    },
-    {
-        "pick": "4th",
+        "pick": "3rd*",
         "owner": "Brad Lowe",
         "team": "Damn She Purdy",
-        "max_possible_points": 1729.16
+        "max_possible_points": 1853.74
     },
     {
-        "pick": "5th",
+        "pick": "4th*",
         "owner": "Jon Knicely",
         "team": "Teamy McTeamface",
-        "max_possible_points": 1791.1
+        "max_possible_points": 1885.9
     },
     {
-        "pick": "6th",
+        "pick": "5th*",
+        "owner": "Patrick Neafsey",
+        "team": "Darts Inside",
+        "max_possible_points": 1904.32
+    },
+    {
+        "pick": "6th*",
         "owner": "Nick Janowicz",
         "team": "Team Facade",
-        "max_possible_points": 2106.32
+        "max_possible_points": 2241.6
     },
     {
         "pick": "7th",
         "owner": "Tyler Smith",
         "team": "Grandpa and the Gang",
-        "max_possible_points": 2024.38
+        "max_possible_points": 2209.76
     },
     {
         "pick": "8th",
         "owner": "Ryan Shannon",
         "team": "no team name",
-        "max_possible_points": 2182.28
+        "max_possible_points": 2391.72
     },
     {
         "pick": "9th",
         "owner": "Brian Fuquay",
         "team": "Anyone Want Bijan?",
-        "max_possible_points": 2023.82
+        "max_possible_points": 2210.02
     },
     {
         "pick": "10th",
         "owner": "Victor Dankens",
         "team": "Good Morning Ladies",
-        "max_possible_points": 2076.22
+        "max_possible_points": 2249.2
     },
     {
         "pick": "11th",
         "owner": "TJ Pickeral",
         "team": "I\u2019m All En",
-        "max_possible_points": 2047.42
+        "max_possible_points": 2173.46
     },
     {
         "pick": "12th",
         "owner": "Kyle Nester",
         "team": "Ron Mexico ",
-        "max_possible_points": 2334.68
+        "max_possible_points": 2476.34
     }
 ]
