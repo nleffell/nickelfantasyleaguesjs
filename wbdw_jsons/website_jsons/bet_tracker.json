@@ -7,7 +7,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -18,8 +17,7 @@
     "stake": 5,
     "odds": 2000,
     "payout": 100,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-10-27",
@@ -29,7 +27,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -40,7 +37,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -51,7 +47,6 @@
     "stake": 20,
     "odds": 150,
     "payout": 30,
-    "status": "Pending",
     "winner": "Patrick Neafsey"
   },
   {
@@ -62,7 +57,6 @@
     "stake": 30,
     "odds": 156,
     "payout": 47,
-    "status": "Pending",
     "winner": "Nick Leffell"
   },
   {
@@ -73,7 +67,6 @@
     "stake": 20,
     "odds": 156,
     "payout": 31,
-    "status": "Pending",
     "winner": "Nick Leffell"
   },
   {
@@ -84,7 +77,6 @@
     "stake": 20,
     "odds": 150,
     "payout": 30,
-    "status": "Pending",
     "winner": "Nick Leffell"
   },
   {
@@ -95,7 +87,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -106,7 +97,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -117,7 +107,6 @@
     "stake": 10,
     "odds": 100,
     "payout": 10,
-    "status": "Pending",
     "winner": "Nick Janowicz"
   },
   {
@@ -128,7 +117,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -139,8 +127,7 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-06-16",
@@ -150,8 +137,7 @@
     "stake": 20,
     "odds": 150,
     "payout": 30,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-06-16",
@@ -161,8 +147,7 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-06-16",
@@ -172,8 +157,7 @@
     "stake": 20,
     "odds": 150,
     "payout": 30,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-04-08",
@@ -183,7 +167,6 @@
     "stake": 10,
     "odds": 300,
     "payout": 30,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -194,7 +177,6 @@
     "stake": 10,
     "odds": 300,
     "payout": 30,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -205,7 +187,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -216,7 +197,6 @@
     "stake": 10,
     "odds": 100,
     "payout": 10,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -227,7 +207,6 @@
     "stake": 10,
     "odds": 100,
     "payout": 10,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -238,7 +217,6 @@
     "stake": 10,
     "odds": 200,
     "payout": 20,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -249,7 +227,6 @@
     "stake": 10,
     "odds": 200,
     "payout": 20,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -260,7 +237,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Settled",
     "winner": "Kyle Nester"
   },
   {
@@ -271,7 +247,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -282,8 +257,7 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-02-21",
@@ -293,7 +267,6 @@
     "stake": 25,
     "odds": -120,
     "payout": 20,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -304,7 +277,6 @@
     "stake": 25,
     "odds": -120,
     "payout": 20,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -315,7 +287,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -326,8 +297,7 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2026-01-17",
@@ -337,7 +307,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Janowicz"
   },
   {
@@ -348,7 +317,6 @@
     "stake": 40,
     "odds": 120,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Janowicz"
   },
   {
@@ -359,7 +327,6 @@
     "stake": 50,
     "odds": 150,
     "payout": 75,
-    "status": "Settled",
     "winner": "Jon Knicely"
   },
   {
@@ -370,7 +337,6 @@
     "stake": 20,
     "odds": 250,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -381,7 +347,6 @@
     "stake": 50,
     "odds": -150,
     "payout": 33.33,
-    "status": "Settled",
     "winner": "Nick Janowicz"
   },
   {
@@ -392,7 +357,6 @@
     "stake": 50,
     "odds": 250,
     "payout": 125,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -403,7 +367,6 @@
     "stake": 50,
     "odds": 150,
     "payout": 75,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -414,7 +377,6 @@
     "stake": 50,
     "odds": 150,
     "payout": 75,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -425,8 +387,7 @@
     "stake": 500,
     "odds": 100,
     "payout": 500,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2025-09-27",
@@ -436,7 +397,6 @@
     "stake": 25,
     "odds": 200,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -447,7 +407,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -458,7 +417,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -469,7 +427,6 @@
     "stake": 20,
     "odds": 300,
     "payout": 60,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -480,7 +437,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -491,7 +447,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -502,7 +457,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -513,7 +467,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -524,7 +477,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -535,7 +487,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -546,7 +497,6 @@
     "stake": 25,
     "odds": 120,
     "payout": 30,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -557,7 +507,6 @@
     "stake": 20,
     "odds": 120,
     "payout": 24,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -568,7 +517,6 @@
     "stake": 90,
     "odds": 120,
     "payout": 108,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -579,7 +527,6 @@
     "stake": 100,
     "odds": 120,
     "payout": 120,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -590,7 +537,6 @@
     "stake": 50,
     "odds": 300,
     "payout": 150,
-    "status": "Settled",
     "winner": "Nick Janowicz"
   },
   {
@@ -601,7 +547,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Kyle Nester"
   },
   {
@@ -612,7 +557,6 @@
     "stake": 25,
     "odds": 200,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Janowicz"
   },
   {
@@ -623,7 +567,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -634,7 +577,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -645,7 +587,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -656,7 +597,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -667,7 +607,6 @@
     "stake": 225,
     "odds": 100,
     "payout": 225,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -678,7 +617,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Kyle Nester"
   },
   {
@@ -689,7 +627,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -700,7 +637,6 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Pending",
     "winner": null
   },
   {
@@ -711,8 +647,7 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2025-06-07",
@@ -722,8 +657,7 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2025-06-07",
@@ -733,8 +667,7 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Void",
-    "winner": null
+    "winner": "Void"
   },
   {
     "date": "2025-04-09",
@@ -744,7 +677,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Brian Fuquay"
   },
   {
@@ -755,7 +687,6 @@
     "stake": 25,
     "odds": 100,
     "payout": 25,
-    "status": "Settled",
     "winner": "Chad Hill"
   },
   {
@@ -766,7 +697,6 @@
     "stake": 20,
     "odds": 100,
     "payout": 20,
-    "status": "Settled",
     "winner": "TJ Pickeral"
   },
   {
@@ -777,7 +707,6 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -788,7 +717,6 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Settled",
     "winner": "Tyler Smith"
   },
   {
@@ -799,7 +727,6 @@
     "stake": 50,
     "odds": 100,
     "payout": 50,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -810,7 +737,6 @@
     "stake": 10,
     "odds": 100,
     "payout": 10,
-    "status": "Settled",
     "winner": "Nick Leffell"
   },
   {
@@ -821,7 +747,6 @@
     "stake": 100,
     "odds": 100,
     "payout": 100,
-    "status": "Settled",
     "winner": "Tyler Smith"
   }
 ]

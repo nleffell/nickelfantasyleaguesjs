@@ -2980,6 +2980,21 @@ function formatMoney(value) {
 }
 
 
+// Derive bet status from the winner field.
+// null/empty winner = Pending; "Void" = Void; owner name = Settled.
+function getBetStatus(bet) {
+  if (!bet.winner) {
+    return "Pending";
+  }
+
+  if (bet.winner === "Void") {
+    return "Void";
+  }
+
+  return "Settled";
+}
+
+
 // ------------------------------------------------------------
 // Preseason Championship / Playoff Odds
 // ------------------------------------------------------------
@@ -3519,7 +3534,7 @@ async function createBetTracker() {
         // Status filter
         if (
           selectedStatus !== "all" &&
-          bet.status.toLowerCase() !==
+          getBetStatus(bet).toLowerCase() !==
             selectedStatus
         ) {
           return false;
@@ -3590,7 +3605,7 @@ async function createBetTracker() {
         makerPayoutCell.textContent =
             formatMoney(bet.payout);
 
-        if (bet.status === "Settled") {
+        if (getBetStatus(bet) === "Settled") {
 
             if (bet.winner === bet.maker) {
                 makerPayoutCell.classList.add(
@@ -3602,7 +3617,7 @@ async function createBetTracker() {
                 );
             }
 
-        } else if (bet.status === "Void") {
+        } else if (getBetStatus(bet) === "Void") {
 
             makerPayoutCell.classList.add(
                 "wbdw-bet-losing-payout"
@@ -3632,7 +3647,7 @@ async function createBetTracker() {
         takerPayoutCell.textContent =
             formatMoney(bet.stake);
 
-        if (bet.status === "Settled") {
+        if (getBetStatus(bet) === "Settled") {
 
             if (bet.winner === bet.taker) {
                 takerPayoutCell.classList.add(
@@ -3644,7 +3659,7 @@ async function createBetTracker() {
                 );
             }
 
-        } else if (bet.status === "Void") {
+        } else if (getBetStatus(bet) === "Void") {
 
             takerPayoutCell.classList.add(
                 "wbdw-bet-losing-payout"
@@ -3667,14 +3682,14 @@ async function createBetTracker() {
         );
 
 
-        if (bet.status === "Pending") {
+        if (getBetStatus(bet) === "Pending") {
 
             result.classList.add("pending");
             result.textContent = "Pending";
 
         }
 
-        else if (bet.status === "Void") {
+        else if (getBetStatus(bet) === "Void") {
 
             result.classList.add("settled");
             result.textContent = "Void";
@@ -3713,7 +3728,7 @@ async function createBetTracker() {
 
       bets
         .filter(
-          bet => bet.status === "Settled"
+          bet => getBetStatus(bet) === "Settled"
         )
         .forEach(bet => {
 
