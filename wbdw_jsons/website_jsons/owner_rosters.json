@@ -651,6 +651,18 @@
             "fp_pos_rank": 112
         },
         {
+            "name": "Cole Kmet",
+            "position": "TE",
+            "team": "CHI",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 488,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/4258595",
+            "roto_link": "https://www.rotowire.com/football/player/cole-kmet-14436/",
+            "fp_rank": 377,
+            "fp_pos_rank": 47
+        },
+        {
             "name": "Raheim Sanders",
             "position": "RB",
             "team": "CLE",
@@ -661,18 +673,6 @@
             "roto_link": "https://www.rotowire.com/football/player/raheim-sanders-18526/",
             "fp_rank": 420,
             "fp_pos_rank": 94
-        },
-        {
-            "name": "Tommy DeVito",
-            "position": "QB",
-            "team": "NE",
-            "starter": "yes",
-            "age": 28,
-            "sleeper_rank": 656,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/tommy-devito-16797/",
-            "fp_rank": 473,
-            "fp_pos_rank": 66
         }
     ],
     "Chad Hill": [
@@ -1677,16 +1677,16 @@
             "fp_pos_rank": 97
         },
         {
-            "name": "Salvon Ahmed",
+            "name": "Khalil Herbert",
             "position": "RB",
-            "team": "CHI",
+            "team": "ATL",
             "starter": "no",
-            "age": 27,
-            "sleeper_rank": 528,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/4243315",
-            "roto_link": "https://www.rotowire.com/football/player/salvon-ahmed-14453/",
-            "fp_rank": 576,
-            "fp_pos_rank": 129
+            "age": 28,
+            "sleeper_rank": 684,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/khalil-herbert-15281/",
+            "fp_rank": 569,
+            "fp_pos_rank": 124
         }
     ],
     "Nick Janowicz": [
@@ -1979,28 +1979,16 @@
             "fp_pos_rank": 124
         },
         {
-            "name": "Tai Felton",
-            "position": "WR",
-            "team": "MIN",
+            "name": "Josh Cuevas",
+            "position": "TE",
+            "team": "BAL",
             "starter": "no",
             "age": 23,
-            "sleeper_rank": 693,
+            "sleeper_rank": 672,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/tai-felton-18553/",
-            "fp_rank": 458,
-            "fp_pos_rank": 150
-        },
-        {
-            "name": "Camden Brown",
-            "position": "WR",
-            "team": "DAL",
-            "starter": "no",
-            "age": 22,
-            "sleeper_rank": 608,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/camden-brown-19989/",
-            "fp_rank": "NR",
-            "fp_pos_rank": "NR"
+            "roto_link": "https://www.rotowire.com/football/player/josh-cuevas-19426/",
+            "fp_rank": 372,
+            "fp_pos_rank": 46
         },
         {
             "name": "Harrison Wallace III",
@@ -2011,6 +1999,18 @@
             "sleeper_rank": 615,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/harrison-wallaceiii-19331/",
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
+        },
+        {
+            "name": "Camden Brown",
+            "position": "WR",
+            "team": "DAL",
+            "starter": "no",
+            "age": 22,
+            "sleeper_rank": 608,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/camden-brown-19989/",
             "fp_rank": "NR",
             "fp_pos_rank": "NR"
         },
@@ -2667,18 +2667,6 @@
             "fp_pos_rank": 58
         },
         {
-            "name": "Mason Rudolph",
-            "position": "QB",
-            "team": "PIT",
-            "starter": "yes",
-            "age": 31,
-            "sleeper_rank": 655,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3116407",
-            "roto_link": "https://www.rotowire.com/football/player/mason-rudolph-12629/",
-            "fp_rank": 434,
-            "fp_pos_rank": 62
-        },
-        {
             "name": "Reggie Virgil",
             "position": "WR",
             "team": "ARI",
@@ -2689,6 +2677,18 @@
             "roto_link": "https://www.rotowire.com/football/player/reggie-virgil-19445/",
             "fp_rank": 475,
             "fp_pos_rank": 159
+        },
+        {
+            "name": "Josh Williams",
+            "position": "RB",
+            "team": "TB",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 655,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/josh-williams-17919/",
+            "fp_rank": "NR",
+            "fp_pos_rank": "NR"
         }
     ],
     "Ryan Shannon": [
@@ -3247,18 +3247,6 @@
             "fp_pos_rank": 62
         },
         {
-            "name": "Evan Engram",
-            "position": "TE",
-            "team": "DEN",
-            "starter": "yes",
-            "age": 32,
-            "sleeper_rank": 462,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/3051876",
-            "roto_link": "https://www.rotowire.com/football/player/evan-engram-11805/",
-            "fp_rank": 332,
-            "fp_pos_rank": 42
-        },
-        {
             "name": "Jameis Winston",
             "position": "QB",
             "team": "NYG",
@@ -3269,6 +3257,18 @@
             "roto_link": "https://www.rotowire.com/football/player/jameis-winston-10037/",
             "fp_rank": 345,
             "fp_pos_rank": 54
+        },
+        {
+            "name": "David Njoku",
+            "position": "TE",
+            "team": "LAC",
+            "starter": "yes",
+            "age": 30,
+            "sleeper_rank": 131,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/3123076",
+            "roto_link": "https://www.rotowire.com/football/player/david-njoku-11734/",
+            "fp_rank": 346,
+            "fp_pos_rank": 44
         },
         {
             "name": "James Conner",
@@ -3285,7 +3285,7 @@
         {
             "name": "Jaydon Blue",
             "position": "RB",
-            "team": "FA",
+            "team": "NO",
             "starter": "no",
             "age": 22,
             "sleeper_rank": 189,
@@ -3585,6 +3585,18 @@
             "fp_pos_rank": 78
         },
         {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "starter": "no",
+            "age": 25,
+            "sleeper_rank": 155,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/sean-tucker-16728/",
+            "fp_rank": 380,
+            "fp_pos_rank": 79
+        },
+        {
             "name": "Devin Singletary",
             "position": "RB",
             "team": "NYG",
@@ -3667,18 +3679,6 @@
             "roto_link": "https://www.rotowire.com/football/player/darius-cooper-18958/",
             "fp_rank": 474,
             "fp_pos_rank": 158
-        },
-        {
-            "name": "Gavin Bartholomew",
-            "position": "TE",
-            "team": "MIN",
-            "starter": "no",
-            "age": 23,
-            "sleeper_rank": 667,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/gavin-bartholomew-18573/",
-            "fp_rank": 637,
-            "fp_pos_rank": 125
         }
     ],
     "Victor Dankens": [
