@@ -24,8 +24,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 97,
-        "rushing_yards": 22,
-        "total_yards": 119,
+        "rushing_yards": 24,
+        "total_yards": 121,
         "yet_to_play": [
             "Jordan Love",
             "Tony Pollard",
@@ -63,6 +63,27 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 15,
+        "rushing_yards": 44,
+        "total_yards": 59,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Kyle Monangai",
+            "Carnell Tate",
+            "Ted Hurst",
+            "Pat Bryant",
+            "Sam LaPorta",
+            "Blake Corum",
+            "Parker Washington",
+            "Harold Fannin"
+        ],
+        "in_play": [
+            "Omarion Hampton"
+        ]
+    },
+    {
         "owner": "TJ Pickeral",
         "passing_yards": 0,
         "receiving_yards": 45,
@@ -84,24 +105,24 @@
         ]
     },
     {
-        "owner": "Patrick Neafsey",
+        "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 4,
-        "rushing_yards": 44,
-        "total_yards": 48,
+        "receiving_yards": 42,
+        "rushing_yards": 0,
+        "total_yards": 42,
         "yet_to_play": [
-            "Sam Darnold",
-            "Kyle Monangai",
-            "Carnell Tate",
-            "Ted Hurst",
-            "Pat Bryant",
-            "Sam LaPorta",
-            "Blake Corum",
-            "Parker Washington",
-            "Harold Fannin"
+            "Dak Prescott",
+            "Rhamondre Stevenson",
+            "Breece Hall",
+            "Denzel Boston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Woody Marks",
+            "Elic Ayomanor",
+            "Hunter Henry"
         ],
         "in_play": [
-            "Omarion Hampton"
+            "Quentin Johnston"
         ]
     },
     {
@@ -144,27 +165,6 @@
         ],
         "in_play": [
             "George Kittle"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 22,
-        "rushing_yards": 0,
-        "total_yards": 22,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Rhamondre Stevenson",
-            "Breece Hall",
-            "Denzel Boston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Woody Marks",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": [
-            "Quentin Johnston"
         ]
     },
     {
