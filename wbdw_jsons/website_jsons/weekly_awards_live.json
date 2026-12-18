@@ -1,10 +1,10 @@
 [
     {
         "owner": "Brad Lowe",
-        "passing_yards": 293,
+        "passing_yards": 311,
         "receiving_yards": 0,
         "rushing_yards": 10,
-        "total_yards": 303,
+        "total_yards": 321,
         "yet_to_play": [
             "Zach Charbonnet",
             "Aaron Jones",
@@ -65,9 +65,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
-        "receiving_yards": 21,
+        "receiving_yards": 22,
         "rushing_yards": 44,
-        "total_yards": 65,
+        "total_yards": 66,
         "yet_to_play": [
             "Sam Darnold",
             "Kyle Monangai",
@@ -86,9 +86,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 0,
-        "receiving_yards": 45,
+        "receiving_yards": 51,
         "rushing_yards": 4,
-        "total_yards": 49,
+        "total_yards": 55,
         "yet_to_play": [
             "Josh Allen",
             "Jacory Croskey-Merritt",
@@ -126,6 +126,27 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 38,
+        "rushing_yards": 0,
+        "total_yards": 38,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "Justice Hill",
+            "Travis Etienne",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "Zay Flowers",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "George Kittle"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 0,
         "receiving_yards": 32,
@@ -144,27 +165,6 @@
         ],
         "in_play": [
             "Ladd McConkey"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 26,
-        "rushing_yards": 0,
-        "total_yards": 26,
-        "yet_to_play": [
-            "Jacoby Brissett",
-            "Justice Hill",
-            "Travis Etienne",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "Zay Flowers",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ],
-        "in_play": [
-            "George Kittle"
         ]
     },
     {
