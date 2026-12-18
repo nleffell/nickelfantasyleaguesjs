@@ -147,6 +147,27 @@
         ]
     },
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 0,
+        "receiving_yards": 21,
+        "rushing_yards": 0,
+        "total_yards": 21,
+        "yet_to_play": [
+            "Joe Burrow",
+            "Ashton Jeanty",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "Matthew Golden",
+            "Tyler Warren",
+            "Christian Watson",
+            "Rashee Rice",
+            "George Pickens"
+        ],
+        "in_play": [
+            "Ladd McConkey"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -165,27 +186,6 @@
             "Michael Mayer"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Joe Burrow",
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "Matthew Golden",
-            "Tyler Warren",
-            "Christian Watson",
-            "Rashee Rice",
-            "George Pickens"
-        ],
-        "in_play": [
-            "Ladd McConkey"
-        ]
     },
     {
         "owner": "Chad Hill",
