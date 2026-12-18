@@ -1,5 +1,47 @@
 [
     {
+        "owner": "Brad Lowe",
+        "passing_yards": 69,
+        "receiving_yards": 0,
+        "rushing_yards": 0,
+        "total_yards": 69,
+        "yet_to_play": [
+            "Bucky Irving",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Tee Higgins",
+            "Mike Gesicki",
+            "Zach Charbonnet",
+            "Marvin Harrison",
+            "Samaje Perine"
+        ],
+        "in_play": [
+            "Brock Purdy"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 50,
+        "rushing_yards": 4,
+        "total_yards": 54,
+        "yet_to_play": [
+            "Jordan Love",
+            "Tony Pollard",
+            "Jakobi Meyers",
+            "Konata Mumpfield",
+            "DJ Moore",
+            "Isaiah Likely",
+            "Sean Tucker",
+            "Travis Kelce",
+            "Derrick Henry"
+        ],
+        "in_play": [
+            "Christian McCaffrey"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -18,6 +60,27 @@
         ],
         "in_play": [
             "Omarion Hampton"
+        ]
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 19,
+        "rushing_yards": 0,
+        "total_yards": 19,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Kyren Williams",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Nico Collins",
+            "Chig Okonkwo",
+            "Jaylen Waddle",
+            "Tyler Allgeier",
+            "Garrett Wilson"
+        ],
+        "in_play": [
+            "Mike Evans"
         ]
     },
     {
@@ -165,27 +228,6 @@
         "in_play": []
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Kyren Williams",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Chig Okonkwo",
-            "Jaylen Waddle",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": [
-            "Mike Evans"
-        ]
-    },
-    {
         "owner": "Kyle Nester",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -204,47 +246,5 @@
             "Pat Freiermuth"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Bucky Irving",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Zach Charbonnet",
-            "Marvin Harrison",
-            "Samaje Perine"
-        ],
-        "in_play": [
-            "Brock Purdy"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jordan Love",
-            "Tony Pollard",
-            "Jakobi Meyers",
-            "Konata Mumpfield",
-            "DJ Moore",
-            "Isaiah Likely",
-            "Sean Tucker",
-            "Travis Kelce",
-            "Derrick Henry"
-        ],
-        "in_play": [
-            "Christian McCaffrey"
-        ]
     }
 ]
