@@ -3,12 +3,11 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 0,
-        "rushing_yards": 18,
-        "total_yards": 18,
+        "rushing_yards": 21,
+        "total_yards": 21,
         "yet_to_play": [
             "Sam Darnold",
             "Kyle Monangai",
-            "Omarion Hampton",
             "Carnell Tate",
             "Ted Hurst",
             "Pat Bryant",
@@ -17,7 +16,30 @@
             "Parker Washington",
             "Harold Fannin"
         ],
-        "in_play": []
+        "in_play": [
+            "Omarion Hampton"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 7,
+        "rushing_yards": 0,
+        "total_yards": 7,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Rhamondre Stevenson",
+            "Breece Hall",
+            "Denzel Boston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Woody Marks",
+            "Elic Ayomanor",
+            "Hunter Henry"
+        ],
+        "in_play": [
+            "Quentin Johnston"
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -52,12 +74,13 @@
             "DeVonta Smith",
             "Justin Jefferson",
             "Zay Flowers",
-            "George Kittle",
             "Amon-Ra St. Brown",
             "Bhayshul Tuten",
             "DK Metcalf"
         ],
-        "in_play": []
+        "in_play": [
+            "George Kittle"
+        ]
     },
     {
         "owner": "Ryan Shannon",
@@ -70,14 +93,15 @@
             "Ashton Jeanty",
             "Chuba Hubbard",
             "Chris Olave",
-            "Ladd McConkey",
             "Matthew Golden",
             "Tyler Warren",
             "Christian Watson",
             "Rashee Rice",
             "George Pickens"
         ],
-        "in_play": []
+        "in_play": [
+            "Ladd McConkey"
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -113,11 +137,12 @@
             "Khalil Shakir",
             "CeeDee Lamb",
             "Brenton Strange",
-            "Deebo Samuel",
             "Quinshon Judkins",
             "Cam Skattebo"
         ],
-        "in_play": []
+        "in_play": [
+            "Deebo Samuel"
+        ]
     },
     {
         "owner": "Brian Fuquay",
@@ -151,33 +176,14 @@
             "Bijan Robinson",
             "Ja'Marr Chase",
             "Nico Collins",
-            "Mike Evans",
             "Chig Okonkwo",
             "Jaylen Waddle",
             "Tyler Allgeier",
             "Garrett Wilson"
         ],
-        "in_play": []
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Rhamondre Stevenson",
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Woody Marks",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": []
+        "in_play": [
+            "Mike Evans"
+        ]
     },
     {
         "owner": "Kyle Nester",
@@ -206,7 +212,6 @@
         "rushing_yards": 0,
         "total_yards": 0,
         "yet_to_play": [
-            "Brock Purdy",
             "Bucky Irving",
             "Aaron Jones",
             "Jordan Addison",
@@ -217,7 +222,9 @@
             "Marvin Harrison",
             "Samaje Perine"
         ],
-        "in_play": []
+        "in_play": [
+            "Brock Purdy"
+        ]
     },
     {
         "owner": "Tyler Smith",
@@ -227,7 +234,6 @@
         "total_yards": 0,
         "yet_to_play": [
             "Jordan Love",
-            "Christian McCaffrey",
             "Tony Pollard",
             "Jakobi Meyers",
             "Konata Mumpfield",
@@ -237,6 +243,8 @@
             "Travis Kelce",
             "Derrick Henry"
         ],
-        "in_play": []
+        "in_play": [
+            "Christian McCaffrey"
+        ]
     }
 ]
