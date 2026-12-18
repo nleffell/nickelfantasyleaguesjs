@@ -1,18 +1,18 @@
 [
     {
         "owner": "Brad Lowe",
-        "passing_yards": 212,
+        "passing_yards": 271,
         "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 212,
+        "rushing_yards": 10,
+        "total_yards": 281,
         "yet_to_play": [
-            "Bucky Irving",
+            "Zach Charbonnet",
             "Aaron Jones",
             "Jordan Addison",
             "Jalen Coker",
             "Tee Higgins",
             "Mike Gesicki",
-            "Zach Charbonnet",
+            "Kalif Raymond",
             "Marvin Harrison",
             "Samaje Perine"
         ],
@@ -24,8 +24,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 97,
-        "rushing_yards": 23,
-        "total_yards": 120,
+        "rushing_yards": 25,
+        "total_yards": 122,
         "yet_to_play": [
             "Jordan Love",
             "Tony Pollard",
@@ -44,9 +44,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 53,
+        "receiving_yards": 106,
         "rushing_yards": 0,
-        "total_yards": 53,
+        "total_yards": 106,
         "yet_to_play": [
             "Trevor Lawrence",
             "Kyren Williams",
