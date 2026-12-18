@@ -1,10 +1,10 @@
 [
     {
         "owner": "Brad Lowe",
-        "passing_yards": 279,
+        "passing_yards": 291,
         "receiving_yards": 0,
         "rushing_yards": 10,
-        "total_yards": 289,
+        "total_yards": 301,
         "yet_to_play": [
             "Zach Charbonnet",
             "Aaron Jones",
@@ -63,6 +63,27 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 0,
+        "receiving_yards": 45,
+        "rushing_yards": 4,
+        "total_yards": 49,
+        "yet_to_play": [
+            "Josh Allen",
+            "Jacory Croskey-Merritt",
+            "Jaylen Warren",
+            "Stefon Diggs",
+            "Khalil Shakir",
+            "CeeDee Lamb",
+            "Brenton Strange",
+            "Quinshon Judkins",
+            "Cam Skattebo"
+        ],
+        "in_play": [
+            "Deebo Samuel"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 4,
@@ -81,27 +102,6 @@
         ],
         "in_play": [
             "Omarion Hampton"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 0,
-        "receiving_yards": 33,
-        "rushing_yards": 4,
-        "total_yards": 37,
-        "yet_to_play": [
-            "Josh Allen",
-            "Jacory Croskey-Merritt",
-            "Jaylen Warren",
-            "Stefon Diggs",
-            "Khalil Shakir",
-            "CeeDee Lamb",
-            "Brenton Strange",
-            "Quinshon Judkins",
-            "Cam Skattebo"
-        ],
-        "in_play": [
-            "Deebo Samuel"
         ]
     },
     {
