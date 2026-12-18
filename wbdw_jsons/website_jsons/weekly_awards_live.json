@@ -1,5 +1,25 @@
 [
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 18,
+        "total_yards": 18,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Kyle Monangai",
+            "Omarion Hampton",
+            "Carnell Tate",
+            "Ted Hurst",
+            "Pat Bryant",
+            "Sam LaPorta",
+            "Blake Corum",
+            "Parker Washington",
+            "Harold Fannin"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -176,26 +196,6 @@
             "D'Andre Swift",
             "Jerry Jeudy",
             "Pat Freiermuth"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Kyle Monangai",
-            "Omarion Hampton",
-            "Carnell Tate",
-            "Ted Hurst",
-            "Pat Bryant",
-            "Sam LaPorta",
-            "Blake Corum",
-            "Parker Washington",
-            "Harold Fannin"
         ],
         "in_play": []
     },
