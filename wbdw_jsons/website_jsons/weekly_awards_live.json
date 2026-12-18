@@ -1,10 +1,10 @@
 [
     {
         "owner": "Brad Lowe",
-        "passing_yards": 69,
+        "passing_yards": 88,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 69,
+        "total_yards": 88,
         "yet_to_play": [
             "Bucky Irving",
             "Aaron Jones",
@@ -42,6 +42,27 @@
         ]
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 38,
+        "rushing_yards": 0,
+        "total_yards": 38,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Kyren Williams",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Nico Collins",
+            "Chig Okonkwo",
+            "Jaylen Waddle",
+            "Tyler Allgeier",
+            "Garrett Wilson"
+        ],
+        "in_play": [
+            "Mike Evans"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -60,27 +81,6 @@
         ],
         "in_play": [
             "Omarion Hampton"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 19,
-        "rushing_yards": 0,
-        "total_yards": 19,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Kyren Williams",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Chig Okonkwo",
-            "Jaylen Waddle",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": [
-            "Mike Evans"
         ]
     },
     {
