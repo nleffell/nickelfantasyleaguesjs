@@ -14,9 +14,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 215,
-        "receiving_yards": 269,
+        "receiving_yards": 294,
         "rushing_yards": 362,
-        "total_yards": 846,
+        "total_yards": 871,
         "yet_to_play": [
             "Travis Kelce"
         ],
@@ -38,6 +38,19 @@
         ]
     },
     {
+        "owner": "Nick Leffell",
+        "passing_yards": 208,
+        "receiving_yards": 335,
+        "rushing_yards": 117,
+        "total_yards": 660,
+        "yet_to_play": [],
+        "in_play": [
+            "Braelon Allen",
+            "Omar Cooper",
+            "Germie Bernard"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 327,
         "receiving_yards": 236,
@@ -49,19 +62,6 @@
         ],
         "in_play": [
             "Marvin Harrison"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 208,
-        "receiving_yards": 321,
-        "rushing_yards": 104,
-        "total_yards": 633,
-        "yet_to_play": [],
-        "in_play": [
-            "Braelon Allen",
-            "Omar Cooper",
-            "Germie Bernard"
         ]
     },
     {
@@ -101,8 +101,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
         "receiving_yards": 264,
-        "rushing_yards": 99,
-        "total_yards": 584,
+        "rushing_yards": 112,
+        "total_yards": 597,
         "yet_to_play": [
             "Sam LaPorta"
         ],
@@ -115,8 +115,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 145,
         "receiving_yards": 168,
-        "rushing_yards": 265,
-        "total_yards": 578,
+        "rushing_yards": 268,
+        "total_yards": 581,
         "yet_to_play": [
             "Kenneth Walker"
         ],
@@ -128,9 +128,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 340,
-        "receiving_yards": 216,
+        "receiving_yards": 221,
         "rushing_yards": 9,
-        "total_yards": 565,
+        "total_yards": 570,
         "yet_to_play": [
             "T.J. Hockenson"
         ],
