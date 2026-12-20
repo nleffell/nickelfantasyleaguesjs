@@ -26,9 +26,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 257,
-        "receiving_yards": 428,
+        "receiving_yards": 440,
         "rushing_yards": 186,
-        "total_yards": 871,
+        "total_yards": 883,
         "yet_to_play": [],
         "in_play": [
             "Ashton Jeanty",
@@ -68,8 +68,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 208,
         "receiving_yards": 343,
-        "rushing_yards": 164,
-        "total_yards": 715,
+        "rushing_yards": 166,
+        "total_yards": 717,
         "yet_to_play": [],
         "in_play": [
             "Braelon Allen",
@@ -149,10 +149,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 111,
+        "passing_yards": 123,
         "receiving_yards": 254,
         "rushing_yards": 63,
-        "total_yards": 428,
+        "total_yards": 440,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
