@@ -21,8 +21,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 103,
         "receiving_yards": 236,
-        "rushing_yards": 242,
-        "total_yards": 581,
+        "rushing_yards": 257,
+        "total_yards": 596,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
@@ -74,10 +74,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 228,
-        "receiving_yards": 184,
+        "passing_yards": 248,
+        "receiving_yards": 188,
         "rushing_yards": 9,
-        "total_yards": 421,
+        "total_yards": 445,
         "yet_to_play": [
             "Jeremiyah Love",
             "Adonai Mitchell",
@@ -92,11 +92,30 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 81,
+        "receiving_yards": 295,
+        "rushing_yards": 27,
+        "total_yards": 403,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Brock Bowers"
+        ],
+        "in_play": [
+            "C.J. Stroud",
+            "Tetairoa McMillan",
+            "Chris Godwin",
+            "Pat Freiermuth"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 159,
         "receiving_yards": 128,
-        "rushing_yards": 76,
-        "total_yards": 363,
+        "rushing_yards": 115,
+        "total_yards": 402,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -109,25 +128,6 @@
             "Tyler Warren",
             "Christian Watson",
             "Dylan Sampson"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 56,
-        "receiving_yards": 279,
-        "rushing_yards": 27,
-        "total_yards": 362,
-        "yet_to_play": [
-            "Javonte Williams",
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Brock Bowers"
-        ],
-        "in_play": [
-            "C.J. Stroud",
-            "Tetairoa McMillan",
-            "Chris Godwin",
-            "Pat Freiermuth"
         ]
     },
     {
@@ -192,9 +192,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 218,
+        "receiving_yards": 235,
         "rushing_yards": 43,
-        "total_yards": 261,
+        "total_yards": 278,
         "yet_to_play": [
             "Kyren Williams",
             "Jaylen Waddle",
