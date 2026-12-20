@@ -54,8 +54,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
         "receiving_yards": 300,
-        "rushing_yards": 154,
-        "total_yards": 675,
+        "rushing_yards": 171,
+        "total_yards": 692,
         "yet_to_play": [
             "Sam LaPorta"
         ],
@@ -67,9 +67,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 208,
-        "receiving_yards": 342,
+        "receiving_yards": 343,
         "rushing_yards": 122,
-        "total_yards": 672,
+        "total_yards": 673,
         "yet_to_play": [],
         "in_play": [
             "Braelon Allen",
@@ -137,8 +137,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 389,
-        "rushing_yards": 125,
-        "total_yards": 514,
+        "rushing_yards": 128,
+        "total_yards": 517,
         "yet_to_play": [],
         "in_play": [
             "Kyren Williams",
@@ -151,8 +151,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 111,
         "receiving_yards": 254,
-        "rushing_yards": 77,
-        "total_yards": 442,
+        "rushing_yards": 68,
+        "total_yards": 433,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
