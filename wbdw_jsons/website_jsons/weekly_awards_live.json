@@ -2,9 +2,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 296,
-        "receiving_yards": 270,
-        "rushing_yards": 95,
-        "total_yards": 661,
+        "receiving_yards": 293,
+        "rushing_yards": 103,
+        "total_yards": 692,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -113,10 +113,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 45,
+        "passing_yards": 56,
         "receiving_yards": 279,
         "rushing_yards": 27,
-        "total_yards": 351,
+        "total_yards": 362,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -134,8 +134,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 17,
         "receiving_yards": 108,
-        "rushing_yards": 223,
-        "total_yards": 348,
+        "rushing_yards": 226,
+        "total_yards": 351,
         "yet_to_play": [
             "Kenneth Walker",
             "Mason Taylor",
@@ -151,10 +151,10 @@
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 77,
+        "passing_yards": 78,
         "receiving_yards": 195,
-        "rushing_yards": 67,
-        "total_yards": 339,
+        "rushing_yards": 70,
+        "total_yards": 343,
         "yet_to_play": [
             "Jacoby Brissett",
             "Justin Jefferson",
@@ -192,9 +192,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 207,
+        "receiving_yards": 218,
         "rushing_yards": 43,
-        "total_yards": 250,
+        "total_yards": 261,
         "yet_to_play": [
             "Kyren Williams",
             "Jaylen Waddle",
