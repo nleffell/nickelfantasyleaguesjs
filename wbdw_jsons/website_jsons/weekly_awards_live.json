@@ -7,7 +7,6 @@
         "total_yards": 890,
         "yet_to_play": [],
         "in_play": [
-            "Jaylen Warren",
             "CeeDee Lamb"
         ]
     },
@@ -21,8 +20,7 @@
             "Travis Kelce"
         ],
         "in_play": [
-            "Konata Mumpfield",
-            "Derrick Henry"
+            "Konata Mumpfield"
         ]
     },
     {
@@ -46,8 +44,7 @@
         "yet_to_play": [],
         "in_play": [
             "Braelon Allen",
-            "Omar Cooper",
-            "Germie Bernard"
+            "Omar Cooper"
         ]
     },
     {
@@ -65,6 +62,20 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 221,
+        "receiving_yards": 264,
+        "rushing_yards": 139,
+        "total_yards": 624,
+        "yet_to_play": [
+            "Sam LaPorta"
+        ],
+        "in_play": [
+            "Blake Corum",
+            "Pat Bryant"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 181,
         "receiving_yards": 294,
@@ -75,24 +86,7 @@
             "Amon-Ra St. Brown"
         ],
         "in_play": [
-            "Jacoby Brissett",
-            "Justice Hill",
-            "Zay Flowers",
-            "DK Metcalf"
-        ]
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 221,
-        "receiving_yards": 264,
-        "rushing_yards": 134,
-        "total_yards": 619,
-        "yet_to_play": [
-            "Sam LaPorta"
-        ],
-        "in_play": [
-            "Blake Corum",
-            "Pat Bryant"
+            "Jacoby Brissett"
         ]
     },
     {
@@ -107,8 +101,7 @@
         ],
         "in_play": [
             "Javonte Williams",
-            "Brock Bowers",
-            "Pat Freiermuth"
+            "Brock Bowers"
         ]
     },
     {
@@ -158,8 +151,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 193,
-        "rushing_yards": 46,
-        "total_yards": 239,
+        "rushing_yards": 47,
+        "total_yards": 240,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
