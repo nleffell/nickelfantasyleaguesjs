@@ -21,8 +21,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 215,
         "receiving_yards": 259,
-        "rushing_yards": 337,
-        "total_yards": 811,
+        "rushing_yards": 354,
+        "total_yards": 828,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
@@ -38,10 +38,10 @@
     },
     {
         "owner": "Ryan Shannon",
-        "passing_yards": 225,
-        "receiving_yards": 283,
+        "passing_yards": 256,
+        "receiving_yards": 301,
         "rushing_yards": 153,
-        "total_yards": 661,
+        "total_yards": 710,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -60,8 +60,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 327,
         "receiving_yards": 236,
-        "rushing_yards": 80,
-        "total_yards": 643,
+        "rushing_yards": 81,
+        "total_yards": 644,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -72,6 +72,27 @@
             "Tee Higgins",
             "Mike Gesicki",
             "Samaje Perine"
+        ]
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 208,
+        "receiving_yards": 266,
+        "rushing_yards": 104,
+        "total_yards": 578,
+        "yet_to_play": [
+            "Braelon Allen",
+            "Omar Cooper"
+        ],
+        "in_play": [
+            "Shedeur Sanders",
+            "Josh Jacobs",
+            "Malik Nabers",
+            "Emeka Egbuka",
+            "Kyle Pitts",
+            "Antonio Williams",
+            "Cade Otton",
+            "Germie Bernard"
         ]
     },
     {
@@ -95,10 +116,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 177,
+        "passing_yards": 192,
         "receiving_yards": 318,
         "rushing_yards": 40,
-        "total_yards": 535,
+        "total_yards": 550,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -113,32 +134,11 @@
         ]
     },
     {
-        "owner": "Nick Leffell",
-        "passing_yards": 170,
-        "receiving_yards": 239,
-        "rushing_yards": 103,
-        "total_yards": 512,
-        "yet_to_play": [
-            "Braelon Allen",
-            "Omar Cooper"
-        ],
-        "in_play": [
-            "Shedeur Sanders",
-            "Josh Jacobs",
-            "Malik Nabers",
-            "Emeka Egbuka",
-            "Kyle Pitts",
-            "Antonio Williams",
-            "Cade Otton",
-            "Germie Bernard"
-        ]
-    },
-    {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
-        "receiving_yards": 188,
+        "receiving_yards": 212,
         "rushing_yards": 85,
-        "total_yards": 494,
+        "total_yards": 518,
         "yet_to_play": [
             "Sam LaPorta",
             "Blake Corum",
@@ -153,10 +153,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 74,
+        "passing_yards": 92,
         "receiving_yards": 130,
         "rushing_yards": 262,
-        "total_yards": 466,
+        "total_yards": 484,
         "yet_to_play": [
             "Kenneth Walker",
             "Mason Taylor",
@@ -192,9 +192,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 279,
+        "receiving_yards": 309,
         "rushing_yards": 68,
-        "total_yards": 347,
+        "total_yards": 377,
         "yet_to_play": [
             "Kyren Williams",
             "Jaylen Waddle",
