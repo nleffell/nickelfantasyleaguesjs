@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 296,
         "receiving_yards": 293,
-        "rushing_yards": 103,
-        "total_yards": 692,
+        "rushing_yards": 109,
+        "total_yards": 698,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -74,10 +74,10 @@
     },
     {
         "owner": "Chad Hill",
-        "passing_yards": 248,
-        "receiving_yards": 188,
+        "passing_yards": 253,
+        "receiving_yards": 193,
         "rushing_yards": 9,
-        "total_yards": 445,
+        "total_yards": 455,
         "yet_to_play": [
             "Jeremiyah Love",
             "Adonai Mitchell",
@@ -114,8 +114,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 159,
         "receiving_yards": 128,
-        "rushing_yards": 115,
-        "total_yards": 402,
+        "rushing_yards": 114,
+        "total_yards": 401,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -128,6 +128,25 @@
             "Tyler Warren",
             "Christian Watson",
             "Dylan Sampson"
+        ]
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 78,
+        "receiving_yards": 195,
+        "rushing_yards": 88,
+        "total_yards": 361,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "Justin Jefferson",
+            "Amon-Ra St. Brown"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Travis Etienne",
+            "Zay Flowers",
+            "Bhayshul Tuten",
+            "DK Metcalf"
         ]
     },
     {
@@ -150,22 +169,23 @@
         ]
     },
     {
-        "owner": "Victor Dankens",
-        "passing_yards": 78,
-        "receiving_yards": 195,
-        "rushing_yards": 70,
-        "total_yards": 343,
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 235,
+        "rushing_yards": 58,
+        "total_yards": 293,
         "yet_to_play": [
-            "Jacoby Brissett",
-            "Justin Jefferson",
-            "Amon-Ra St. Brown"
+            "Kyren Williams",
+            "Jaylen Waddle",
+            "Tyler Allgeier",
+            "Garrett Wilson"
         ],
         "in_play": [
-            "Justice Hill",
-            "Travis Etienne",
-            "Zay Flowers",
-            "Bhayshul Tuten",
-            "DK Metcalf"
+            "Trevor Lawrence",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Nico Collins",
+            "Chig Okonkwo"
         ]
     },
     {
@@ -187,26 +207,6 @@
             "Antonio Williams",
             "Cade Otton",
             "Germie Bernard"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 235,
-        "rushing_yards": 43,
-        "total_yards": 278,
-        "yet_to_play": [
-            "Kyren Williams",
-            "Jaylen Waddle",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": [
-            "Trevor Lawrence",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Chig Okonkwo"
         ]
     },
     {
