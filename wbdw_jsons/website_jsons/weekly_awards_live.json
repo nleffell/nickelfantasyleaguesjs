@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 296,
         "receiving_yards": 293,
-        "rushing_yards": 112,
-        "total_yards": 701,
+        "rushing_yards": 117,
+        "total_yards": 706,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
@@ -20,9 +20,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 122,
-        "receiving_yards": 236,
-        "rushing_yards": 257,
-        "total_yards": 615,
+        "receiving_yards": 248,
+        "rushing_yards": 264,
+        "total_yards": 634,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
@@ -94,9 +94,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 159,
-        "receiving_yards": 147,
+        "receiving_yards": 152,
         "rushing_yards": 114,
-        "total_yards": 420,
+        "total_yards": 425,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -109,6 +109,25 @@
             "Tyler Warren",
             "Christian Watson",
             "Dylan Sampson"
+        ]
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 103,
+        "receiving_yards": 220,
+        "rushing_yards": 89,
+        "total_yards": 412,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "Justin Jefferson",
+            "Amon-Ra St. Brown"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Travis Etienne",
+            "Zay Flowers",
+            "Bhayshul Tuten",
+            "DK Metcalf"
         ]
     },
     {
@@ -131,30 +150,11 @@
         ]
     },
     {
-        "owner": "Victor Dankens",
-        "passing_yards": 78,
-        "receiving_yards": 195,
-        "rushing_yards": 88,
-        "total_yards": 361,
-        "yet_to_play": [
-            "Jacoby Brissett",
-            "Justin Jefferson",
-            "Amon-Ra St. Brown"
-        ],
-        "in_play": [
-            "Justice Hill",
-            "Travis Etienne",
-            "Zay Flowers",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ]
-    },
-    {
         "owner": "Brian Fuquay",
-        "passing_yards": 17,
+        "passing_yards": 34,
         "receiving_yards": 108,
-        "rushing_yards": 226,
-        "total_yards": 351,
+        "rushing_yards": 227,
+        "total_yards": 369,
         "yet_to_play": [
             "Kenneth Walker",
             "Mason Taylor",
@@ -171,9 +171,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 135,
-        "receiving_yards": 114,
-        "rushing_yards": 61,
-        "total_yards": 310,
+        "receiving_yards": 131,
+        "rushing_yards": 63,
+        "total_yards": 329,
         "yet_to_play": [
             "Braelon Allen",
             "Omar Cooper"
