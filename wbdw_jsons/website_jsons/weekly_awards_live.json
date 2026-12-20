@@ -51,6 +51,20 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 221,
+        "receiving_yards": 300,
+        "rushing_yards": 154,
+        "total_yards": 675,
+        "yet_to_play": [
+            "Sam LaPorta"
+        ],
+        "in_play": [
+            "Blake Corum",
+            "Pat Bryant"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 208,
         "receiving_yards": 342,
@@ -60,20 +74,6 @@
         "in_play": [
             "Braelon Allen",
             "Omar Cooper"
-        ]
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 221,
-        "receiving_yards": 300,
-        "rushing_yards": 140,
-        "total_yards": 661,
-        "yet_to_play": [
-            "Sam LaPorta"
-        ],
-        "in_play": [
-            "Blake Corum",
-            "Pat Bryant"
         ]
     },
     {
@@ -121,9 +121,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 340,
-        "receiving_yards": 221,
+        "receiving_yards": 269,
         "rushing_yards": 9,
-        "total_yards": 570,
+        "total_yards": 618,
         "yet_to_play": [
             "T.J. Hockenson"
         ],
