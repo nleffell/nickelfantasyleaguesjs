@@ -20,9 +20,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 327,
-        "receiving_yards": 110,
+        "receiving_yards": 111,
         "rushing_yards": 75,
-        "total_yards": 512,
+        "total_yards": 513,
         "yet_to_play": [
             "Aaron Jones",
             "Jordan Addison",
@@ -38,9 +38,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
-        "receiving_yards": 124,
+        "receiving_yards": 136,
         "rushing_yards": 85,
-        "total_yards": 430,
+        "total_yards": 442,
         "yet_to_play": [
             "Sam LaPorta",
             "Blake Corum",
@@ -55,10 +55,10 @@
     },
     {
         "owner": "Tyler Smith",
-        "passing_yards": 46,
-        "receiving_yards": 230,
-        "rushing_yards": 101,
-        "total_yards": 377,
+        "passing_yards": 65,
+        "receiving_yards": 228,
+        "rushing_yards": 135,
+        "total_yards": 428,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
@@ -94,9 +94,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 7,
-        "receiving_yards": 102,
-        "rushing_yards": 158,
-        "total_yards": 267,
+        "receiving_yards": 106,
+        "rushing_yards": 161,
+        "total_yards": 274,
         "yet_to_play": [
             "Kenneth Walker",
             "Mason Taylor",
@@ -112,10 +112,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 10,
+        "passing_yards": 21,
         "receiving_yards": 219,
         "rushing_yards": 25,
-        "total_yards": 254,
+        "total_yards": 265,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -131,10 +131,10 @@
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 8,
+        "passing_yards": 28,
         "receiving_yards": 161,
         "rushing_yards": 17,
-        "total_yards": 186,
+        "total_yards": 206,
         "yet_to_play": [
             "Jacoby Brissett",
             "Justin Jefferson",
@@ -150,10 +150,10 @@
     },
     {
         "owner": "Ryan Shannon",
-        "passing_yards": 60,
-        "receiving_yards": 86,
-        "rushing_yards": 19,
-        "total_yards": 165,
+        "passing_yards": 70,
+        "receiving_yards": 92,
+        "rushing_yards": 26,
+        "total_yards": 188,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -171,9 +171,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 128,
-        "rushing_yards": 15,
-        "total_yards": 143,
+        "receiving_yards": 134,
+        "rushing_yards": 13,
+        "total_yards": 147,
         "yet_to_play": [
             "Kyren Williams",
             "Jaylen Waddle",
@@ -192,8 +192,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 80,
         "receiving_yards": 41,
-        "rushing_yards": 2,
-        "total_yards": 123,
+        "rushing_yards": 8,
+        "total_yards": 129,
         "yet_to_play": [
             "Braelon Allen",
             "Omar Cooper"
@@ -212,9 +212,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 85,
+        "receiving_yards": 94,
         "rushing_yards": 2,
-        "total_yards": 87,
+        "total_yards": 96,
         "yet_to_play": [
             "Dak Prescott",
             "Breece Hall",
