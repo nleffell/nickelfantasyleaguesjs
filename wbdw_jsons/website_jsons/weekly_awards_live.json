@@ -2,9 +2,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 296,
-        "receiving_yards": 306,
+        "receiving_yards": 319,
         "rushing_yards": 288,
-        "total_yards": 890,
+        "total_yards": 903,
         "yet_to_play": [],
         "in_play": [
             "CeeDee Lamb"
@@ -13,9 +13,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 215,
-        "receiving_yards": 294,
+        "receiving_yards": 295,
         "rushing_yards": 362,
-        "total_yards": 871,
+        "total_yards": 872,
         "yet_to_play": [
             "Travis Kelce"
         ],
@@ -39,8 +39,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 208,
         "receiving_yards": 335,
-        "rushing_yards": 123,
-        "total_yards": 666,
+        "rushing_yards": 122,
+        "total_yards": 665,
         "yet_to_play": [],
         "in_play": [
             "Braelon Allen",
@@ -90,11 +90,25 @@
         ]
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 145,
+        "receiving_yards": 174,
+        "rushing_yards": 294,
+        "total_yards": 613,
+        "yet_to_play": [
+            "Kenneth Walker"
+        ],
+        "in_play": [
+            "Mason Taylor",
+            "Jonah Coleman"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 318,
-        "rushing_yards": 48,
-        "total_yards": 601,
+        "receiving_yards": 322,
+        "rushing_yards": 54,
+        "total_yards": 611,
         "yet_to_play": [
             "Jahmyr Gibbs",
             "Jameson Williams"
@@ -102,20 +116,6 @@
         "in_play": [
             "Javonte Williams",
             "Brock Bowers"
-        ]
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 145,
-        "receiving_yards": 168,
-        "rushing_yards": 268,
-        "total_yards": 581,
-        "yet_to_play": [
-            "Kenneth Walker"
-        ],
-        "in_play": [
-            "Mason Taylor",
-            "Jonah Coleman"
         ]
     },
     {
@@ -149,10 +149,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 0,
+        "passing_yards": 27,
         "receiving_yards": 193,
         "rushing_yards": 47,
-        "total_yards": 240,
+        "total_yards": 267,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
