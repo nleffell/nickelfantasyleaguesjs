@@ -38,9 +38,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 411,
-        "rushing_yards": 103,
-        "total_yards": 749,
+        "receiving_yards": 428,
+        "rushing_yards": 107,
+        "total_yards": 770,
         "yet_to_play": [
             "Jahmyr Gibbs",
             "Jameson Williams"
@@ -54,8 +54,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
         "receiving_yards": 325,
-        "rushing_yards": 181,
-        "total_yards": 727,
+        "rushing_yards": 182,
+        "total_yards": 728,
         "yet_to_play": [
             "Sam LaPorta"
         ],
@@ -137,8 +137,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 422,
-        "rushing_yards": 154,
-        "total_yards": 576,
+        "rushing_yards": 150,
+        "total_yards": 572,
         "yet_to_play": [],
         "in_play": [
             "Kyren Williams",
@@ -151,8 +151,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 164,
         "receiving_yards": 261,
-        "rushing_yards": 63,
-        "total_yards": 488,
+        "rushing_yards": 67,
+        "total_yards": 492,
         "yet_to_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
