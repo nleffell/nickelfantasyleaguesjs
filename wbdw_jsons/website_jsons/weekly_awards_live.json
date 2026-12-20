@@ -3,14 +3,13 @@
         "owner": "TJ Pickeral",
         "passing_yards": 296,
         "receiving_yards": 306,
-        "rushing_yards": 282,
-        "total_yards": 884,
+        "rushing_yards": 288,
+        "total_yards": 890,
         "yet_to_play": [
             "CeeDee Lamb"
         ],
         "in_play": [
             "Jaylen Warren",
-            "Brenton Strange",
             "Audric Estime"
         ]
     },
@@ -18,15 +17,13 @@
         "owner": "Tyler Smith",
         "passing_yards": 215,
         "receiving_yards": 265,
-        "rushing_yards": 359,
-        "total_yards": 839,
+        "rushing_yards": 362,
+        "total_yards": 842,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
         ],
         "in_play": [
-            "Tony Pollard",
-            "Jakobi Meyers",
             "Sean Tucker",
             "Derrick Henry"
         ]
@@ -42,8 +39,7 @@
             "George Pickens"
         ],
         "in_play": [
-            "Chris Olave",
-            "Tyler Warren"
+            "Chris Olave"
         ]
     },
     {
@@ -63,9 +59,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 208,
-        "receiving_yards": 300,
+        "receiving_yards": 319,
         "rushing_yards": 104,
-        "total_yards": 612,
+        "total_yards": 631,
         "yet_to_play": [],
         "in_play": [
             "Braelon Allen",
@@ -77,10 +73,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 211,
+        "passing_yards": 235,
         "receiving_yards": 318,
         "rushing_yards": 40,
-        "total_yards": 569,
+        "total_yards": 593,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -88,7 +84,6 @@
             "Brock Bowers"
         ],
         "in_play": [
-            "C.J. Stroud",
             "Chris Godwin",
             "Pat Freiermuth"
         ]
@@ -106,16 +101,15 @@
         "in_play": [
             "Jeremiyah Love",
             "Jordyn Tyson",
-            "Adonai Mitchell",
-            "Calvin Ridley"
+            "Adonai Mitchell"
         ]
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 157,
+        "passing_yards": 165,
         "receiving_yards": 249,
         "rushing_yards": 148,
-        "total_yards": 554,
+        "total_yards": 562,
         "yet_to_play": [
             "Justin Jefferson",
             "Amon-Ra St. Brown"
@@ -125,7 +119,6 @@
             "Justice Hill",
             "Travis Etienne",
             "Zay Flowers",
-            "Bhayshul Tuten",
             "DK Metcalf"
         ]
     },
@@ -140,27 +133,22 @@
             "Jonah Coleman"
         ],
         "in_play": [
-            "Anthony Richardson",
-            "Josh Downs",
-            "Mason Taylor",
-            "Jonathan Taylor"
+            "Mason Taylor"
         ]
     },
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
-        "receiving_yards": 226,
+        "receiving_yards": 236,
         "rushing_yards": 85,
-        "total_yards": 532,
+        "total_yards": 542,
         "yet_to_play": [
             "Sam LaPorta",
             "Blake Corum",
             "Pat Bryant"
         ],
         "in_play": [
-            "Carnell Tate",
-            "Ted Hurst",
-            "Parker Washington"
+            "Ted Hurst"
         ]
     },
     {
@@ -174,8 +162,6 @@
             "Jaylen Waddle"
         ],
         "in_play": [
-            "Trevor Lawrence",
-            "Nico Collins",
             "Tyler Allgeier",
             "Garrett Wilson"
         ]
@@ -192,10 +178,8 @@
             "Hunter Henry"
         ],
         "in_play": [
-            "Woody Marks",
             "Breece Hall",
-            "Trey McBride",
-            "Elic Ayomanor"
+            "Trey McBride"
         ]
     }
 ]
