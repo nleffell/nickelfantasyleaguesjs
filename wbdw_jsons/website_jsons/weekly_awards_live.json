@@ -72,6 +72,24 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 181,
+        "receiving_yards": 275,
+        "rushing_yards": 148,
+        "total_yards": 604,
+        "yet_to_play": [
+            "Justin Jefferson",
+            "Amon-Ra St. Brown"
+        ],
+        "in_play": [
+            "Jacoby Brissett",
+            "Justice Hill",
+            "Travis Etienne",
+            "Zay Flowers",
+            "DK Metcalf"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 235,
         "receiving_yards": 318,
@@ -102,24 +120,6 @@
             "Jeremiyah Love",
             "Jordyn Tyson",
             "Adonai Mitchell"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 165,
-        "receiving_yards": 249,
-        "rushing_yards": 148,
-        "total_yards": 562,
-        "yet_to_play": [
-            "Justin Jefferson",
-            "Amon-Ra St. Brown"
-        ],
-        "in_play": [
-            "Jacoby Brissett",
-            "Justice Hill",
-            "Travis Etienne",
-            "Zay Flowers",
-            "DK Metcalf"
         ]
     },
     {
@@ -170,8 +170,8 @@
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 193,
-        "rushing_yards": 10,
-        "total_yards": 203,
+        "rushing_yards": 44,
+        "total_yards": 237,
         "yet_to_play": [
             "Dak Prescott",
             "Rhamondre Stevenson",
