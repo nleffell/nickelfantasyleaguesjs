@@ -20,9 +20,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 104,
-        "receiving_yards": 228,
+        "receiving_yards": 236,
         "rushing_yards": 243,
-        "total_yards": 575,
+        "total_yards": 583,
         "yet_to_play": [
             "Konata Mumpfield",
             "Travis Kelce"
@@ -92,6 +92,25 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 45,
+        "receiving_yards": 279,
+        "rushing_yards": 27,
+        "total_yards": 351,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Brock Bowers"
+        ],
+        "in_play": [
+            "C.J. Stroud",
+            "Tetairoa McMillan",
+            "Chris Godwin",
+            "Pat Freiermuth"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 77,
         "receiving_yards": 195,
@@ -111,30 +130,30 @@
         ]
     },
     {
-        "owner": "Kyle Nester",
-        "passing_yards": 45,
-        "receiving_yards": 263,
-        "rushing_yards": 27,
-        "total_yards": 335,
+        "owner": "Brian Fuquay",
+        "passing_yards": 8,
+        "receiving_yards": 108,
+        "rushing_yards": 218,
+        "total_yards": 334,
         "yet_to_play": [
-            "Javonte Williams",
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Brock Bowers"
+            "Kenneth Walker",
+            "Mason Taylor",
+            "Jonah Coleman"
         ],
         "in_play": [
-            "C.J. Stroud",
-            "Tetairoa McMillan",
-            "Chris Godwin",
-            "Pat Freiermuth"
+            "Anthony Richardson",
+            "Drake London",
+            "Josh Downs",
+            "Jonathan Taylor",
+            "Chase Brown"
         ]
     },
     {
         "owner": "Ryan Shannon",
         "passing_yards": 116,
-        "receiving_yards": 108,
+        "receiving_yards": 129,
         "rushing_yards": 76,
-        "total_yards": 300,
+        "total_yards": 321,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -150,30 +169,11 @@
         ]
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 6,
-        "receiving_yards": 109,
-        "rushing_yards": 172,
-        "total_yards": 287,
-        "yet_to_play": [
-            "Kenneth Walker",
-            "Mason Taylor",
-            "Jonah Coleman"
-        ],
-        "in_play": [
-            "Anthony Richardson",
-            "Drake London",
-            "Josh Downs",
-            "Jonathan Taylor",
-            "Chase Brown"
-        ]
-    },
-    {
         "owner": "Nick Leffell",
         "passing_yards": 135,
         "receiving_yards": 76,
-        "rushing_yards": 48,
-        "total_yards": 259,
+        "rushing_yards": 46,
+        "total_yards": 257,
         "yet_to_play": [
             "Braelon Allen",
             "Omar Cooper"
