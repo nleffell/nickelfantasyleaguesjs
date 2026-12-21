@@ -31,9 +31,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 483,
+        "receiving_yards": 491,
         "rushing_yards": 144,
-        "total_yards": 862,
+        "total_yards": 870,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -64,12 +64,24 @@
         "owner": "Brad Lowe",
         "passing_yards": 327,
         "receiving_yards": 273,
-        "rushing_yards": 96,
-        "total_yards": 696,
+        "rushing_yards": 98,
+        "total_yards": 698,
         "yet_to_play": [],
         "in_play": [
             "Aaron Jones",
             "Jordan Addison"
+        ]
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 181,
+        "receiving_yards": 351,
+        "rushing_yards": 148,
+        "total_yards": 680,
+        "yet_to_play": [],
+        "in_play": [
+            "Justin Jefferson",
+            "Amon-Ra St. Brown"
         ]
     },
     {
@@ -82,18 +94,6 @@
             "Kenneth Walker"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 181,
-        "receiving_yards": 339,
-        "rushing_yards": 148,
-        "total_yards": 668,
-        "yet_to_play": [],
-        "in_play": [
-            "Justin Jefferson",
-            "Amon-Ra St. Brown"
-        ]
     },
     {
         "owner": "Chad Hill",
