@@ -31,9 +31,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 462,
-        "rushing_yards": 121,
-        "total_yards": 818,
+        "receiving_yards": 472,
+        "rushing_yards": 125,
+        "total_yards": 832,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -86,9 +86,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 181,
-        "receiving_yards": 322,
+        "receiving_yards": 330,
         "rushing_yards": 148,
-        "total_yards": 651,
+        "total_yards": 659,
         "yet_to_play": [],
         "in_play": [
             "Justin Jefferson",
