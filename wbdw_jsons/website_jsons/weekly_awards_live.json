@@ -31,9 +31,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 472,
-        "rushing_yards": 139,
-        "total_yards": 846,
+        "receiving_yards": 483,
+        "rushing_yards": 144,
+        "total_yards": 862,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -43,9 +43,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
-        "receiving_yards": 329,
+        "receiving_yards": 333,
         "rushing_yards": 234,
-        "total_yards": 784,
+        "total_yards": 788,
         "yet_to_play": [],
         "in_play": [
             "Sam LaPorta"
