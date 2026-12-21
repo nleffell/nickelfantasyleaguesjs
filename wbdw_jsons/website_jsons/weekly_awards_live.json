@@ -6,10 +6,7 @@
         "rushing_yards": 192,
         "total_yards": 945,
         "yet_to_play": [],
-        "in_play": [
-            "Ashton Jeanty",
-            "George Pickens"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -18,9 +15,7 @@
         "rushing_yards": 288,
         "total_yards": 911,
         "yet_to_play": [],
-        "in_play": [
-            "CeeDee Lamb"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -31,24 +26,19 @@
         "yet_to_play": [
             "Travis Kelce"
         ],
-        "in_play": [
-            "Konata Mumpfield"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 440,
+        "receiving_yards": 441,
         "rushing_yards": 107,
-        "total_yards": 782,
+        "total_yards": 783,
         "yet_to_play": [
             "Jahmyr Gibbs",
             "Jameson Williams"
         ],
-        "in_play": [
-            "Javonte Williams",
-            "Brock Bowers"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -59,10 +49,7 @@
         "yet_to_play": [
             "Sam LaPorta"
         ],
-        "in_play": [
-            "Blake Corum",
-            "Pat Bryant"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -82,9 +69,7 @@
         "yet_to_play": [
             "Kenneth Walker"
         ],
-        "in_play": [
-            "Jonah Coleman"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -119,9 +104,7 @@
         "yet_to_play": [
             "T.J. Hockenson"
         ],
-        "in_play": [
-            "Tyler Higbee"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -130,10 +113,7 @@
         "rushing_yards": 150,
         "total_yards": 572,
         "yet_to_play": [],
-        "in_play": [
-            "Kyren Williams",
-            "Jaylen Waddle"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -145,8 +125,6 @@
             "Rhamondre Stevenson",
             "Hunter Henry"
         ],
-        "in_play": [
-            "Dak Prescott"
-        ]
+        "in_play": []
     }
 ]
