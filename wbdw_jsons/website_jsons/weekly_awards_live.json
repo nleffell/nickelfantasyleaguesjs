@@ -54,9 +54,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 327,
-        "receiving_yards": 315,
+        "receiving_yards": 332,
         "rushing_yards": 127,
-        "total_yards": 769,
+        "total_yards": 786,
         "yet_to_play": [],
         "in_play": [
             "Aaron Jones",
@@ -75,9 +75,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 181,
-        "receiving_yards": 369,
+        "receiving_yards": 382,
         "rushing_yards": 148,
-        "total_yards": 698,
+        "total_yards": 711,
         "yet_to_play": [],
         "in_play": [
             "Justin Jefferson",
@@ -98,9 +98,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 340,
-        "receiving_yards": 287,
+        "receiving_yards": 297,
         "rushing_yards": 9,
-        "total_yards": 636,
+        "total_yards": 646,
         "yet_to_play": [],
         "in_play": [
             "T.J. Hockenson"
