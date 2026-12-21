@@ -31,25 +31,25 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 235,
-        "receiving_yards": 441,
-        "rushing_yards": 109,
-        "total_yards": 785,
-        "yet_to_play": [
+        "receiving_yards": 455,
+        "rushing_yards": 117,
+        "total_yards": 807,
+        "yet_to_play": [],
+        "in_play": [
             "Jahmyr Gibbs",
             "Jameson Williams"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
-        "receiving_yards": 325,
+        "receiving_yards": 329,
         "rushing_yards": 234,
-        "total_yards": 780,
-        "yet_to_play": [
+        "total_yards": 784,
+        "yet_to_play": [],
+        "in_play": [
             "Sam LaPorta"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -77,23 +77,23 @@
         "receiving_yards": 236,
         "rushing_yards": 80,
         "total_yards": 643,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Aaron Jones",
             "Jordan Addison"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Victor Dankens",
         "passing_yards": 181,
-        "receiving_yards": 294,
+        "receiving_yards": 311,
         "rushing_yards": 148,
-        "total_yards": 623,
-        "yet_to_play": [
+        "total_yards": 640,
+        "yet_to_play": [],
+        "in_play": [
             "Justin Jefferson",
             "Amon-Ra St. Brown"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -101,10 +101,10 @@
         "receiving_yards": 269,
         "rushing_yards": 9,
         "total_yards": 618,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "T.J. Hockenson"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Janowicz",
