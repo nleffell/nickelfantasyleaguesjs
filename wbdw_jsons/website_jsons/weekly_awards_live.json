@@ -15,9 +15,7 @@
         "rushing_yards": 366,
         "total_yards": 953,
         "yet_to_play": [],
-        "in_play": [
-            "Travis Kelce"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -53,9 +51,7 @@
         "rushing_yards": 426,
         "total_yards": 798,
         "yet_to_play": [],
-        "in_play": [
-            "Kenneth Walker"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -82,10 +78,7 @@
         "rushing_yards": 176,
         "total_yards": 713,
         "yet_to_play": [],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
