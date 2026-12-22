@@ -29,9 +29,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 215,
-        "receiving_yards": 316,
+        "receiving_yards": 329,
         "rushing_yards": 366,
-        "total_yards": 897,
+        "total_yards": 910,
         "yet_to_play": [],
         "in_play": [
             "Travis Kelce"
@@ -77,8 +77,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 145,
         "receiving_yards": 216,
-        "rushing_yards": 315,
-        "total_yards": 676,
+        "rushing_yards": 320,
+        "total_yards": 681,
         "yet_to_play": [],
         "in_play": [
             "Kenneth Walker"
