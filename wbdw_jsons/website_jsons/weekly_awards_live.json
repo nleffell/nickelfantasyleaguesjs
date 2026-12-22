@@ -29,13 +29,13 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 215,
-        "receiving_yards": 310,
+        "receiving_yards": 316,
         "rushing_yards": 366,
-        "total_yards": 891,
-        "yet_to_play": [
+        "total_yards": 897,
+        "yet_to_play": [],
+        "in_play": [
             "Travis Kelce"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brad Lowe",
@@ -77,12 +77,12 @@
         "owner": "Brian Fuquay",
         "passing_yards": 145,
         "receiving_yards": 216,
-        "rushing_yards": 313,
-        "total_yards": 674,
-        "yet_to_play": [
+        "rushing_yards": 310,
+        "total_yards": 671,
+        "yet_to_play": [],
+        "in_play": [
             "Kenneth Walker"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -108,10 +108,10 @@
         "receiving_yards": 273,
         "rushing_yards": 95,
         "total_yards": 549,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Rhamondre Stevenson",
             "Hunter Henry"
-        ],
-        "in_play": []
+        ]
     }
 ]
