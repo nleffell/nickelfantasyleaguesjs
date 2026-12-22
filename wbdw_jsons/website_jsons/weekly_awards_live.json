@@ -47,6 +47,17 @@
         "in_play": []
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 145,
+        "receiving_yards": 222,
+        "rushing_yards": 426,
+        "total_yards": 793,
+        "yet_to_play": [],
+        "in_play": [
+            "Kenneth Walker"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 221,
         "receiving_yards": 338,
@@ -54,17 +65,6 @@
         "total_yards": 793,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 145,
-        "receiving_yards": 222,
-        "rushing_yards": 421,
-        "total_yards": 788,
-        "yet_to_play": [],
-        "in_play": [
-            "Kenneth Walker"
-        ]
     },
     {
         "owner": "Nick Leffell",
