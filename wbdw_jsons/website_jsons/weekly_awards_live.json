@@ -65,6 +65,17 @@
         "in_play": []
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 145,
+        "receiving_yards": 216,
+        "rushing_yards": 352,
+        "total_yards": 713,
+        "yet_to_play": [],
+        "in_play": [
+            "Kenneth Walker"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 181,
         "receiving_yards": 382,
@@ -72,17 +83,6 @@
         "total_yards": 711,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 145,
-        "receiving_yards": 216,
-        "rushing_yards": 331,
-        "total_yards": 692,
-        "yet_to_play": [],
-        "in_play": [
-            "Kenneth Walker"
-        ]
     },
     {
         "owner": "Chad Hill",
