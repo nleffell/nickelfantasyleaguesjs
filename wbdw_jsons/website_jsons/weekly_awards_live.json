@@ -9,6 +9,17 @@
         "in_play": []
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 215,
+        "receiving_yards": 372,
+        "rushing_yards": 366,
+        "total_yards": 953,
+        "yet_to_play": [],
+        "in_play": [
+            "Travis Kelce"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 257,
         "receiving_yards": 496,
@@ -16,17 +27,6 @@
         "total_yards": 945,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 215,
-        "receiving_yards": 354,
-        "rushing_yards": 366,
-        "total_yards": 935,
-        "yet_to_play": [],
-        "in_play": [
-            "Travis Kelce"
-        ]
     },
     {
         "owner": "TJ Pickeral",
