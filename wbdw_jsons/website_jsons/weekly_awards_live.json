@@ -94,6 +94,18 @@
         "in_play": []
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 181,
+        "receiving_yards": 283,
+        "rushing_yards": 119,
+        "total_yards": 583,
+        "yet_to_play": [],
+        "in_play": [
+            "Rhamondre Stevenson",
+            "Hunter Henry"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 422,
@@ -101,17 +113,5 @@
         "total_yards": 572,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 181,
-        "receiving_yards": 283,
-        "rushing_yards": 106,
-        "total_yards": 570,
-        "yet_to_play": [],
-        "in_play": [
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
     }
 ]
