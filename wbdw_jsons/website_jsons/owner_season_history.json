@@ -508,9 +508,9 @@
             "seasons": 1,
             "playoff_appearances": 1,
             "playoff_wins": 0,
-            "playoff_losses": 0,
+            "playoff_losses": 1,
             "playoff_points_scored": 130.24,
-            "finish": "TBD",
+            "finish": "T-5th",
             "team": "Good Morning Ladies"
         },
         "6": {
@@ -521,9 +521,9 @@
             "seasons": 1,
             "playoff_appearances": 1,
             "playoff_wins": 0,
-            "playoff_losses": 0,
+            "playoff_losses": 1,
             "playoff_points_scored": 122.1,
-            "finish": "TBD",
+            "finish": "T-5th",
             "team": "Anyone Want Bijan?"
         },
         "3": {
@@ -533,7 +533,7 @@
             "agg_record": "104-50-0",
             "seasons": 1,
             "playoff_appearances": 1,
-            "playoff_wins": 0,
+            "playoff_wins": 1,
             "playoff_losses": 0,
             "playoff_points_scored": 152.08,
             "finish": "TBD",
@@ -546,7 +546,7 @@
             "agg_record": "90-64-0",
             "seasons": 1,
             "playoff_appearances": 1,
-            "playoff_wins": 0,
+            "playoff_wins": 1,
             "playoff_losses": 0,
             "playoff_points_scored": 169.4,
             "finish": "TBD",
