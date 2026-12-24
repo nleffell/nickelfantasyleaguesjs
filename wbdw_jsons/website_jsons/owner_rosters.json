@@ -4,7 +4,7 @@
             "name": "Bucky Irving",
             "position": "RB",
             "team": "TB",
-            "starter": "yes",
+            "starter": "no",
             "age": 24,
             "sleeper_rank": 32,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -1150,7 +1150,7 @@
             "name": "Jake Ferguson",
             "position": "TE",
             "team": "DAL",
-            "starter": "yes",
+            "starter": "no",
             "age": 27,
             "sleeper_rank": 97,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
@@ -2003,6 +2003,18 @@
             "fp_pos_rank": 149
         },
         {
+            "name": "Noah Gray",
+            "position": "TE",
+            "team": "KC",
+            "starter": "no",
+            "age": 27,
+            "sleeper_rank": 683,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/noah-gray-15459/",
+            "fp_rank": 457,
+            "fp_pos_rank": 59
+        },
+        {
             "name": "Camden Brown",
             "position": "WR",
             "team": "DAL",
@@ -2011,18 +2023,6 @@
             "sleeper_rank": 608,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
             "roto_link": "https://www.rotowire.com/football/player/camden-brown-19989/",
-            "fp_rank": "NR",
-            "fp_pos_rank": "NR"
-        },
-        {
-            "name": "Kedon Slovis",
-            "position": "QB",
-            "team": "ARI",
-            "starter": "no",
-            "age": 25,
-            "sleeper_rank": 591,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kedon-slovis-17979/",
             "fp_rank": "NR",
             "fp_pos_rank": "NR"
         }
@@ -2643,6 +2643,18 @@
             "fp_pos_rank": 79
         },
         {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "team": "NE",
+            "starter": "yes",
+            "age": 28,
+            "sleeper_rank": 656,
+            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
+            "roto_link": "https://www.rotowire.com/football/player/tommy-devito-16797/",
+            "fp_rank": 368,
+            "fp_pos_rank": 48
+        },
+        {
             "name": "Demond Claiborne",
             "position": "RB",
             "team": "MIN",
@@ -2653,18 +2665,6 @@
             "roto_link": "https://www.rotowire.com/football/player/demond-claiborne-19234/",
             "fp_rank": 404,
             "fp_pos_rank": 89
-        },
-        {
-            "name": "Kyle McCord",
-            "position": "QB",
-            "team": "MIA",
-            "starter": "no",
-            "age": 24,
-            "sleeper_rank": 608,
-            "espn_link": "https://www.espn.com/nfl/player/_/id/None",
-            "roto_link": "https://www.rotowire.com/football/player/kyle-mccord-18498/",
-            "fp_rank": 412,
-            "fp_pos_rank": 54
         },
         {
             "name": "Reggie Virgil",
@@ -3576,7 +3576,7 @@
             "name": "Sean Tucker",
             "position": "RB",
             "team": "TB",
-            "starter": "no",
+            "starter": "yes",
             "age": 25,
             "sleeper_rank": 155,
             "espn_link": "https://www.espn.com/nfl/player/_/id/None",
