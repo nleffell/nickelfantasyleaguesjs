@@ -36,28 +36,28 @@
         "max_possible_points": 2241.6
     },
     {
-        "pick": "7th",
-        "owner": "Tyler Smith",
-        "team": "Grandpa and the Gang",
-        "max_possible_points": 2209.76
-    },
-    {
-        "pick": "8th",
-        "owner": "Ryan Shannon",
-        "team": "no team name",
-        "max_possible_points": 2391.72
-    },
-    {
-        "pick": "9th*",
+        "pick": "7th*",
         "owner": "Brian Fuquay",
         "team": "Anyone Want Bijan?",
         "max_possible_points": 2210.02
     },
     {
-        "pick": "10th*",
+        "pick": "8th*",
         "owner": "Victor Dankens",
         "team": "Good Morning Ladies",
         "max_possible_points": 2249.2
+    },
+    {
+        "pick": "9th",
+        "owner": "Tyler Smith",
+        "team": "Grandpa and the Gang",
+        "max_possible_points": 2209.76
+    },
+    {
+        "pick": "10th",
+        "owner": "Ryan Shannon",
+        "team": "no team name",
+        "max_possible_points": 2391.72
     },
     {
         "pick": "11th",
