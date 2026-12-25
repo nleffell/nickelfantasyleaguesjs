@@ -22,10 +22,10 @@
     },
     {
         "owner": "Kyle Nester",
-        "passing_yards": 33,
+        "passing_yards": 34,
         "receiving_yards": 0,
         "rushing_yards": 5,
-        "total_yards": 38,
+        "total_yards": 39,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -65,9 +65,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 6,
+        "receiving_yards": 7,
         "rushing_yards": 5,
-        "total_yards": 11,
+        "total_yards": 12,
         "yet_to_play": [
             "Trevor Lawrence",
             "Kyren Williams",
