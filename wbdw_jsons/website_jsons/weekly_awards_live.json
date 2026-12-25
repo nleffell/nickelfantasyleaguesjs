@@ -1,31 +1,10 @@
 [
     {
-        "owner": "Kyle Nester",
-        "passing_yards": 35,
-        "receiving_yards": 0,
-        "rushing_yards": 3,
-        "total_yards": 38,
-        "yet_to_play": [
-            "Javonte Williams",
-            "Jahmyr Gibbs",
-            "Jaxon Smith-Njigba",
-            "Jameson Williams",
-            "Tetairoa McMillan",
-            "Brock Bowers",
-            "D'Andre Swift",
-            "Pat Freiermuth",
-            "Tyrone Tracy"
-        ],
-        "in_play": [
-            "C.J. Stroud"
-        ]
-    },
-    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 0,
-        "rushing_yards": 34,
-        "total_yards": 34,
+        "rushing_yards": 33,
+        "total_yards": 33,
         "yet_to_play": [
             "Dak Prescott",
             "Breece Hall",
@@ -39,6 +18,27 @@
         ],
         "in_play": [
             "Woody Marks"
+        ]
+    },
+    {
+        "owner": "Kyle Nester",
+        "passing_yards": 30,
+        "receiving_yards": 0,
+        "rushing_yards": 3,
+        "total_yards": 33,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jahmyr Gibbs",
+            "Jaxon Smith-Njigba",
+            "Jameson Williams",
+            "Tetairoa McMillan",
+            "Brock Bowers",
+            "D'Andre Swift",
+            "Pat Freiermuth",
+            "Tyrone Tracy"
+        ],
+        "in_play": [
+            "C.J. Stroud"
         ]
     },
     {
@@ -64,8 +64,8 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 8,
-        "rushing_yards": 0,
+        "receiving_yards": 3,
+        "rushing_yards": 5,
         "total_yards": 8,
         "yet_to_play": [
             "Trevor Lawrence",
@@ -101,6 +101,27 @@
         ],
         "in_play": [
             "Makai Lemon"
+        ]
+    },
+    {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": -12,
+        "rushing_yards": 13,
+        "total_yards": 1,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Kyle Monangai",
+            "Pat Bryant",
+            "Parker Washington",
+            "Tre Tucker",
+            "Harold Fannin",
+            "Omarion Hampton",
+            "Blake Corum",
+            "Sam LaPorta"
+        ],
+        "in_play": [
+            "Tank Bigsby"
         ]
     },
     {
@@ -223,26 +244,5 @@
             "Derrick Henry"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": -12,
-        "rushing_yards": 6,
-        "total_yards": -6,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Kyle Monangai",
-            "Pat Bryant",
-            "Parker Washington",
-            "Tre Tucker",
-            "Harold Fannin",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Sam LaPorta"
-        ],
-        "in_play": [
-            "Tank Bigsby"
-        ]
     }
 ]
