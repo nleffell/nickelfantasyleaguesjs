@@ -1,5 +1,26 @@
 [
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 11,
+        "rushing_yards": 65,
+        "total_yards": 76,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Elic Ayomanor",
+            "Hunter Henry"
+        ],
+        "in_play": [
+            "Woody Marks"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 60,
         "receiving_yards": 0,
@@ -18,27 +39,6 @@
         ],
         "in_play": [
             "C.J. Stroud"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 11,
-        "rushing_yards": 55,
-        "total_yards": 66,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": [
-            "Woody Marks"
         ]
     },
     {
@@ -85,9 +85,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 0,
-        "receiving_yards": 13,
+        "receiving_yards": 15,
         "rushing_yards": 0,
-        "total_yards": 13,
+        "total_yards": 15,
         "yet_to_play": [
             "Shedeur Sanders",
             "Josh Jacobs",
