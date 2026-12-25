@@ -1,10 +1,10 @@
 [
     {
         "owner": "Kyle Nester",
-        "passing_yards": 85,
+        "passing_yards": 115,
         "receiving_yards": 0,
         "rushing_yards": 15,
-        "total_yards": 100,
+        "total_yards": 130,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -42,6 +42,26 @@
         ]
     },
     {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 67,
+        "rushing_yards": 0,
+        "total_yards": 67,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Zach Charbonnet",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Tee Higgins",
+            "Mike Gesicki",
+            "Kalif Raymond",
+            "Marvin Harrison",
+            "Samaje Perine"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 0,
         "receiving_yards": -12,
@@ -61,26 +81,6 @@
         "in_play": [
             "Tank Bigsby"
         ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 38,
-        "rushing_yards": 0,
-        "total_yards": 38,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Zach Charbonnet",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Kalif Raymond",
-            "Marvin Harrison",
-            "Samaje Perine"
-        ],
-        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -233,15 +233,15 @@
         "total_yards": 0,
         "yet_to_play": [
             "Jordan Love",
-            "Christian McCaffrey",
-            "Tony Pollard",
+            "Sean Tucker",
+            "Derrick Henry",
             "Jakobi Meyers",
             "Konata Mumpfield",
             "DJ Moore",
-            "Isaiah Likely",
-            "Sean Tucker",
             "Travis Kelce",
-            "Derrick Henry"
+            "Christian McCaffrey",
+            "Isaiah Likely",
+            "Tony Pollard"
         ],
         "in_play": []
     }
