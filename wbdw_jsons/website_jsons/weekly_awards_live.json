@@ -16,9 +16,7 @@
             "Pat Freiermuth",
             "Tyrone Tracy"
         ],
-        "in_play": [
-            "C.J. Stroud"
-        ]
+        "in_play": []
     },
     {
         "owner": "Jon Knicely",
@@ -37,9 +35,7 @@
             "Elic Ayomanor",
             "Hunter Henry"
         ],
-        "in_play": [
-            "Woody Marks"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -78,9 +74,7 @@
             "Blake Corum",
             "Sam LaPorta"
         ],
-        "in_play": [
-            "Tank Bigsby"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -99,9 +93,7 @@
             "Bhayshul Tuten",
             "DK Metcalf"
         ],
-        "in_play": [
-            "DeVonta Smith"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -120,9 +112,7 @@
             "Antonio Williams",
             "Germie Bernard"
         ],
-        "in_play": [
-            "Makai Lemon"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -141,9 +131,7 @@
             "Tyler Allgeier",
             "Garrett Wilson"
         ],
-        "in_play": [
-            "Nico Collins"
-        ]
+        "in_play": []
     },
     {
         "owner": "Ryan Shannon",
@@ -153,14 +141,14 @@
         "total_yards": 0,
         "yet_to_play": [
             "Joe Burrow",
-            "Ashton Jeanty",
+            "RJ Harvey",
             "Chuba Hubbard",
             "Chris Olave",
             "Christian Watson",
             "Matthew Golden",
             "Tyler Warren",
             "Ladd McConkey",
-            "RJ Harvey",
+            "Ashton Jeanty",
             "George Pickens"
         ],
         "in_play": []
