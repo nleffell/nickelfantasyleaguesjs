@@ -1,31 +1,10 @@
 [
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 18,
-        "total_yards": 18,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": [
-            "Woody Marks"
-        ]
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 14,
+        "passing_yards": 35,
         "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 14,
+        "rushing_yards": 3,
+        "total_yards": 38,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -39,6 +18,27 @@
         ],
         "in_play": [
             "C.J. Stroud"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 34,
+        "total_yards": 34,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Elic Ayomanor",
+            "Hunter Henry"
+        ],
+        "in_play": [
+            "Woody Marks"
         ]
     },
     {
@@ -62,6 +62,27 @@
         "in_play": []
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 8,
+        "rushing_yards": 0,
+        "total_yards": 8,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Kyren Williams",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Mike Evans",
+            "Chig Okonkwo",
+            "Jaylen Waddle",
+            "Tyler Allgeier",
+            "Garrett Wilson"
+        ],
+        "in_play": [
+            "Nico Collins"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 7,
@@ -80,27 +101,6 @@
         ],
         "in_play": [
             "Makai Lemon"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 3,
-        "rushing_yards": 0,
-        "total_yards": 3,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Kyren Williams",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Mike Evans",
-            "Chig Okonkwo",
-            "Jaylen Waddle",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": [
-            "Nico Collins"
         ]
     },
     {
