@@ -42,6 +42,27 @@
         ]
     },
     {
+        "owner": "Patrick Neafsey",
+        "passing_yards": 0,
+        "receiving_yards": -12,
+        "rushing_yards": 44,
+        "total_yards": 32,
+        "yet_to_play": [
+            "Sam Darnold",
+            "Kyle Monangai",
+            "Pat Bryant",
+            "Parker Washington",
+            "Tre Tucker",
+            "Harold Fannin",
+            "Omarion Hampton",
+            "Blake Corum",
+            "Sam LaPorta"
+        ],
+        "in_play": [
+            "Tank Bigsby"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 6,
@@ -83,6 +104,27 @@
         "in_play": []
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 9,
+        "rushing_yards": 0,
+        "total_yards": 9,
+        "yet_to_play": [
+            "Jacoby Brissett",
+            "Justice Hill",
+            "Travis Etienne",
+            "Justin Jefferson",
+            "Zay Flowers",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "DeVonta Smith"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 7,
@@ -101,48 +143,6 @@
         ],
         "in_play": [
             "Makai Lemon"
-        ]
-    },
-    {
-        "owner": "Patrick Neafsey",
-        "passing_yards": 0,
-        "receiving_yards": -12,
-        "rushing_yards": 14,
-        "total_yards": 2,
-        "yet_to_play": [
-            "Sam Darnold",
-            "Kyle Monangai",
-            "Pat Bryant",
-            "Parker Washington",
-            "Tre Tucker",
-            "Harold Fannin",
-            "Omarion Hampton",
-            "Blake Corum",
-            "Sam LaPorta"
-        ],
-        "in_play": [
-            "Tank Bigsby"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jacoby Brissett",
-            "Justice Hill",
-            "Travis Etienne",
-            "Justin Jefferson",
-            "Zay Flowers",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ],
-        "in_play": [
-            "DeVonta Smith"
         ]
     },
     {
