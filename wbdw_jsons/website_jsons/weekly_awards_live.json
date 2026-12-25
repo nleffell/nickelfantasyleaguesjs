@@ -1,31 +1,10 @@
 [
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 11,
-        "rushing_yards": 65,
-        "total_yards": 76,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": [
-            "Woody Marks"
-        ]
-    },
-    {
         "owner": "Kyle Nester",
-        "passing_yards": 60,
+        "passing_yards": 85,
         "receiving_yards": 0,
         "rushing_yards": 15,
-        "total_yards": 75,
+        "total_yards": 100,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -39,6 +18,27 @@
         ],
         "in_play": [
             "C.J. Stroud"
+        ]
+    },
+    {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 11,
+        "rushing_yards": 68,
+        "total_yards": 79,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Elic Ayomanor",
+            "Hunter Henry"
+        ],
+        "in_play": [
+            "Woody Marks"
         ]
     },
     {
@@ -65,9 +65,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 18,
+        "receiving_yards": 38,
         "rushing_yards": 0,
-        "total_yards": 18,
+        "total_yards": 38,
         "yet_to_play": [
             "Brock Purdy",
             "Zach Charbonnet",
