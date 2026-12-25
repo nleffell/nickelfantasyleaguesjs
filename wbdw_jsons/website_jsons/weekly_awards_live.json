@@ -1,5 +1,88 @@
 [
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 19,
+        "total_yards": 19,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Elic Ayomanor",
+            "Hunter Henry"
+        ],
+        "in_play": [
+            "Woody Marks"
+        ]
+    },
+    {
+        "owner": "Kyle Nester",
+        "passing_yards": 13,
+        "receiving_yards": 0,
+        "rushing_yards": 0,
+        "total_yards": 13,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jahmyr Gibbs",
+            "Jaxon Smith-Njigba",
+            "Jameson Williams",
+            "Tetairoa McMillan",
+            "Brock Bowers",
+            "D'Andre Swift",
+            "Pat Freiermuth",
+            "Tyrone Tracy"
+        ],
+        "in_play": [
+            "C.J. Stroud"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 10,
+        "rushing_yards": 0,
+        "total_yards": 10,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Zach Charbonnet",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Tee Higgins",
+            "Mike Gesicki",
+            "Kalif Raymond",
+            "Marvin Harrison",
+            "Samaje Perine"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 3,
+        "rushing_yards": 0,
+        "total_yards": 3,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Kyren Williams",
+            "Bijan Robinson",
+            "Ja'Marr Chase",
+            "Mike Evans",
+            "Chig Okonkwo",
+            "Jaylen Waddle",
+            "Tyler Allgeier",
+            "Garrett Wilson"
+        ],
+        "in_play": [
+            "Nico Collins"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -14,10 +97,11 @@
             "Emeka Egbuka",
             "Kyle Pitts",
             "Antonio Williams",
-            "Germie Bernard",
-            "Makai Lemon"
+            "Germie Bernard"
         ],
-        "in_play": []
+        "in_play": [
+            "Makai Lemon"
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -29,7 +113,6 @@
             "Jacoby Brissett",
             "Justice Hill",
             "Travis Etienne",
-            "DeVonta Smith",
             "Justin Jefferson",
             "Zay Flowers",
             "George Kittle",
@@ -37,7 +120,9 @@
             "Bhayshul Tuten",
             "DK Metcalf"
         ],
-        "in_play": []
+        "in_play": [
+            "DeVonta Smith"
+        ]
     },
     {
         "owner": "Ryan Shannon",
@@ -120,86 +205,6 @@
         "in_play": []
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Kyren Williams",
-            "Bijan Robinson",
-            "Ja'Marr Chase",
-            "Nico Collins",
-            "Mike Evans",
-            "Chig Okonkwo",
-            "Jaylen Waddle",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Woody Marks",
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Elic Ayomanor",
-            "Hunter Henry"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "C.J. Stroud",
-            "Javonte Williams",
-            "Jahmyr Gibbs",
-            "Jaxon Smith-Njigba",
-            "Jameson Williams",
-            "Tetairoa McMillan",
-            "Brock Bowers",
-            "D'Andre Swift",
-            "Pat Freiermuth",
-            "Tyrone Tracy"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Zach Charbonnet",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Kalif Raymond",
-            "Marvin Harrison",
-            "Samaje Perine"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -228,7 +233,6 @@
         "yet_to_play": [
             "Sam Darnold",
             "Kyle Monangai",
-            "Tank Bigsby",
             "Pat Bryant",
             "Parker Washington",
             "Tre Tucker",
@@ -237,6 +241,8 @@
             "Blake Corum",
             "Sam LaPorta"
         ],
-        "in_play": []
+        "in_play": [
+            "Tank Bigsby"
+        ]
     }
 ]
