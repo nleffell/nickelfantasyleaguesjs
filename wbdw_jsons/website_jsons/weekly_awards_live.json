@@ -1,10 +1,10 @@
 [
     {
         "owner": "Kyle Nester",
-        "passing_yards": 52,
+        "passing_yards": 60,
         "receiving_yards": 0,
         "rushing_yards": 13,
-        "total_yards": 65,
+        "total_yards": 73,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
@@ -65,9 +65,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 14,
+        "receiving_yards": 18,
         "rushing_yards": 0,
-        "total_yards": 14,
+        "total_yards": 18,
         "yet_to_play": [
             "Brock Purdy",
             "Zach Charbonnet",
