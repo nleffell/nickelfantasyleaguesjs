@@ -1,5 +1,26 @@
 [
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 30,
+        "receiving_yards": 0,
+        "rushing_yards": 5,
+        "total_yards": 35,
+        "yet_to_play": [
+            "Javonte Williams",
+            "Jahmyr Gibbs",
+            "Jaxon Smith-Njigba",
+            "Jameson Williams",
+            "Tetairoa McMillan",
+            "Brock Bowers",
+            "D'Andre Swift",
+            "Pat Freiermuth",
+            "Tyrone Tracy"
+        ],
+        "in_play": [
+            "C.J. Stroud"
+        ]
+    },
+    {
         "owner": "Jon Knicely",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -18,27 +39,6 @@
         ],
         "in_play": [
             "Woody Marks"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 30,
-        "receiving_yards": 0,
-        "rushing_yards": 3,
-        "total_yards": 33,
-        "yet_to_play": [
-            "Javonte Williams",
-            "Jahmyr Gibbs",
-            "Jaxon Smith-Njigba",
-            "Jameson Williams",
-            "Tetairoa McMillan",
-            "Brock Bowers",
-            "D'Andre Swift",
-            "Pat Freiermuth",
-            "Tyrone Tracy"
-        ],
-        "in_play": [
-            "C.J. Stroud"
         ]
     },
     {
