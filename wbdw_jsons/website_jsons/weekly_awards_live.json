@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 162,
-        "rushing_yards": 203,
-        "total_yards": 656,
+        "rushing_yards": 197,
+        "total_yards": 650,
         "yet_to_play": [
             "CeeDee Lamb",
             "Cam Skattebo"
@@ -18,8 +18,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
         "receiving_yards": 156,
-        "rushing_yards": 204,
-        "total_yards": 533,
+        "rushing_yards": 206,
+        "total_yards": 535,
         "yet_to_play": [
             "Parker Washington",
             "Tre Tucker",
@@ -97,6 +97,26 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 0,
+        "receiving_yards": 118,
+        "rushing_yards": 128,
+        "total_yards": 246,
+        "yet_to_play": [
+            "Dak Prescott",
+            "Elic Ayomanor"
+        ],
+        "in_play": [
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Hunter Henry"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 189,
@@ -131,31 +151,11 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 112,
-        "rushing_yards": 108,
-        "total_yards": 220,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Elic Ayomanor"
-        ],
-        "in_play": [
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Hunter Henry"
-        ]
-    },
-    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 162,
-        "rushing_yards": 54,
-        "total_yards": 216,
+        "receiving_yards": 168,
+        "rushing_yards": 58,
+        "total_yards": 226,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
@@ -168,10 +168,10 @@
     },
     {
         "owner": "Victor Dankens",
-        "passing_yards": 28,
+        "passing_yards": 44,
         "receiving_yards": 114,
-        "rushing_yards": 46,
-        "total_yards": 188,
+        "rushing_yards": 49,
+        "total_yards": 207,
         "yet_to_play": [
             "George Kittle",
             "Amon-Ra St. Brown",
@@ -189,8 +189,8 @@
         "owner": "Chad Hill",
         "passing_yards": 13,
         "receiving_yards": 139,
-        "rushing_yards": 0,
-        "total_yards": 152,
+        "rushing_yards": 1,
+        "total_yards": 153,
         "yet_to_play": [
             "Mike Washington"
         ],
