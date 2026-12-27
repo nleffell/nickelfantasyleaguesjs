@@ -15,9 +15,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 235,
-        "rushing_yards": 215,
-        "total_yards": 720,
+        "receiving_yards": 253,
+        "rushing_yards": 220,
+        "total_yards": 743,
         "yet_to_play": [
             "Jakobi Meyers",
             "Isaiah Likely"
@@ -26,6 +26,17 @@
             "Travis Kelce",
             "Christian McCaffrey",
             "Tony Pollard"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 185,
+        "receiving_yards": 307,
+        "rushing_yards": 210,
+        "total_yards": 702,
+        "yet_to_play": [],
+        "in_play": [
+            "Brock Purdy"
         ]
     },
     {
@@ -53,17 +64,6 @@
         ],
         "in_play": [
             "George Kittle"
-        ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 169,
-        "receiving_yards": 307,
-        "rushing_yards": 210,
-        "total_yards": 686,
-        "yet_to_play": [],
-        "in_play": [
-            "Brock Purdy"
         ]
     },
     {
