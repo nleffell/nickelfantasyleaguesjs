@@ -15,9 +15,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 253,
-        "rushing_yards": 220,
-        "total_yards": 743,
+        "receiving_yards": 269,
+        "rushing_yards": 223,
+        "total_yards": 762,
         "yet_to_play": [
             "Jakobi Meyers",
             "Isaiah Likely"
@@ -148,8 +148,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 146,
-        "rushing_yards": 192,
-        "total_yards": 338,
+        "rushing_yards": 210,
+        "total_yards": 356,
         "yet_to_play": [
             "Jared Goff",
             "Brian Thomas"
