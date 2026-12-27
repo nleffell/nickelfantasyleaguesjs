@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 162,
-        "rushing_yards": 219,
-        "total_yards": 672,
+        "rushing_yards": 223,
+        "total_yards": 676,
         "yet_to_play": [
             "CeeDee Lamb",
             "Cam Skattebo"
@@ -34,8 +34,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 126,
         "receiving_yards": 324,
-        "rushing_yards": 151,
-        "total_yards": 601,
+        "rushing_yards": 153,
+        "total_yards": 603,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -82,9 +82,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 0,
-        "receiving_yards": 377,
+        "receiving_yards": 376,
         "rushing_yards": 120,
-        "total_yards": 497,
+        "total_yards": 496,
         "yet_to_play": [
             "Patrick Mahomes",
             "Malik Nabers"
@@ -119,8 +119,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 270,
         "receiving_yards": 74,
-        "rushing_yards": 104,
-        "total_yards": 448,
+        "rushing_yards": 107,
+        "total_yards": 451,
         "yet_to_play": [
             "Jakobi Meyers",
             "Travis Kelce",
@@ -170,9 +170,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 182,
-        "rushing_yards": 137,
-        "total_yards": 319,
+        "receiving_yards": 189,
+        "rushing_yards": 146,
+        "total_yards": 335,
         "yet_to_play": [
             "Dak Prescott",
             "Elic Ayomanor"
