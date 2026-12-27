@@ -3,16 +3,16 @@
         "owner": "Ryan Shannon",
         "passing_yards": 126,
         "receiving_yards": 398,
-        "rushing_yards": 159,
-        "total_yards": 683,
+        "rushing_yards": 182,
+        "total_yards": 706,
         "yet_to_play": [
-            "Ashton Jeanty",
             "George Pickens"
         ],
         "in_play": [
             "Chuba Hubbard",
             "Chris Olave",
-            "Ladd McConkey"
+            "Ladd McConkey",
+            "Ashton Jeanty"
         ]
     },
     {
@@ -38,10 +38,10 @@
         "total_yards": 639,
         "yet_to_play": [
             "Parker Washington",
-            "Tre Tucker",
             "Sam LaPorta"
         ],
         "in_play": [
+            "Tre Tucker",
             "Harold Fannin",
             "Omarion Hampton"
         ]
@@ -71,13 +71,11 @@
         "receiving_yards": 296,
         "rushing_yards": 88,
         "total_yards": 556,
-        "yet_to_play": [
-            "Mike Washington"
-        ],
+        "yet_to_play": [],
         "in_play": [
             "Bryce Young",
+            "Mike Washington",
             "Jordyn Tyson",
-            "Adonai Mitchell",
             "Tommy Tremble",
             "Jahan Dotson",
             "Jeremiyah Love"
@@ -86,16 +84,14 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 0,
-        "receiving_yards": 410,
+        "receiving_yards": 409,
         "rushing_yards": 134,
-        "total_yards": 544,
+        "total_yards": 543,
         "yet_to_play": [
             "Patrick Mahomes",
             "Malik Nabers"
         ],
         "in_play": [
-            "Braelon Allen",
-            "Omar Cooper",
             "Emeka Egbuka",
             "Kyle Pitts",
             "Germie Bernard"
@@ -125,46 +121,45 @@
             "Jakobi Meyers",
             "Travis Kelce",
             "Christian McCaffrey",
-            "Isaiah Likely",
-            "Tony Pollard"
+            "Isaiah Likely"
         ],
         "in_play": [
             "Sean Tucker",
-            "Derrick Henry"
+            "Derrick Henry",
+            "Tony Pollard"
         ]
     },
     {
         "owner": "Kyle Nester",
         "passing_yards": 114,
-        "receiving_yards": 255,
+        "receiving_yards": 269,
         "rushing_yards": 79,
-        "total_yards": 448,
+        "total_yards": 462,
         "yet_to_play": [
             "Javonte Williams",
             "Jahmyr Gibbs",
             "Jameson Williams",
-            "Brock Bowers",
             "Jordan Watkins",
             "Tyrone Tracy"
         ],
         "in_play": [
-            "Tetairoa McMillan"
+            "Tetairoa McMillan",
+            "Brock Bowers"
         ]
     },
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 320,
-        "rushing_yards": 91,
-        "total_yards": 411,
+        "rushing_yards": 127,
+        "total_yards": 447,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
         "in_play": [
             "Brian Robinson",
             "Harrison Wallace",
-            "Tyler Allgeier",
-            "Garrett Wilson"
+            "Tyler Allgeier"
         ]
     },
     {
@@ -174,17 +169,14 @@
         "rushing_yards": 158,
         "total_yards": 370,
         "yet_to_play": [
-            "Dak Prescott",
-            "Elic Ayomanor"
+            "Dak Prescott"
         ],
         "in_play": [
-            "Breece Hall",
             "Denzel Boston",
             "Quentin Johnston",
             "KC Concepcion",
             "Trey McBride",
-            "Rhamondre Stevenson",
-            "Hunter Henry"
+            "Elic Ayomanor"
         ]
     },
     {
@@ -196,11 +188,10 @@
         "yet_to_play": [
             "Jared Goff",
             "Kenneth Walker",
-            "Brian Thomas",
-            "Gunnar Helm"
+            "Brian Thomas"
         ],
         "in_play": [
-            "Mason Taylor"
+            "Gunnar Helm"
         ]
     }
 ]
