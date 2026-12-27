@@ -54,10 +54,10 @@
     },
     {
         "owner": "Nick Leffell",
-        "passing_yards": 47,
+        "passing_yards": 54,
         "receiving_yards": 409,
         "rushing_yards": 134,
-        "total_yards": 590,
+        "total_yards": 597,
         "yet_to_play": [
             "Malik Nabers"
         ],
@@ -91,8 +91,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 270,
         "receiving_yards": 126,
-        "rushing_yards": 177,
-        "total_yards": 573,
+        "rushing_yards": 180,
+        "total_yards": 576,
         "yet_to_play": [
             "Jakobi Meyers",
             "Isaiah Likely"
@@ -148,8 +148,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 96,
-        "rushing_yards": 165,
-        "total_yards": 261,
+        "rushing_yards": 166,
+        "total_yards": 262,
         "yet_to_play": [
             "Jared Goff",
             "Brian Thomas"
