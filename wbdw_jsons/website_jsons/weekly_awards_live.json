@@ -17,9 +17,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
-        "receiving_yards": 164,
+        "receiving_yards": 173,
         "rushing_yards": 225,
-        "total_yards": 562,
+        "total_yards": 571,
         "yet_to_play": [
             "Parker Washington",
             "Tre Tucker",
@@ -48,8 +48,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 126,
         "receiving_yards": 286,
-        "rushing_yards": 64,
-        "total_yards": 476,
+        "rushing_yards": 65,
+        "total_yards": 477,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -97,27 +97,11 @@
         ]
     },
     {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 221,
-        "rushing_yards": 84,
-        "total_yards": 305,
-        "yet_to_play": [
-            "Trevor Lawrence"
-        ],
-        "in_play": [
-            "Brian Robinson",
-            "Harrison Wallace",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ]
-    },
-    {
         "owner": "Victor Dankens",
-        "passing_yards": 86,
+        "passing_yards": 130,
         "receiving_yards": 141,
         "rushing_yards": 61,
-        "total_yards": 288,
+        "total_yards": 332,
         "yet_to_play": [
             "George Kittle",
             "Amon-Ra St. Brown",
@@ -134,9 +118,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 55,
-        "receiving_yards": 177,
+        "receiving_yards": 221,
         "rushing_yards": 50,
-        "total_yards": 282,
+        "total_yards": 326,
         "yet_to_play": [
             "Mike Washington"
         ],
@@ -147,6 +131,40 @@
             "Tommy Tremble",
             "Jahan Dotson",
             "Jeremiyah Love"
+        ]
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 0,
+        "receiving_yards": 260,
+        "rushing_yards": 52,
+        "total_yards": 312,
+        "yet_to_play": [
+            "Patrick Mahomes",
+            "Malik Nabers"
+        ],
+        "in_play": [
+            "Braelon Allen",
+            "Omar Cooper",
+            "Emeka Egbuka",
+            "Kyle Pitts",
+            "Germie Bernard"
+        ]
+    },
+    {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 221,
+        "rushing_yards": 84,
+        "total_yards": 305,
+        "yet_to_play": [
+            "Trevor Lawrence"
+        ],
+        "in_play": [
+            "Brian Robinson",
+            "Harrison Wallace",
+            "Tyler Allgeier",
+            "Garrett Wilson"
         ]
     },
     {
@@ -183,24 +201,6 @@
         ],
         "in_play": [
             "Mason Taylor"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 0,
-        "receiving_yards": 189,
-        "rushing_yards": 52,
-        "total_yards": 241,
-        "yet_to_play": [
-            "Patrick Mahomes",
-            "Malik Nabers"
-        ],
-        "in_play": [
-            "Braelon Allen",
-            "Omar Cooper",
-            "Emeka Egbuka",
-            "Kyle Pitts",
-            "Germie Bernard"
         ]
     }
 ]
