@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 162,
-        "rushing_yards": 201,
-        "total_yards": 654,
+        "rushing_yards": 209,
+        "total_yards": 662,
         "yet_to_play": [
             "CeeDee Lamb",
             "Cam Skattebo"
@@ -64,8 +64,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 270,
         "receiving_yards": 72,
-        "rushing_yards": 29,
-        "total_yards": 371,
+        "rushing_yards": 34,
+        "total_yards": 376,
         "yet_to_play": [
             "Jakobi Meyers",
             "Travis Kelce",
@@ -99,9 +99,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 216,
+        "receiving_yards": 221,
         "rushing_yards": 59,
-        "total_yards": 275,
+        "total_yards": 280,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
@@ -135,9 +135,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 86,
-        "receiving_yards": 114,
+        "receiving_yards": 118,
         "rushing_yards": 55,
-        "total_yards": 255,
+        "total_yards": 259,
         "yet_to_play": [
             "George Kittle",
             "Amon-Ra St. Brown",
@@ -152,11 +152,27 @@
         ]
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 0,
+        "receiving_yards": 96,
+        "rushing_yards": 148,
+        "total_yards": 244,
+        "yet_to_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "Brian Thomas",
+            "Gunnar Helm"
+        ],
+        "in_play": [
+            "Mason Taylor"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 189,
-        "rushing_yards": 50,
-        "total_yards": 239,
+        "rushing_yards": 52,
+        "total_yards": 241,
         "yet_to_play": [
             "Patrick Mahomes",
             "Malik Nabers"
@@ -185,22 +201,6 @@
             "Tommy Tremble",
             "Jahan Dotson",
             "Jeremiyah Love"
-        ]
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 0,
-        "receiving_yards": 81,
-        "rushing_yards": 148,
-        "total_yards": 229,
-        "yet_to_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "Brian Thomas",
-            "Gunnar Helm"
-        ],
-        "in_play": [
-            "Mason Taylor"
         ]
     }
 ]
