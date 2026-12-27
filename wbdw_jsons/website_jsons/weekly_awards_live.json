@@ -18,8 +18,8 @@
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
         "receiving_yards": 137,
-        "rushing_yards": 199,
-        "total_yards": 509,
+        "rushing_yards": 202,
+        "total_yards": 512,
         "yet_to_play": [
             "Parker Washington",
             "Tre Tucker",
@@ -48,8 +48,8 @@
         "owner": "Ryan Shannon",
         "passing_yards": 126,
         "receiving_yards": 271,
-        "rushing_yards": 46,
-        "total_yards": 443,
+        "rushing_yards": 47,
+        "total_yards": 444,
         "yet_to_play": [
             "Ashton Jeanty",
             "George Pickens"
@@ -64,8 +64,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 270,
         "receiving_yards": 70,
-        "rushing_yards": 13,
-        "total_yards": 353,
+        "rushing_yards": 15,
+        "total_yards": 355,
         "yet_to_play": [
             "Jakobi Meyers",
             "Travis Kelce",
@@ -115,9 +115,9 @@
     {
         "owner": "Nick Leffell",
         "passing_yards": 0,
-        "receiving_yards": 157,
-        "rushing_yards": 29,
-        "total_yards": 186,
+        "receiving_yards": 161,
+        "rushing_yards": 39,
+        "total_yards": 200,
         "yet_to_play": [
             "Patrick Mahomes",
             "Malik Nabers"
@@ -134,8 +134,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 145,
-        "rushing_yards": 19,
-        "total_yards": 164,
+        "rushing_yards": 30,
+        "total_yards": 175,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
@@ -149,9 +149,9 @@
     {
         "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 32,
-        "rushing_yards": 87,
-        "total_yards": 119,
+        "receiving_yards": 47,
+        "rushing_yards": 100,
+        "total_yards": 147,
         "yet_to_play": [
             "Dak Prescott",
             "Elic Ayomanor"
@@ -170,8 +170,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 2,
         "receiving_yards": 105,
-        "rushing_yards": 7,
-        "total_yards": 114,
+        "rushing_yards": 32,
+        "total_yards": 139,
         "yet_to_play": [
             "George Kittle",
             "Amon-Ra St. Brown",
