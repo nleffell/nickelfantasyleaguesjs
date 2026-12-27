@@ -63,9 +63,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 79,
+        "receiving_yards": 80,
         "rushing_yards": 22,
-        "total_yards": 371,
+        "total_yards": 372,
         "yet_to_play": [
             "Jakobi Meyers",
             "Travis Kelce",
@@ -97,6 +97,24 @@
         ]
     },
     {
+        "owner": "Nick Leffell",
+        "passing_yards": 0,
+        "receiving_yards": 189,
+        "rushing_yards": 40,
+        "total_yards": 229,
+        "yet_to_play": [
+            "Patrick Mahomes",
+            "Malik Nabers"
+        ],
+        "in_play": [
+            "Braelon Allen",
+            "Omar Cooper",
+            "Emeka Egbuka",
+            "Kyle Pitts",
+            "Germie Bernard"
+        ]
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 81,
@@ -113,29 +131,31 @@
         ]
     },
     {
-        "owner": "Nick Leffell",
+        "owner": "Jon Knicely",
         "passing_yards": 0,
-        "receiving_yards": 176,
-        "rushing_yards": 40,
-        "total_yards": 216,
+        "receiving_yards": 105,
+        "rushing_yards": 108,
+        "total_yards": 213,
         "yet_to_play": [
-            "Patrick Mahomes",
-            "Malik Nabers"
+            "Dak Prescott",
+            "Elic Ayomanor"
         ],
         "in_play": [
-            "Braelon Allen",
-            "Omar Cooper",
-            "Emeka Egbuka",
-            "Kyle Pitts",
-            "Germie Bernard"
+            "Breece Hall",
+            "Denzel Boston",
+            "Quentin Johnston",
+            "KC Concepcion",
+            "Trey McBride",
+            "Rhamondre Stevenson",
+            "Hunter Henry"
         ]
     },
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 145,
-        "rushing_yards": 51,
-        "total_yards": 196,
+        "rushing_yards": 54,
+        "total_yards": 199,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
@@ -163,26 +183,6 @@
             "Travis Etienne",
             "Zay Flowers",
             "DK Metcalf"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 0,
-        "receiving_yards": 66,
-        "rushing_yards": 106,
-        "total_yards": 172,
-        "yet_to_play": [
-            "Dak Prescott",
-            "Elic Ayomanor"
-        ],
-        "in_play": [
-            "Breece Hall",
-            "Denzel Boston",
-            "Quentin Johnston",
-            "KC Concepcion",
-            "Trey McBride",
-            "Rhamondre Stevenson",
-            "Hunter Henry"
         ]
     },
     {
