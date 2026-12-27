@@ -3,8 +3,8 @@
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 154,
-        "rushing_yards": 167,
-        "total_yards": 612,
+        "rushing_yards": 181,
+        "total_yards": 626,
         "yet_to_play": [
             "CeeDee Lamb",
             "Cam Skattebo"
@@ -116,8 +116,8 @@
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 161,
-        "rushing_yards": 39,
-        "total_yards": 200,
+        "rushing_yards": 40,
+        "total_yards": 201,
         "yet_to_play": [
             "Patrick Mahomes",
             "Malik Nabers"
@@ -134,8 +134,8 @@
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 145,
-        "rushing_yards": 30,
-        "total_yards": 175,
+        "rushing_yards": 35,
+        "total_yards": 180,
         "yet_to_play": [
             "Trevor Lawrence"
         ],
@@ -188,9 +188,9 @@
     {
         "owner": "Chad Hill",
         "passing_yards": 4,
-        "receiving_yards": 91,
-        "rushing_yards": -2,
-        "total_yards": 93,
+        "receiving_yards": 114,
+        "rushing_yards": 0,
+        "total_yards": 118,
         "yet_to_play": [
             "Mike Washington"
         ],
