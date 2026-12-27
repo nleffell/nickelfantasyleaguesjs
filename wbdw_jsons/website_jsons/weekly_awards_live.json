@@ -13,6 +13,19 @@
         ]
     },
     {
+        "owner": "Nick Leffell",
+        "passing_yards": 151,
+        "receiving_yards": 409,
+        "rushing_yards": 135,
+        "total_yards": 695,
+        "yet_to_play": [
+            "Malik Nabers"
+        ],
+        "in_play": [
+            "Patrick Mahomes"
+        ]
+    },
+    {
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 162,
@@ -39,6 +52,22 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 270,
+        "receiving_yards": 191,
+        "rushing_yards": 187,
+        "total_yards": 648,
+        "yet_to_play": [
+            "Jakobi Meyers",
+            "Isaiah Likely"
+        ],
+        "in_play": [
+            "Travis Kelce",
+            "Christian McCaffrey",
+            "Tony Pollard"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
         "receiving_yards": 219,
@@ -50,35 +79,6 @@
         ],
         "in_play": [
             "Tre Tucker"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 100,
-        "receiving_yards": 409,
-        "rushing_yards": 135,
-        "total_yards": 644,
-        "yet_to_play": [
-            "Malik Nabers"
-        ],
-        "in_play": [
-            "Patrick Mahomes"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 270,
-        "receiving_yards": 175,
-        "rushing_yards": 186,
-        "total_yards": 631,
-        "yet_to_play": [
-            "Jakobi Meyers",
-            "Isaiah Likely"
-        ],
-        "in_play": [
-            "Travis Kelce",
-            "Christian McCaffrey",
-            "Tony Pollard"
         ]
     },
     {
@@ -147,9 +147,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
-        "receiving_yards": 96,
-        "rushing_yards": 175,
-        "total_yards": 271,
+        "receiving_yards": 139,
+        "rushing_yards": 191,
+        "total_yards": 330,
         "yet_to_play": [
             "Jared Goff",
             "Brian Thomas"
