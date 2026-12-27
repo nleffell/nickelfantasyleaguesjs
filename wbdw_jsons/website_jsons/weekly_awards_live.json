@@ -13,6 +13,22 @@
         ]
     },
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 270,
+        "receiving_yards": 233,
+        "rushing_yards": 208,
+        "total_yards": 711,
+        "yet_to_play": [
+            "Jakobi Meyers",
+            "Isaiah Likely"
+        ],
+        "in_play": [
+            "Travis Kelce",
+            "Christian McCaffrey",
+            "Tony Pollard"
+        ]
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 155,
         "receiving_yards": 409,
@@ -26,19 +42,28 @@
         ]
     },
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 270,
-        "receiving_yards": 228,
-        "rushing_yards": 198,
-        "total_yards": 696,
+        "owner": "Victor Dankens",
+        "passing_yards": 293,
+        "receiving_yards": 239,
+        "rushing_yards": 165,
+        "total_yards": 697,
         "yet_to_play": [
-            "Jakobi Meyers",
-            "Isaiah Likely"
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten"
         ],
         "in_play": [
-            "Travis Kelce",
-            "Christian McCaffrey",
-            "Tony Pollard"
+            "George Kittle"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 169,
+        "receiving_yards": 307,
+        "rushing_yards": 210,
+        "total_yards": 686,
+        "yet_to_play": [],
+        "in_play": [
+            "Brock Purdy"
         ]
     },
     {
@@ -52,31 +77,6 @@
             "Cam Skattebo"
         ],
         "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 293,
-        "receiving_yards": 217,
-        "rushing_yards": 165,
-        "total_yards": 675,
-        "yet_to_play": [
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten"
-        ],
-        "in_play": [
-            "George Kittle"
-        ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 142,
-        "receiving_yards": 307,
-        "rushing_yards": 210,
-        "total_yards": 659,
-        "yet_to_play": [],
-        "in_play": [
-            "Brock Purdy"
-        ]
     },
     {
         "owner": "Patrick Neafsey",
