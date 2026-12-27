@@ -54,15 +54,31 @@
     },
     {
         "owner": "Nick Leffell",
-        "passing_yards": 71,
+        "passing_yards": 95,
         "receiving_yards": 409,
         "rushing_yards": 134,
-        "total_yards": 614,
+        "total_yards": 638,
         "yet_to_play": [
             "Malik Nabers"
         ],
         "in_play": [
             "Patrick Mahomes"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 270,
+        "receiving_yards": 171,
+        "rushing_yards": 183,
+        "total_yards": 624,
+        "yet_to_play": [
+            "Jakobi Meyers",
+            "Isaiah Likely"
+        ],
+        "in_play": [
+            "Travis Kelce",
+            "Christian McCaffrey",
+            "Tony Pollard"
         ]
     },
     {
@@ -74,22 +90,6 @@
         "yet_to_play": [],
         "in_play": [
             "Brock Purdy"
-        ]
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 270,
-        "receiving_yards": 154,
-        "rushing_yards": 183,
-        "total_yards": 607,
-        "yet_to_play": [
-            "Jakobi Meyers",
-            "Isaiah Likely"
-        ],
-        "in_play": [
-            "Travis Kelce",
-            "Christian McCaffrey",
-            "Tony Pollard"
         ]
     },
     {
