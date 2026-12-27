@@ -2,9 +2,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 126,
-        "receiving_yards": 422,
+        "receiving_yards": 430,
         "rushing_yards": 224,
-        "total_yards": 772,
+        "total_yards": 780,
         "yet_to_play": [
             "George Pickens"
         ],
@@ -41,15 +41,28 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
-        "receiving_yards": 211,
+        "receiving_yards": 219,
         "rushing_yards": 255,
-        "total_yards": 639,
+        "total_yards": 647,
         "yet_to_play": [
             "Parker Washington",
             "Sam LaPorta"
         ],
         "in_play": [
             "Tre Tucker"
+        ]
+    },
+    {
+        "owner": "Nick Leffell",
+        "passing_yards": 71,
+        "receiving_yards": 409,
+        "rushing_yards": 134,
+        "total_yards": 614,
+        "yet_to_play": [
+            "Malik Nabers"
+        ],
+        "in_play": [
+            "Patrick Mahomes"
         ]
     },
     {
@@ -77,19 +90,6 @@
             "Travis Kelce",
             "Christian McCaffrey",
             "Tony Pollard"
-        ]
-    },
-    {
-        "owner": "Nick Leffell",
-        "passing_yards": 54,
-        "receiving_yards": 409,
-        "rushing_yards": 134,
-        "total_yards": 597,
-        "yet_to_play": [
-            "Malik Nabers"
-        ],
-        "in_play": [
-            "Patrick Mahomes"
         ]
     },
     {
@@ -148,8 +148,8 @@
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 96,
-        "rushing_yards": 166,
-        "total_yards": 262,
+        "rushing_yards": 170,
+        "total_yards": 266,
         "yet_to_play": [
             "Jared Goff",
             "Brian Thomas"
