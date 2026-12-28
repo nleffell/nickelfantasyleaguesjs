@@ -39,9 +39,9 @@
     {
         "owner": "TJ Pickeral",
         "passing_yards": 291,
-        "receiving_yards": 227,
+        "receiving_yards": 234,
         "rushing_yards": 225,
-        "total_yards": 743,
+        "total_yards": 750,
         "yet_to_play": [
             "Cam Skattebo"
         ],
@@ -84,10 +84,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 198,
+        "passing_yards": 208,
         "receiving_yards": 264,
-        "rushing_yards": 158,
-        "total_yards": 620,
+        "rushing_yards": 162,
+        "total_yards": 634,
         "yet_to_play": [],
         "in_play": [
             "Dak Prescott"
