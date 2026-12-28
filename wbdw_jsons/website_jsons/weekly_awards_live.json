@@ -94,6 +94,17 @@
         ]
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 127,
+        "receiving_yards": 320,
+        "rushing_yards": 148,
+        "total_yards": 595,
+        "yet_to_play": [],
+        "in_play": [
+            "Trevor Lawrence"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 361,
@@ -106,17 +117,6 @@
         ],
         "in_play": [
             "Javonte Williams"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 120,
-        "receiving_yards": 320,
-        "rushing_yards": 148,
-        "total_yards": 588,
-        "yet_to_play": [],
-        "in_play": [
-            "Trevor Lawrence"
         ]
     },
     {
