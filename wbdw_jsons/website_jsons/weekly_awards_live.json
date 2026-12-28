@@ -35,6 +35,19 @@
         "in_play": []
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 214,
+        "rushing_yards": 225,
+        "total_yards": 730,
+        "yet_to_play": [
+            "Cam Skattebo"
+        ],
+        "in_play": [
+            "CeeDee Lamb"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 206,
         "receiving_yards": 307,
@@ -54,19 +67,6 @@
         ],
         "in_play": [
             "Bhayshul Tuten"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 170,
-        "rushing_yards": 225,
-        "total_yards": 686,
-        "yet_to_play": [
-            "Cam Skattebo"
-        ],
-        "in_play": [
-            "CeeDee Lamb"
         ]
     },
     {
@@ -119,10 +119,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 45,
+        "passing_yards": 89,
         "receiving_yards": 264,
         "rushing_yards": 158,
-        "total_yards": 467,
+        "total_yards": 511,
         "yet_to_play": [],
         "in_play": [
             "Dak Prescott"
