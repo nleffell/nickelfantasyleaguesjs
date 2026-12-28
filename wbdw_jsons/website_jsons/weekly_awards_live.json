@@ -107,6 +107,17 @@
         ]
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 143,
+        "receiving_yards": 264,
+        "rushing_yards": 158,
+        "total_yards": 565,
+        "yet_to_play": [],
+        "in_play": [
+            "Dak Prescott"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 110,
         "receiving_yards": 320,
@@ -115,17 +126,6 @@
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 136,
-        "receiving_yards": 264,
-        "rushing_yards": 158,
-        "total_yards": 558,
-        "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott"
         ]
     },
     {
