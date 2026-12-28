@@ -5,22 +5,23 @@
         "receiving_yards": 454,
         "rushing_yards": 266,
         "total_yards": 846,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "George Pickens"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 284,
+        "receiving_yards": 303,
         "rushing_yards": 224,
-        "total_yards": 778,
+        "total_yards": 797,
         "yet_to_play": [
-            "Jakobi Meyers",
             "Isaiah Likely"
         ],
-        "in_play": []
+        "in_play": [
+            "Jakobi Meyers"
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -46,13 +47,14 @@
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 239,
-        "rushing_yards": 165,
-        "total_yards": 697,
+        "rushing_yards": 171,
+        "total_yards": 703,
         "yet_to_play": [
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten"
+            "Amon-Ra St. Brown"
         ],
-        "in_play": []
+        "in_play": [
+            "Bhayshul Tuten"
+        ]
     },
     {
         "owner": "TJ Pickeral",
@@ -61,10 +63,11 @@
         "rushing_yards": 225,
         "total_yards": 678,
         "yet_to_play": [
-            "CeeDee Lamb",
             "Cam Skattebo"
         ],
-        "in_play": []
+        "in_play": [
+            "CeeDee Lamb"
+        ]
     },
     {
         "owner": "Patrick Neafsey",
@@ -73,10 +76,11 @@
         "rushing_yards": 255,
         "total_yards": 647,
         "yet_to_play": [
-            "Parker Washington",
             "Sam LaPorta"
         ],
-        "in_play": []
+        "in_play": [
+            "Parker Washington"
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -94,23 +98,24 @@
         "rushing_yards": 80,
         "total_yards": 548,
         "yet_to_play": [
-            "Javonte Williams",
             "Jahmyr Gibbs",
             "Jameson Williams",
             "Tyrone Tracy"
         ],
-        "in_play": []
+        "in_play": [
+            "Javonte Williams"
+        ]
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 0,
+        "passing_yards": 19,
         "receiving_yards": 320,
         "rushing_yards": 129,
-        "total_yards": 449,
-        "yet_to_play": [
+        "total_yards": 468,
+        "yet_to_play": [],
+        "in_play": [
             "Trevor Lawrence"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Jon Knicely",
@@ -118,10 +123,10 @@
         "receiving_yards": 264,
         "rushing_yards": 158,
         "total_yards": 422,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Dak Prescott"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brian Fuquay",
@@ -130,9 +135,10 @@
         "rushing_yards": 213,
         "total_yards": 374,
         "yet_to_play": [
-            "Jared Goff",
-            "Brian Thomas"
+            "Jared Goff"
         ],
-        "in_play": []
+        "in_play": [
+            "Brian Thomas"
+        ]
     }
 ]
