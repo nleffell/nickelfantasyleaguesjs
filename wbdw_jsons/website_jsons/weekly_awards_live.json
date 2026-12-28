@@ -14,8 +14,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 270,
         "receiving_yards": 325,
-        "rushing_yards": 224,
-        "total_yards": 819,
+        "rushing_yards": 239,
+        "total_yards": 834,
         "yet_to_play": [
             "Isaiah Likely"
         ],
@@ -109,6 +109,17 @@
         ]
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 120,
+        "receiving_yards": 320,
+        "rushing_yards": 148,
+        "total_yards": 588,
+        "yet_to_play": [],
+        "in_play": [
+            "Trevor Lawrence"
+        ]
+    },
+    {
         "owner": "Chad Hill",
         "passing_yards": 172,
         "receiving_yards": 295,
@@ -116,17 +127,6 @@
         "total_yards": 582,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 110,
-        "receiving_yards": 320,
-        "rushing_yards": 148,
-        "total_yards": 578,
-        "yet_to_play": [],
-        "in_play": [
-            "Trevor Lawrence"
-        ]
     },
     {
         "owner": "Brian Fuquay",
