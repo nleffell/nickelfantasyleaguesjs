@@ -20,10 +20,7 @@
             "Jakobi Meyers",
             "Isaiah Likely"
         ],
-        "in_play": [
-            "Travis Kelce",
-            "Christian McCaffrey"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -34,9 +31,7 @@
         "yet_to_play": [
             "Malik Nabers"
         ],
-        "in_play": [
-            "Patrick Mahomes"
-        ]
+        "in_play": []
     },
     {
         "owner": "Brad Lowe",
@@ -45,9 +40,7 @@
         "rushing_yards": 210,
         "total_yards": 723,
         "yet_to_play": [],
-        "in_play": [
-            "Brock Purdy"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -59,9 +52,7 @@
             "Amon-Ra St. Brown",
             "Bhayshul Tuten"
         ],
-        "in_play": [
-            "George Kittle"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -108,9 +99,7 @@
             "Jameson Williams",
             "Tyrone Tracy"
         ],
-        "in_play": [
-            "Jordan Watkins"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
@@ -144,8 +133,6 @@
             "Jared Goff",
             "Brian Thomas"
         ],
-        "in_play": [
-            "Kenneth Walker"
-        ]
+        "in_play": []
     }
 ]
