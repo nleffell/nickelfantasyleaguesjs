@@ -35,19 +35,6 @@
         "in_play": []
     },
     {
-        "owner": "Victor Dankens",
-        "passing_yards": 293,
-        "receiving_yards": 239,
-        "rushing_yards": 193,
-        "total_yards": 725,
-        "yet_to_play": [
-            "Amon-Ra St. Brown"
-        ],
-        "in_play": [
-            "Bhayshul Tuten"
-        ]
-    },
-    {
         "owner": "Brad Lowe",
         "passing_yards": 206,
         "receiving_yards": 307,
@@ -55,6 +42,19 @@
         "total_yards": 723,
         "yet_to_play": [],
         "in_play": []
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 293,
+        "receiving_yards": 239,
+        "rushing_yards": 187,
+        "total_yards": 719,
+        "yet_to_play": [
+            "Amon-Ra St. Brown"
+        ],
+        "in_play": [
+            "Bhayshul Tuten"
+        ]
     },
     {
         "owner": "TJ Pickeral",
@@ -72,9 +72,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
-        "receiving_yards": 219,
+        "receiving_yards": 223,
         "rushing_yards": 255,
-        "total_yards": 647,
+        "total_yards": 651,
         "yet_to_play": [
             "Sam LaPorta"
         ],
@@ -108,10 +108,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 61,
+        "passing_yards": 65,
         "receiving_yards": 320,
         "rushing_yards": 129,
-        "total_yards": 510,
+        "total_yards": 514,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
