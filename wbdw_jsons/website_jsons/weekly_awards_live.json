@@ -48,6 +48,19 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 293,
+        "receiving_yards": 239,
+        "rushing_yards": 196,
+        "total_yards": 728,
+        "yet_to_play": [
+            "Amon-Ra St. Brown"
+        ],
+        "in_play": [
+            "Bhayshul Tuten"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 206,
         "receiving_yards": 307,
@@ -55,19 +68,6 @@
         "total_yards": 723,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 293,
-        "receiving_yards": 239,
-        "rushing_yards": 187,
-        "total_yards": 719,
-        "yet_to_play": [
-            "Amon-Ra St. Brown"
-        ],
-        "in_play": [
-            "Bhayshul Tuten"
-        ]
     },
     {
         "owner": "Patrick Neafsey",
