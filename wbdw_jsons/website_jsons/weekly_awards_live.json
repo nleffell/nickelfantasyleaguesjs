@@ -27,8 +27,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 239,
-        "rushing_yards": 218,
-        "total_yards": 750,
+        "rushing_yards": 220,
+        "total_yards": 752,
         "yet_to_play": [
             "Amon-Ra St. Brown"
         ],
@@ -95,10 +95,10 @@
     },
     {
         "owner": "Nick Janowicz",
-        "passing_yards": 127,
+        "passing_yards": 141,
         "receiving_yards": 320,
         "rushing_yards": 148,
-        "total_yards": 595,
+        "total_yards": 609,
         "yet_to_play": [],
         "in_play": [
             "Trevor Lawrence"
