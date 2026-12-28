@@ -2,9 +2,9 @@
     {
         "owner": "Ryan Shannon",
         "passing_yards": 126,
-        "receiving_yards": 503,
+        "receiving_yards": 517,
         "rushing_yards": 266,
-        "total_yards": 895,
+        "total_yards": 909,
         "yet_to_play": [],
         "in_play": [
             "George Pickens"
@@ -83,20 +83,22 @@
         ]
     },
     {
-        "owner": "Chad Hill",
-        "passing_yards": 172,
-        "receiving_yards": 295,
-        "rushing_yards": 115,
-        "total_yards": 582,
+        "owner": "Jon Knicely",
+        "passing_yards": 181,
+        "receiving_yards": 264,
+        "rushing_yards": 158,
+        "total_yards": 603,
         "yet_to_play": [],
-        "in_play": []
+        "in_play": [
+            "Dak Prescott"
+        ]
     },
     {
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 354,
-        "rushing_yards": 110,
-        "total_yards": 578,
+        "rushing_yards": 116,
+        "total_yards": 584,
         "yet_to_play": [
             "Jahmyr Gibbs",
             "Jameson Williams",
@@ -107,15 +109,13 @@
         ]
     },
     {
-        "owner": "Jon Knicely",
-        "passing_yards": 143,
-        "receiving_yards": 264,
-        "rushing_yards": 158,
-        "total_yards": 565,
+        "owner": "Chad Hill",
+        "passing_yards": 172,
+        "receiving_yards": 295,
+        "rushing_yards": 115,
+        "total_yards": 582,
         "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
