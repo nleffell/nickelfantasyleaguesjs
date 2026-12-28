@@ -84,10 +84,10 @@
     },
     {
         "owner": "Jon Knicely",
-        "passing_yards": 208,
+        "passing_yards": 220,
         "receiving_yards": 264,
         "rushing_yards": 162,
-        "total_yards": 634,
+        "total_yards": 646,
         "yet_to_play": [],
         "in_play": [
             "Dak Prescott"
@@ -108,8 +108,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 361,
-        "rushing_yards": 117,
-        "total_yards": 592,
+        "rushing_yards": 114,
+        "total_yards": 589,
         "yet_to_play": [
             "Jahmyr Gibbs",
             "Jameson Williams",
