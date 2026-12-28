@@ -70,6 +70,17 @@
         "in_play": []
     },
     {
+        "owner": "Jon Knicely",
+        "passing_yards": 249,
+        "receiving_yards": 264,
+        "rushing_yards": 162,
+        "total_yards": 675,
+        "yet_to_play": [],
+        "in_play": [
+            "Dak Prescott"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
         "receiving_yards": 223,
@@ -80,17 +91,6 @@
         ],
         "in_play": [
             "Parker Washington"
-        ]
-    },
-    {
-        "owner": "Jon Knicely",
-        "passing_yards": 220,
-        "receiving_yards": 264,
-        "rushing_yards": 162,
-        "total_yards": 646,
-        "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott"
         ]
     },
     {
