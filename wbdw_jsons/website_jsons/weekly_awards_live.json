@@ -6,9 +6,7 @@
         "rushing_yards": 266,
         "total_yards": 939,
         "yet_to_play": [],
-        "in_play": [
-            "George Pickens"
-        ]
+        "in_play": []
     },
     {
         "owner": "Tyler Smith",
@@ -19,9 +17,7 @@
         "yet_to_play": [
             "Isaiah Likely"
         ],
-        "in_play": [
-            "Jakobi Meyers"
-        ]
+        "in_play": []
     },
     {
         "owner": "Victor Dankens",
@@ -32,9 +28,7 @@
         "yet_to_play": [
             "Amon-Ra St. Brown"
         ],
-        "in_play": [
-            "Bhayshul Tuten"
-        ]
+        "in_play": []
     },
     {
         "owner": "TJ Pickeral",
@@ -45,9 +39,7 @@
         "yet_to_play": [
             "Cam Skattebo"
         ],
-        "in_play": [
-            "CeeDee Lamb"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Leffell",
@@ -76,9 +68,7 @@
         "rushing_yards": 162,
         "total_yards": 713,
         "yet_to_play": [],
-        "in_play": [
-            "Dak Prescott"
-        ]
+        "in_play": []
     },
     {
         "owner": "Patrick Neafsey",
@@ -89,20 +79,16 @@
         "yet_to_play": [
             "Sam LaPorta"
         ],
-        "in_play": [
-            "Parker Washington"
-        ]
+        "in_play": []
     },
     {
         "owner": "Nick Janowicz",
         "passing_yards": 141,
         "receiving_yards": 320,
-        "rushing_yards": 148,
-        "total_yards": 609,
+        "rushing_yards": 147,
+        "total_yards": 608,
         "yet_to_play": [],
-        "in_play": [
-            "Trevor Lawrence"
-        ]
+        "in_play": []
     },
     {
         "owner": "Kyle Nester",
@@ -115,9 +101,7 @@
             "Jameson Williams",
             "Tyrone Tracy"
         ],
-        "in_play": [
-            "Javonte Williams"
-        ]
+        "in_play": []
     },
     {
         "owner": "Chad Hill",
@@ -137,8 +121,6 @@
         "yet_to_play": [
             "Jared Goff"
         ],
-        "in_play": [
-            "Brian Thomas"
-        ]
+        "in_play": []
     }
 ]
