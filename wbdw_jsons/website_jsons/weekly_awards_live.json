@@ -73,9 +73,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
-        "receiving_yards": 223,
+        "receiving_yards": 238,
         "rushing_yards": 255,
-        "total_yards": 651,
+        "total_yards": 666,
         "yet_to_play": [],
         "in_play": [
             "Sam LaPorta"
@@ -85,8 +85,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 370,
-        "rushing_yards": 130,
-        "total_yards": 614,
+        "rushing_yards": 153,
+        "total_yards": 637,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 9,
+        "passing_yards": 24,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 408,
+        "total_yards": 423,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
