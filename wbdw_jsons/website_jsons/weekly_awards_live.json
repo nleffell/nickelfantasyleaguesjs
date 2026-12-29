@@ -20,27 +20,27 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 293,
+        "receiving_yards": 344,
+        "rushing_yards": 220,
+        "total_yards": 857,
+        "yet_to_play": [],
+        "in_play": [
+            "Amon-Ra St. Brown"
+        ]
+    },
+    {
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 479,
-        "rushing_yards": 246,
-        "total_yards": 839,
+        "rushing_yards": 254,
+        "total_yards": 847,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
             "Jameson Williams",
             "Tyrone Tracy"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 293,
-        "receiving_yards": 309,
-        "rushing_yards": 220,
-        "total_yards": 822,
-        "yet_to_play": [],
-        "in_play": [
-            "Amon-Ra St. Brown"
         ]
     },
     {
@@ -86,9 +86,9 @@
     {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
-        "receiving_yards": 238,
+        "receiving_yards": 248,
         "rushing_yards": 255,
-        "total_yards": 666,
+        "total_yards": 676,
         "yet_to_play": [],
         "in_play": [
             "Sam LaPorta"
@@ -96,10 +96,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 228,
+        "passing_yards": 276,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 627,
+        "total_yards": 675,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
