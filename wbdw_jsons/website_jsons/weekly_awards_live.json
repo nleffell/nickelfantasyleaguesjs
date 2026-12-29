@@ -20,25 +20,25 @@
         ]
     },
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 236,
-        "rushing_yards": 237,
-        "total_yards": 764,
-        "yet_to_play": [],
-        "in_play": [
-            "Cam Skattebo"
-        ]
-    },
-    {
         "owner": "Victor Dankens",
         "passing_yards": 293,
-        "receiving_yards": 249,
+        "receiving_yards": 279,
         "rushing_yards": 220,
-        "total_yards": 762,
+        "total_yards": 792,
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
+        ]
+    },
+    {
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 236,
+        "rushing_yards": 238,
+        "total_yards": 765,
+        "yet_to_play": [],
+        "in_play": [
+            "Cam Skattebo"
         ]
     },
     {
@@ -71,6 +71,19 @@
         "in_play": []
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 114,
+        "receiving_yards": 426,
+        "rushing_yards": 154,
+        "total_yards": 694,
+        "yet_to_play": [],
+        "in_play": [
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Tyrone Tracy"
+        ]
+    },
+    {
         "owner": "Patrick Neafsey",
         "passing_yards": 173,
         "receiving_yards": 238,
@@ -79,19 +92,6 @@
         "yet_to_play": [],
         "in_play": [
             "Sam LaPorta"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 114,
-        "receiving_yards": 384,
-        "rushing_yards": 154,
-        "total_yards": 652,
-        "yet_to_play": [],
-        "in_play": [
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Tyrone Tracy"
         ]
     },
     {
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 37,
+        "passing_yards": 109,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 436,
+        "total_yards": 508,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
