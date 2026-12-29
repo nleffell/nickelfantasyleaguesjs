@@ -22,9 +22,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 293,
-        "receiving_yards": 344,
+        "receiving_yards": 343,
         "rushing_yards": 220,
-        "total_yards": 857,
+        "total_yards": 856,
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
@@ -34,8 +34,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 479,
-        "rushing_yards": 255,
-        "total_yards": 848,
+        "rushing_yards": 256,
+        "total_yards": 849,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -96,10 +96,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 276,
+        "passing_yards": 275,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 675,
+        "total_yards": 674,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
