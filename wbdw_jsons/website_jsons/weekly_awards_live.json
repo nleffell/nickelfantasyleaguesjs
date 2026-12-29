@@ -45,8 +45,8 @@
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 454,
-        "rushing_yards": 207,
-        "total_yards": 775,
+        "rushing_yards": 206,
+        "total_yards": 774,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 167,
+        "passing_yards": 181,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 566,
+        "total_yards": 580,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
