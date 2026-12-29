@@ -11,9 +11,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 346,
+        "receiving_yards": 347,
         "rushing_yards": 239,
-        "total_yards": 855,
+        "total_yards": 856,
         "yet_to_play": [],
         "in_play": [
             "Isaiah Likely"
@@ -22,9 +22,9 @@
     {
         "owner": "Victor Dankens",
         "passing_yards": 293,
-        "receiving_yards": 279,
+        "receiving_yards": 309,
         "rushing_yards": 220,
-        "total_yards": 792,
+        "total_yards": 822,
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
@@ -45,11 +45,24 @@
         "owner": "Nick Leffell",
         "passing_yards": 196,
         "receiving_yards": 419,
-        "rushing_yards": 134,
-        "total_yards": 749,
+        "rushing_yards": 136,
+        "total_yards": 751,
         "yet_to_play": [],
         "in_play": [
             "Malik Nabers"
+        ]
+    },
+    {
+        "owner": "Kyle Nester",
+        "passing_yards": 114,
+        "receiving_yards": 431,
+        "rushing_yards": 180,
+        "total_yards": 725,
+        "yet_to_play": [],
+        "in_play": [
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Tyrone Tracy"
         ]
     },
     {
@@ -60,19 +73,6 @@
         "total_yards": 723,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 114,
-        "receiving_yards": 431,
-        "rushing_yards": 176,
-        "total_yards": 721,
-        "yet_to_play": [],
-        "in_play": [
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Tyrone Tracy"
-        ]
     },
     {
         "owner": "Jon Knicely",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 114,
+        "passing_yards": 144,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 513,
+        "total_yards": 543,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
