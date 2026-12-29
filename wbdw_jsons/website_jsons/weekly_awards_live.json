@@ -20,6 +20,19 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 114,
+        "receiving_yards": 465,
+        "rushing_yards": 244,
+        "total_yards": 823,
+        "yet_to_play": [],
+        "in_play": [
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Tyrone Tracy"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 309,
@@ -28,19 +41,6 @@
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
-        ]
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 114,
-        "receiving_yards": 454,
-        "rushing_yards": 218,
-        "total_yards": 786,
-        "yet_to_play": [],
-        "in_play": [
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Tyrone Tracy"
         ]
     },
     {
@@ -95,6 +95,17 @@
         ]
     },
     {
+        "owner": "Brian Fuquay",
+        "passing_yards": 214,
+        "receiving_yards": 186,
+        "rushing_yards": 213,
+        "total_yards": 613,
+        "yet_to_play": [],
+        "in_play": [
+            "Jared Goff"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 141,
         "receiving_yards": 320,
@@ -102,17 +113,6 @@
         "total_yards": 608,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 203,
-        "receiving_yards": 186,
-        "rushing_yards": 213,
-        "total_yards": 602,
-        "yet_to_play": [],
-        "in_play": [
-            "Jared Goff"
-        ]
     },
     {
         "owner": "Chad Hill",
