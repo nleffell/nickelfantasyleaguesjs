@@ -20,6 +20,17 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 237,
+        "rushing_yards": 234,
+        "total_yards": 762,
+        "yet_to_play": [],
+        "in_play": [
+            "Cam Skattebo"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 239,
@@ -31,22 +42,11 @@
         ]
     },
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 234,
-        "rushing_yards": 226,
-        "total_yards": 751,
-        "yet_to_play": [],
-        "in_play": [
-            "Cam Skattebo"
-        ]
-    },
-    {
         "owner": "Nick Leffell",
         "passing_yards": 196,
-        "receiving_yards": 418,
+        "receiving_yards": 419,
         "rushing_yards": 134,
-        "total_yards": 748,
+        "total_yards": 749,
         "yet_to_play": [],
         "in_play": [
             "Malik Nabers"
@@ -84,9 +84,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 114,
-        "receiving_yards": 379,
+        "receiving_yards": 383,
         "rushing_yards": 153,
-        "total_yards": 646,
+        "total_yards": 650,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
