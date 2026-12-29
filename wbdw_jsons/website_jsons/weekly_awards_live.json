@@ -20,6 +20,17 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 243,
+        "rushing_yards": 226,
+        "total_yards": 760,
+        "yet_to_play": [],
+        "in_play": [
+            "Cam Skattebo"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 239,
@@ -28,17 +39,6 @@
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 234,
-        "rushing_yards": 226,
-        "total_yards": 751,
-        "yet_to_play": [],
-        "in_play": [
-            "Cam Skattebo"
         ]
     },
     {
@@ -82,6 +82,19 @@
         ]
     },
     {
+        "owner": "Kyle Nester",
+        "passing_yards": 114,
+        "receiving_yards": 370,
+        "rushing_yards": 130,
+        "total_yards": 614,
+        "yet_to_play": [],
+        "in_play": [
+            "Jahmyr Gibbs",
+            "Jameson Williams",
+            "Tyrone Tracy"
+        ]
+    },
+    {
         "owner": "Nick Janowicz",
         "passing_yards": 141,
         "receiving_yards": 320,
@@ -89,19 +102,6 @@
         "total_yards": 608,
         "yet_to_play": [],
         "in_play": []
-    },
-    {
-        "owner": "Kyle Nester",
-        "passing_yards": 114,
-        "receiving_yards": 361,
-        "rushing_yards": 130,
-        "total_yards": 605,
-        "yet_to_play": [],
-        "in_play": [
-            "Jahmyr Gibbs",
-            "Jameson Williams",
-            "Tyrone Tracy"
-        ]
     },
     {
         "owner": "Chad Hill",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 0,
+        "passing_yards": 9,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 399,
+        "total_yards": 408,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
