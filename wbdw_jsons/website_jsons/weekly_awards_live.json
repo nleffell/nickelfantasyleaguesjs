@@ -14,10 +14,10 @@
         "receiving_yards": 325,
         "rushing_yards": 239,
         "total_yards": 834,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Isaiah Likely"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Victor Dankens",
@@ -25,21 +25,21 @@
         "receiving_yards": 239,
         "rushing_yards": 220,
         "total_yards": 752,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Amon-Ra St. Brown"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "TJ Pickeral",
         "passing_yards": 291,
         "receiving_yards": 234,
-        "rushing_yards": 225,
-        "total_yards": 750,
-        "yet_to_play": [
+        "rushing_yards": 226,
+        "total_yards": 751,
+        "yet_to_play": [],
+        "in_play": [
             "Cam Skattebo"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -47,10 +47,10 @@
         "receiving_yards": 409,
         "rushing_yards": 134,
         "total_yards": 739,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Malik Nabers"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Brad Lowe",
@@ -76,10 +76,10 @@
         "receiving_yards": 223,
         "rushing_yards": 255,
         "total_yards": 651,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Sam LaPorta"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Nick Janowicz",
@@ -94,14 +94,14 @@
         "owner": "Kyle Nester",
         "passing_yards": 114,
         "receiving_yards": 361,
-        "rushing_yards": 122,
-        "total_yards": 597,
-        "yet_to_play": [
+        "rushing_yards": 130,
+        "total_yards": 605,
+        "yet_to_play": [],
+        "in_play": [
             "Jahmyr Gibbs",
             "Jameson Williams",
             "Tyrone Tracy"
-        ],
-        "in_play": []
+        ]
     },
     {
         "owner": "Chad Hill",
@@ -118,9 +118,9 @@
         "receiving_yards": 186,
         "rushing_yards": 213,
         "total_yards": 399,
-        "yet_to_play": [
+        "yet_to_play": [],
+        "in_play": [
             "Jared Goff"
-        ],
-        "in_play": []
+        ]
     }
 ]
