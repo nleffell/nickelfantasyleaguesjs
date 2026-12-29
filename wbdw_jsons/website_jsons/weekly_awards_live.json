@@ -20,6 +20,17 @@
         ]
     },
     {
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 236,
+        "rushing_yards": 237,
+        "total_yards": 764,
+        "yet_to_play": [],
+        "in_play": [
+            "Cam Skattebo"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 293,
         "receiving_yards": 249,
@@ -28,17 +39,6 @@
         "yet_to_play": [],
         "in_play": [
             "Amon-Ra St. Brown"
-        ]
-    },
-    {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 236,
-        "rushing_yards": 234,
-        "total_yards": 761,
-        "yet_to_play": [],
-        "in_play": [
-            "Cam Skattebo"
         ]
     },
     {
