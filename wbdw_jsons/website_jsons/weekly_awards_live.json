@@ -11,9 +11,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 270,
-        "receiving_yards": 325,
+        "receiving_yards": 328,
         "rushing_yards": 239,
-        "total_yards": 834,
+        "total_yards": 837,
         "yet_to_play": [],
         "in_play": [
             "Isaiah Likely"
@@ -73,9 +73,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 114,
-        "receiving_yards": 430,
+        "receiving_yards": 433,
         "rushing_yards": 157,
-        "total_yards": 701,
+        "total_yards": 704,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 113,
+        "passing_yards": 116,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 512,
+        "total_yards": 515,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
