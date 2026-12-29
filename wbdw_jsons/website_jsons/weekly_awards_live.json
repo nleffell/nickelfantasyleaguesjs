@@ -20,25 +20,25 @@
         ]
     },
     {
-        "owner": "TJ Pickeral",
-        "passing_yards": 291,
-        "receiving_yards": 237,
-        "rushing_yards": 234,
+        "owner": "Victor Dankens",
+        "passing_yards": 293,
+        "receiving_yards": 249,
+        "rushing_yards": 220,
         "total_yards": 762,
         "yet_to_play": [],
         "in_play": [
-            "Cam Skattebo"
+            "Amon-Ra St. Brown"
         ]
     },
     {
-        "owner": "Victor Dankens",
-        "passing_yards": 293,
-        "receiving_yards": 239,
-        "rushing_yards": 220,
-        "total_yards": 752,
+        "owner": "TJ Pickeral",
+        "passing_yards": 291,
+        "receiving_yards": 236,
+        "rushing_yards": 234,
+        "total_yards": 761,
         "yet_to_play": [],
         "in_play": [
-            "Amon-Ra St. Brown"
+            "Cam Skattebo"
         ]
     },
     {
@@ -84,9 +84,9 @@
     {
         "owner": "Kyle Nester",
         "passing_yards": 114,
-        "receiving_yards": 383,
+        "receiving_yards": 384,
         "rushing_yards": 153,
-        "total_yards": 650,
+        "total_yards": 651,
         "yet_to_play": [],
         "in_play": [
             "Jahmyr Gibbs",
@@ -114,10 +114,10 @@
     },
     {
         "owner": "Brian Fuquay",
-        "passing_yards": 27,
+        "passing_yards": 37,
         "receiving_yards": 186,
         "rushing_yards": 213,
-        "total_yards": 426,
+        "total_yards": 436,
         "yet_to_play": [],
         "in_play": [
             "Jared Goff"
