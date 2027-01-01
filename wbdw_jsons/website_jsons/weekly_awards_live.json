@@ -1,5 +1,26 @@
 [
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 54,
+        "rushing_yards": 57,
+        "total_yards": 111,
+        "yet_to_play": [
+            "Spencer Rattler",
+            "Travis Etienne",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Zay Flowers"
+        ]
+    },
+    {
         "owner": "Ryan Shannon",
         "passing_yards": 98,
         "receiving_yards": 0,
@@ -18,27 +39,6 @@
         ],
         "in_play": [
             "Joe Burrow"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 29,
-        "rushing_yards": 57,
-        "total_yards": 86,
-        "yet_to_play": [
-            "Spencer Rattler",
-            "Travis Etienne",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ],
-        "in_play": [
-            "Justice Hill",
-            "Zay Flowers"
         ]
     },
     {
@@ -66,8 +66,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 8,
-        "rushing_yards": 28,
-        "total_yards": 36,
+        "rushing_yards": 38,
+        "total_yards": 46,
         "yet_to_play": [
             "Jordan Love",
             "Sean Tucker",
@@ -75,7 +75,7 @@
             "Konata Mumpfield",
             "DJ Moore",
             "Travis Kelce",
-            "Christian McCaffrey",
+            "Keenan Allen",
             "Isaiah Likely",
             "Tony Pollard"
         ],
