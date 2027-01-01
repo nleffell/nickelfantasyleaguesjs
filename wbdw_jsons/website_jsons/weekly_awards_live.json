@@ -1,10 +1,10 @@
 [
     {
         "owner": "Ryan Shannon",
-        "passing_yards": 225,
+        "passing_yards": 243,
         "receiving_yards": 0,
         "rushing_yards": 2,
-        "total_yards": 227,
+        "total_yards": 245,
         "yet_to_play": [
             "Ashton Jeanty",
             "Chuba Hubbard",
@@ -44,9 +44,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 121,
-        "rushing_yards": 20,
-        "total_yards": 141,
+        "receiving_yards": 130,
+        "rushing_yards": 21,
+        "total_yards": 151,
         "yet_to_play": [
             "Brock Purdy",
             "Aaron Jones",
@@ -107,9 +107,9 @@
     {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
-        "receiving_yards": 13,
+        "receiving_yards": 22,
         "rushing_yards": 10,
-        "total_yards": 23,
+        "total_yards": 32,
         "yet_to_play": [
             "Jared Goff",
             "Kenneth Walker",
