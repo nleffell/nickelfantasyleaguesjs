@@ -1,10 +1,10 @@
 [
     {
         "owner": "Ryan Shannon",
-        "passing_yards": 142,
+        "passing_yards": 163,
         "receiving_yards": 0,
         "rushing_yards": 2,
-        "total_yards": 144,
+        "total_yards": 165,
         "yet_to_play": [
             "Ashton Jeanty",
             "Chuba Hubbard",
@@ -18,6 +18,27 @@
         ],
         "in_play": [
             "Joe Burrow"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 115,
+        "rushing_yards": 15,
+        "total_yards": 130,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Kalif Raymond",
+            "Marvin Harrison",
+            "Savion Williams"
+        ],
+        "in_play": [
+            "Samaje Perine",
+            "Tee Higgins",
+            "Mike Gesicki"
         ]
     },
     {
@@ -39,27 +60,6 @@
         "in_play": [
             "Justice Hill",
             "Zay Flowers"
-        ]
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 101,
-        "rushing_yards": 15,
-        "total_yards": 116,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Kalif Raymond",
-            "Marvin Harrison",
-            "Savion Williams"
-        ],
-        "in_play": [
-            "Samaje Perine",
-            "Tee Higgins",
-            "Mike Gesicki"
         ]
     },
     {
@@ -86,9 +86,9 @@
     {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
-        "receiving_yards": 20,
+        "receiving_yards": 27,
         "rushing_yards": 0,
-        "total_yards": 20,
+        "total_yards": 27,
         "yet_to_play": [
             "Trevor Lawrence",
             "Kyren Williams",
