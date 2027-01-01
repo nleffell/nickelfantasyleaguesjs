@@ -1,5 +1,26 @@
 [
     {
+        "owner": "Ryan Shannon",
+        "passing_yards": 98,
+        "receiving_yards": 0,
+        "rushing_yards": 2,
+        "total_yards": 100,
+        "yet_to_play": [
+            "Ashton Jeanty",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "George Pickens",
+            "Matthew Golden",
+            "Tyler Warren",
+            "Rashee Rice",
+            "RJ Harvey",
+            "Christian Watson"
+        ],
+        "in_play": [
+            "Joe Burrow"
+        ]
+    },
+    {
         "owner": "Victor Dankens",
         "passing_yards": 0,
         "receiving_yards": 29,
@@ -21,32 +42,11 @@
         ]
     },
     {
-        "owner": "Ryan Shannon",
-        "passing_yards": 69,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 69,
-        "yet_to_play": [
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "George Pickens",
-            "Matthew Golden",
-            "Tyler Warren",
-            "Rashee Rice",
-            "RJ Harvey",
-            "Christian Watson"
-        ],
-        "in_play": [
-            "Joe Burrow"
-        ]
-    },
-    {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 41,
+        "receiving_yards": 63,
         "rushing_yards": 15,
-        "total_yards": 56,
+        "total_yards": 78,
         "yet_to_play": [
             "Brock Purdy",
             "Aaron Jones",
@@ -84,6 +84,27 @@
         ]
     },
     {
+        "owner": "Nick Janowicz",
+        "passing_yards": 0,
+        "receiving_yards": 20,
+        "rushing_yards": 0,
+        "total_yards": 20,
+        "yet_to_play": [
+            "Trevor Lawrence",
+            "Kyren Williams",
+            "Bijan Robinson",
+            "Nico Collins",
+            "Jaylen Waddle",
+            "Chig Okonkwo",
+            "Harrison Wallace",
+            "Tyler Allgeier",
+            "Garrett Wilson"
+        ],
+        "in_play": [
+            "Ja'Marr Chase"
+        ]
+    },
+    {
         "owner": "Brian Fuquay",
         "passing_yards": 0,
         "receiving_yards": 7,
@@ -102,27 +123,6 @@
         ],
         "in_play": [
             "Chase Brown"
-        ]
-    },
-    {
-        "owner": "Nick Janowicz",
-        "passing_yards": 0,
-        "receiving_yards": 13,
-        "rushing_yards": 0,
-        "total_yards": 13,
-        "yet_to_play": [
-            "Trevor Lawrence",
-            "Kyren Williams",
-            "Bijan Robinson",
-            "Nico Collins",
-            "Jaylen Waddle",
-            "Chig Okonkwo",
-            "Harrison Wallace",
-            "Tyler Allgeier",
-            "Garrett Wilson"
-        ],
-        "in_play": [
-            "Ja'Marr Chase"
         ]
     },
     {
