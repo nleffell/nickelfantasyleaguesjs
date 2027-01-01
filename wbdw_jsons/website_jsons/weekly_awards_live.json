@@ -1,10 +1,10 @@
 [
     {
         "owner": "Ryan Shannon",
-        "passing_yards": 45,
+        "passing_yards": 69,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 45,
+        "total_yards": 69,
         "yet_to_play": [
             "Ashton Jeanty",
             "Chuba Hubbard",
@@ -23,9 +23,9 @@
     {
         "owner": "Brad Lowe",
         "passing_yards": 0,
-        "receiving_yards": 24,
+        "receiving_yards": 41,
         "rushing_yards": 8,
-        "total_yards": 32,
+        "total_yards": 49,
         "yet_to_play": [
             "Brock Purdy",
             "Aaron Jones",
@@ -60,6 +60,27 @@
         ],
         "in_play": [
             "Derrick Henry"
+        ]
+    },
+    {
+        "owner": "Brian Fuquay",
+        "passing_yards": 0,
+        "receiving_yards": 7,
+        "rushing_yards": 6,
+        "total_yards": 13,
+        "yet_to_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "James Cook",
+            "Drake London",
+            "Rome Odunze",
+            "Josh Downs",
+            "Mason Taylor",
+            "Jonathan Taylor",
+            "Jonah Coleman"
+        ],
+        "in_play": [
+            "Chase Brown"
         ]
     },
     {
@@ -102,27 +123,6 @@
         "in_play": [
             "Justice Hill",
             "Zay Flowers"
-        ]
-    },
-    {
-        "owner": "Brian Fuquay",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 3,
-        "total_yards": 3,
-        "yet_to_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "James Cook",
-            "Drake London",
-            "Rome Odunze",
-            "Josh Downs",
-            "Mason Taylor",
-            "Jonathan Taylor",
-            "Jonah Coleman"
-        ],
-        "in_play": [
-            "Chase Brown"
         ]
     },
     {
