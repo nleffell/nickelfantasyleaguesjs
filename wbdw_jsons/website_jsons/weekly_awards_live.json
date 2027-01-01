@@ -21,6 +21,27 @@
         ]
     },
     {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 83,
+        "rushing_yards": 57,
+        "total_yards": 140,
+        "yet_to_play": [
+            "Spencer Rattler",
+            "Travis Etienne",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Zay Flowers"
+        ]
+    },
+    {
         "owner": "Brad Lowe",
         "passing_yards": 0,
         "receiving_yards": 115,
@@ -39,27 +60,6 @@
             "Samaje Perine",
             "Tee Higgins",
             "Mike Gesicki"
-        ]
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 64,
-        "rushing_yards": 57,
-        "total_yards": 121,
-        "yet_to_play": [
-            "Spencer Rattler",
-            "Travis Etienne",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ],
-        "in_play": [
-            "Justice Hill",
-            "Zay Flowers"
         ]
     },
     {
