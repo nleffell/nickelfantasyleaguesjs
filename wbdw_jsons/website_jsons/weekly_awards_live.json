@@ -3,8 +3,8 @@
         "owner": "Tyler Smith",
         "passing_yards": 0,
         "receiving_yards": 0,
-        "rushing_yards": 16,
-        "total_yards": 16,
+        "rushing_yards": 14,
+        "total_yards": 14,
         "yet_to_play": [
             "Jordan Love",
             "Sean Tucker",
@@ -23,8 +23,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 0,
         "receiving_yards": 9,
-        "rushing_yards": 0,
-        "total_yards": 9,
+        "rushing_yards": 1,
+        "total_yards": 10,
         "yet_to_play": [
             "Spencer Rattler",
             "Justice Hill",
@@ -36,6 +36,26 @@
             "Amon-Ra St. Brown",
             "Bhayshul Tuten",
             "DK Metcalf"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Ryan Shannon",
+        "passing_yards": 8,
+        "receiving_yards": 0,
+        "rushing_yards": 0,
+        "total_yards": 8,
+        "yet_to_play": [
+            "Joe Burrow",
+            "Ashton Jeanty",
+            "Chuba Hubbard",
+            "Chris Olave",
+            "George Pickens",
+            "Matthew Golden",
+            "Tyler Warren",
+            "Rashee Rice",
+            "RJ Harvey",
+            "Christian Watson"
         ],
         "in_play": []
     },
@@ -56,26 +76,6 @@
             "Antonio Williams",
             "Germie Bernard",
             "Makai Lemon"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Ryan Shannon",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Joe Burrow",
-            "Ashton Jeanty",
-            "Chuba Hubbard",
-            "Chris Olave",
-            "George Pickens",
-            "Matthew Golden",
-            "Tyler Warren",
-            "Rashee Rice",
-            "RJ Harvey",
-            "Christian Watson"
         ],
         "in_play": []
     },
