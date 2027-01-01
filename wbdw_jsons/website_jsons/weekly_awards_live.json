@@ -1,5 +1,45 @@
 [
     {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 16,
+        "total_yards": 16,
+        "yet_to_play": [
+            "Jordan Love",
+            "Sean Tucker",
+            "Derrick Henry",
+            "Jakobi Meyers",
+            "Konata Mumpfield",
+            "DJ Moore",
+            "Travis Kelce",
+            "Christian McCaffrey",
+            "Isaiah Likely",
+            "Tony Pollard"
+        ],
+        "in_play": []
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 9,
+        "rushing_yards": 0,
+        "total_yards": 9,
+        "yet_to_play": [
+            "Spencer Rattler",
+            "Justice Hill",
+            "Travis Etienne",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "Zay Flowers",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": []
+    },
+    {
         "owner": "Nick Leffell",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -16,26 +56,6 @@
             "Antonio Williams",
             "Germie Bernard",
             "Makai Lemon"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Spencer Rattler",
-            "Justice Hill",
-            "Travis Etienne",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "Zay Flowers",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
         ],
         "in_play": []
     },
@@ -216,26 +236,6 @@
             "Kalif Raymond",
             "Marvin Harrison",
             "Savion Williams"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jordan Love",
-            "Sean Tucker",
-            "Derrick Henry",
-            "Jakobi Meyers",
-            "Konata Mumpfield",
-            "DJ Moore",
-            "Travis Kelce",
-            "Christian McCaffrey",
-            "Isaiah Likely",
-            "Tony Pollard"
         ],
         "in_play": []
     }
