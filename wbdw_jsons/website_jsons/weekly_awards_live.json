@@ -1,52 +1,11 @@
 [
     {
-        "owner": "Tyler Smith",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 14,
-        "total_yards": 14,
-        "yet_to_play": [
-            "Jordan Love",
-            "Sean Tucker",
-            "Derrick Henry",
-            "Jakobi Meyers",
-            "Konata Mumpfield",
-            "DJ Moore",
-            "Travis Kelce",
-            "Christian McCaffrey",
-            "Isaiah Likely",
-            "Tony Pollard"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Victor Dankens",
-        "passing_yards": 0,
-        "receiving_yards": 9,
-        "rushing_yards": 1,
-        "total_yards": 10,
-        "yet_to_play": [
-            "Spencer Rattler",
-            "Justice Hill",
-            "Travis Etienne",
-            "DeVonta Smith",
-            "Justin Jefferson",
-            "Zay Flowers",
-            "George Kittle",
-            "Amon-Ra St. Brown",
-            "Bhayshul Tuten",
-            "DK Metcalf"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Ryan Shannon",
-        "passing_yards": 8,
+        "passing_yards": 33,
         "receiving_yards": 0,
         "rushing_yards": 0,
-        "total_yards": 8,
+        "total_yards": 33,
         "yet_to_play": [
-            "Joe Burrow",
             "Ashton Jeanty",
             "Chuba Hubbard",
             "Chris Olave",
@@ -57,7 +16,93 @@
             "RJ Harvey",
             "Christian Watson"
         ],
-        "in_play": []
+        "in_play": [
+            "Joe Burrow"
+        ]
+    },
+    {
+        "owner": "Brad Lowe",
+        "passing_yards": 0,
+        "receiving_yards": 25,
+        "rushing_yards": 8,
+        "total_yards": 33,
+        "yet_to_play": [
+            "Brock Purdy",
+            "Aaron Jones",
+            "Jordan Addison",
+            "Jalen Coker",
+            "Kalif Raymond",
+            "Marvin Harrison",
+            "Savion Williams"
+        ],
+        "in_play": [
+            "Samaje Perine",
+            "Tee Higgins",
+            "Mike Gesicki"
+        ]
+    },
+    {
+        "owner": "Tyler Smith",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 14,
+        "total_yards": 14,
+        "yet_to_play": [
+            "Jordan Love",
+            "Sean Tucker",
+            "Jakobi Meyers",
+            "Konata Mumpfield",
+            "DJ Moore",
+            "Travis Kelce",
+            "Christian McCaffrey",
+            "Isaiah Likely",
+            "Tony Pollard"
+        ],
+        "in_play": [
+            "Derrick Henry"
+        ]
+    },
+    {
+        "owner": "Victor Dankens",
+        "passing_yards": 0,
+        "receiving_yards": 9,
+        "rushing_yards": 1,
+        "total_yards": 10,
+        "yet_to_play": [
+            "Spencer Rattler",
+            "Travis Etienne",
+            "DeVonta Smith",
+            "Justin Jefferson",
+            "George Kittle",
+            "Amon-Ra St. Brown",
+            "Bhayshul Tuten",
+            "DK Metcalf"
+        ],
+        "in_play": [
+            "Justice Hill",
+            "Zay Flowers"
+        ]
+    },
+    {
+        "owner": "Brian Fuquay",
+        "passing_yards": 0,
+        "receiving_yards": 0,
+        "rushing_yards": 3,
+        "total_yards": 3,
+        "yet_to_play": [
+            "Jared Goff",
+            "Kenneth Walker",
+            "James Cook",
+            "Drake London",
+            "Rome Odunze",
+            "Josh Downs",
+            "Mason Taylor",
+            "Jonathan Taylor",
+            "Jonah Coleman"
+        ],
+        "in_play": [
+            "Chase Brown"
+        ]
     },
     {
         "owner": "Nick Leffell",
@@ -120,26 +165,6 @@
         "in_play": []
     },
     {
-        "owner": "Brian Fuquay",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Jared Goff",
-            "Kenneth Walker",
-            "James Cook",
-            "Drake London",
-            "Rome Odunze",
-            "Josh Downs",
-            "Mason Taylor",
-            "Jonathan Taylor",
-            "Chase Brown",
-            "Jonah Coleman"
-        ],
-        "in_play": []
-    },
-    {
         "owner": "Nick Janowicz",
         "passing_yards": 0,
         "receiving_yards": 0,
@@ -149,7 +174,6 @@
             "Trevor Lawrence",
             "Kyren Williams",
             "Bijan Robinson",
-            "Ja'Marr Chase",
             "Nico Collins",
             "Jaylen Waddle",
             "Chig Okonkwo",
@@ -157,7 +181,9 @@
             "Tyler Allgeier",
             "Garrett Wilson"
         ],
-        "in_play": []
+        "in_play": [
+            "Ja'Marr Chase"
+        ]
     },
     {
         "owner": "Jon Knicely",
@@ -216,26 +242,6 @@
             "Kyle Monangai",
             "Tank Dell",
             "Sam LaPorta"
-        ],
-        "in_play": []
-    },
-    {
-        "owner": "Brad Lowe",
-        "passing_yards": 0,
-        "receiving_yards": 0,
-        "rushing_yards": 0,
-        "total_yards": 0,
-        "yet_to_play": [
-            "Brock Purdy",
-            "Samaje Perine",
-            "Aaron Jones",
-            "Jordan Addison",
-            "Jalen Coker",
-            "Tee Higgins",
-            "Mike Gesicki",
-            "Kalif Raymond",
-            "Marvin Harrison",
-            "Savion Williams"
         ],
         "in_play": []
     }
