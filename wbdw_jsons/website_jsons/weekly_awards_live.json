@@ -24,8 +24,8 @@
         "owner": "Brad Lowe",
         "passing_yards": 0,
         "receiving_yards": 41,
-        "rushing_yards": 8,
-        "total_yards": 49,
+        "rushing_yards": 15,
+        "total_yards": 56,
         "yet_to_play": [
             "Brock Purdy",
             "Aaron Jones",
@@ -45,8 +45,8 @@
         "owner": "Victor Dankens",
         "passing_yards": 0,
         "receiving_yards": 30,
-        "rushing_yards": 6,
-        "total_yards": 36,
+        "rushing_yards": 7,
+        "total_yards": 37,
         "yet_to_play": [
             "Spencer Rattler",
             "Travis Etienne",
@@ -65,9 +65,9 @@
     {
         "owner": "Tyler Smith",
         "passing_yards": 0,
-        "receiving_yards": 0,
+        "receiving_yards": 8,
         "rushing_yards": 28,
-        "total_yards": 28,
+        "total_yards": 36,
         "yet_to_play": [
             "Jordan Love",
             "Sean Tucker",
